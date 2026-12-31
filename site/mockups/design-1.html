@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design 1 · Cards · Bin Day mockups</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .d1 .top { display: flex; align-items: center; justify-content: space-between; }
+  .d1 .top .brand { font-size: 1rem; }
+  .d1 .brand-mark { width: 1.2rem; height: 1.2rem; border-radius: .35rem; }
+  .d1 .brand-mark::after { inset: .3rem; }
+  .d1 .icon-btn { border: 0; background: var(--card); box-shadow: var(--shadow); border-radius: 999px; padding: .35rem .7rem; font: inherit; font-size: .8rem; font-weight: 700; color: var(--ink); }
+  .d1 .today { font-size: .78rem; color: var(--muted); font-weight: 600; }
+  .d1 h1 { font-size: 1.9rem; letter-spacing: -.02em; margin: 1.5rem 0 .3rem; }
+  .d1 .sub { margin: 0; color: var(--muted); }
+  .d1 label { font-size: .78rem; font-weight: 700; display: block; margin-bottom: .3rem; }
+  .d1 .input { font-size: 1.1rem; padding: .8rem .95rem; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: #a7a39b; }
+  .d1 .btn { font: inherit; font-weight: 800; font-size: 1.05rem; border: 0; border-radius: 14px; padding: .9rem; background: var(--ink); color: var(--paper); width: 100%; }
+  .d1 .foot { font-size: .7rem; color: var(--muted); text-align: center; margin: 0; }
+  .d1 .addr { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; }
+  .d1 .chip { font-size: .75rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; white-space: nowrap; }
+  .d1 .chip-a { background: var(--a-soft); color: var(--a); }
+  .d1 .chip-b { background: var(--b-soft); color: var(--b); }
+  .d1 .answer { border-radius: 22px; padding: 1.1rem 1.15rem 1.2rem; color: #fff; background: var(--ink); }
+  .d1 .answer.a { background: var(--a); }
+  .d1 .answer.b { background: var(--b); }
+  .d1 .kicker { font-size: .75rem; font-weight: 700; opacity: .85; text-transform: uppercase; letter-spacing: .05em; }
+  .d1 .big { font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: .2rem 0 .35rem; }
+  .d1 .when { font-size: 1.05rem; font-weight: 700; }
+  .d1 .bins { display: flex; gap: .4rem; margin-top: .8rem; }
+  .d1 .bin { background: rgba(255,255,255,.18); border-radius: 999px; padding: .2rem .65rem; font-size: .8rem; font-weight: 700; }
+  .d1 .bin.off { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.4); opacity: .75; text-decoration: line-through; }
+  .d1 .note { background: var(--holiday-soft); color: #4c1d95; border-radius: 14px; padding: .6rem .8rem; font-size: .85rem; }
+  .d1 .next { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); padding: .1rem 1rem; }
+  .d1 .next div { display: flex; justify-content: space-between; padding: .6rem 0; border-top: 1px solid var(--line); font-size: .9rem; }
+  .d1 .next div:first-child { border-top: 0; }
+  .d1 .next span:first-child { color: var(--muted); font-weight: 600; }
+  .d1 .next span:last-child { font-weight: 800; }
+  .d1 .links { display: flex; justify-content: space-between; font-size: .8rem; font-weight: 700; }
+  .d1 .saved-item { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); padding: .75rem 1rem; display: grid; grid-template-columns: 1fr auto; gap: .1rem .5rem; }
+  .d1 .saved-item .what { font-size: .86rem; color: var(--muted); grid-column: 1 / -1; }
+  .d1 .saved-item .what b { color: var(--ink); }
+  .d1 .add { border: 2px dashed var(--line); border-radius: 18px; padding: .75rem; text-align: center; font-weight: 800; color: var(--muted); }
+  .d1 .warn { background: var(--card); border-radius: 22px; box-shadow: var(--shadow); padding: 1.1rem; }
+  .d1 .warn h3 { margin: 0 0 .35rem; font-size: 1.15rem; }
+  .d1 .warn p { margin: .2rem 0 .6rem; font-size: .88rem; color: var(--muted); }
+  .d1 .ranges { font-size: .82rem; border-collapse: collapse; width: 100%; }
+  .d1 .ranges td { padding: .25rem 0; border-top: 1px solid var(--line); }
+  .d1 .ranges td:last-child { text-align: right; }
+  .d1 .hint { font-size: .78rem; color: var(--muted); margin: 0; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html">All designs</a><a href="design-1.html" aria-current="page">1 · Cards</a><a href="design-2.html">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html">4 · Bins</a><a href="design-5.html">5 · This week first</a><a href="design-6.html">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Design 1 · Cards</h1>
+  <p>A familiar app-style flow. One question, then one bold answer card colored by your week, with supporting details in a list below.</p>
+  <p class="scenario">"Now" is <strong>Mon Jan 18, 2027, 8:15 AM ET</strong> (MLK Day, a Week A week) unless a screen says otherwise.</p>
+</div>
+<div class="tradeoffs">
+  <div><h3>Strengths</h3><ul><li>The answer reads in under a second</li><li>Room for holiday notes and extras</li></ul></div>
+  <div><h3>Tradeoffs</h3><ul><li>Conventional; not much personality</li><li>Doesn't show the pattern of weeks ahead</li></ul></div>
+</div>
+
+<div class="board">
+  <section class="shot"><h2>First visit</h2><p>The whole page is one question.</p>
+    <div class="phone d1"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="brand"><span class="brand-mark"></span>Bin Day</span><span class="pill-unofficial">Unofficial</span></div>
+      <div><h1>Is it recycling week?</h1><p class="sub">Enter your Swampscott address.</p></div>
+      <div><label>Street address</label><div class="input">e.g. 42 Humphrey St</div></div>
+      <button class="btn">Check my pickup</button>
+      <div class="spacer"></div>
+      <p class="foot">Unofficial. Based on the town's Street Directory &amp; 2027 Calendar.<br><a href="#">Town Trash &amp; Recycling page</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: trash only, holiday week</h2><p>The headline says what goes out. The date has the holiday delay applied.</p>
+    <div class="phone d1"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="brand"><span class="brand-mark"></span>Bin Day</span><button class="icon-btn">+ Address</button></div>
+      <div class="addr"><strong>42 Humphrey St</strong><span class="chip chip-b">Week B · Tuesdays</span></div>
+      <div class="answer"><div class="kicker">Next pickup</div><div class="big">Trash only</div><div class="when">Wednesday, Jan 20</div>
+        <div class="bins"><span class="bin">Trash</span><span class="bin off">Recycling</span></div></div>
+      <div class="note"><b>MLK Day delay:</b> pickups run one day late this week, so Tuesday moves to Wednesday.</div>
+      <div class="next"><div><span>Next recycling</span><span style="color:var(--b)">Tue, Jan 26</span></div><div><span>This week is</span><span>Week A</span></div><div><span>Next yard waste week</span><span>Apr 18 – 24</span></div></div>
+      <div class="spacer"></div>
+      <div class="links"><a href="#">Full calendar</a><a href="#">Remove address</a></div>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: today (Tue Jan 26, 7:00 AM)</h2><p>On pickup day it says "Today" all day. On a recycling week the card turns your week's color.</p>
+    <div class="phone d1"><div class="status-bar"><span>7:00</span></div><div class="app">
+      <div class="top"><span class="brand"><span class="brand-mark"></span>Bin Day</span><button class="icon-btn">+ Address</button></div>
+      <div class="addr"><strong>42 Humphrey St</strong><span class="chip chip-b">Week B · Tuesdays</span></div>
+      <div class="answer b"><div class="kicker">Today · Recycling week</div><div class="big">Trash + recycling</div><div class="when">Today, Tuesday Jan 26</div>
+        <div class="bins"><span class="bin">Trash</span><span class="bin">Recycling</span></div></div>
+      <div class="next"><div><span>Next pickup</span><span>Tue, Feb 2 · trash</span></div><div><span>Next recycling</span><span style="color:var(--b)">Tue, Feb 9</span></div><div><span>Drop-off Saturday</span><span>Jan 30</span></div></div>
+      <div class="spacer"></div>
+      <div class="links"><a href="#">Full calendar</a><a href="#">Remove address</a></div>
+    </div></div></section>
+
+  <section class="shot"><h2>Return visit: saved addresses</h2><p>No typing. The most recent address is the main answer; others are listed below.</p>
+    <div class="phone d1"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="brand"><span class="brand-mark"></span>Bin Day</span><span class="today">Mon, Jan 18</span></div>
+      <div class="answer"><div class="kicker">42 Humphrey St · Next pickup</div><div class="big">Trash only</div><div class="when">Wednesday, Jan 20 · holiday delay</div>
+        <div class="bins"><span class="bin">Trash</span><span class="bin off">Recycling</span></div></div>
+      <div class="saved-item"><strong>120 Walker Rd</strong><span class="chip chip-a">A · Wed</span><span class="what"><b>Trash + recycling</b> · Thu, Jan 21</span></div>
+      <div class="saved-item"><strong>8 Puritan Rd</strong><span class="chip chip-b">B · Thu</span><span class="what"><b>Trash only</b> · Fri, Jan 22</span></div>
+      <div class="add">+ Add another address</div>
+      <div class="spacer"></div>
+      <p class="foot">Saved on this device only.</p>
+    </div></div></section>
+
+  <section class="shot"><h2>Number not listed</h2><p>No guessing. Show the ranges the directory does list and point to the town.</p>
+    <div class="phone d1"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="brand"><span class="brand-mark"></span>Bin Day</span><span class="pill-unofficial">Unofficial</span></div>
+      <div class="warn"><h3>301 Humphrey St isn't listed</h3>
+        <p>Humphrey St is split across several pickup days, and the directory doesn't list 301. These are the odd-numbered ranges it does list:</p>
+        <table class="ranges"><tr><td>#193–267 odd</td><td>Wed · <b style="color:var(--b)">B</b></td></tr><tr><td>#269–287 odd</td><td>Wed · <b style="color:var(--b)">B</b></td></tr><tr><td>#471–729 odd</td><td>Thu · <b style="color:var(--b)">B</b></td></tr><tr><td>#849–1111 odd</td><td>Fri · <b style="color:var(--a)">A</b></td></tr></table></div>
+      <p class="hint">Not sure? Republic Services: 781-289-0500 · <a href="#">Town Trash &amp; Recycling page</a></p>
+      <button class="btn" style="background:var(--card);color:var(--ink);box-shadow:var(--shadow)">Try another address</button>
+    </div></div></section>
+</div>
+</main>
+</body>
+</html>

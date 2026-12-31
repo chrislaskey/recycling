@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookup mockups · Bin Day Swampscott</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .mix { width: 100%; border-collapse: collapse; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; font-size: .88rem; }
+  .mix th, .mix td { padding: .55rem .8rem; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  .mix thead th { border-top: 0; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: var(--paper); }
+  .mix tbody th { font-weight: 800; white-space: nowrap; }
+  .wrap { overflow-x: auto; margin-bottom: 3rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html" aria-current="page">All designs</a><a href="design-1.html">1 · Cards</a><a href="design-2.html">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html">4 · Bins</a><a href="design-5.html">5 · This week first</a><a href="design-6.html">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Lookup page: six directions</h1>
+  <p>Every design shows the same flow: first visit (one address field), an answer in a holiday week, the answer on pickup day ("Today" all day), a return visit with saved addresses, and a house number that isn't listed. "Now" is Mon Jan 18, 2027 (MLK Day, Week A). Every date is computed from the parsed town data.</p>
+</div>
+
+<div class="gallery">
+  <a href="design-1.html"><span class="num">Design 1</span><h2>Cards</h2><p>App-style: one question, then a bold answer card colored by your week, with details listed below.</p><div class="swatch" style="background:linear-gradient(90deg,var(--ink) 50%,var(--b) 50%)"></div></a>
+  <a href="design-2.html"><span class="num">Design 2</span><h2>Week strip</h2><p>Your week as seven days with the pickup lit up, plus the next six weeks as A/B stripes.</p><div class="swatch" style="background:repeating-linear-gradient(90deg,var(--a-soft) 0 20px,var(--b-soft) 20px 40px)"></div></a>
+  <a href="design-3.html"><span class="num">Design 3</span><h2>Big type</h2><p>Dark and typographic. The answer is one large sentence: "Wednesday. Just trash this time."</p><div class="swatch" style="background:#15171c"></div></a>
+  <a href="design-4.html"><span class="num">Design 4</span><h2>Bins</h2><p>Playful drawn bins at the curb, out or waiting, with an "In 2 days" countdown.</p><div class="swatch" style="background:var(--brand)"></div></a>
+  <a href="design-5.html"><span class="num">Design 5</span><h2>This week first</h2><p>Opens with "This week is Week A" for everyone; your address personalizes it. Saved addresses become tiles.</p><div class="swatch" style="background:var(--a)"></div></a>
+  <a href="design-6.html"><span class="num">Design 6</span><h2>Agenda</h2><p>A timeline of your pickups plus town events (holidays, drop-offs), with .ics calendar export.</p><div class="swatch" style="background:linear-gradient(90deg,var(--holiday) 30%,var(--paper) 30%)"></div></a>
+</div>
+
+<h2>Mix and match</h2>
+<p style="color:var(--muted);margin-top:-.4rem">The pieces that differ between designs, so you can pick one per row.</p>
+<div class="wrap">
+<table class="mix">
+  <thead><tr><th>Piece</th><th>1 Cards</th><th>2 Week strip</th><th>3 Big type</th><th>4 Bins</th><th>5 This week first</th><th>6 Agenda</th></tr></thead>
+  <tbody>
+    <tr><th>Before typing</th><td>Question only</td><td>Faded week preview</td><td>"I live at ___"</td><td>Empty curb</td><td>This week's letter for everyone</td><td>Town events list</td></tr>
+    <tr><th>Main answer</th><td>"Trash only" card + date</td><td>Sentence + 7-day strip</td><td>"Wednesday." headline</td><td>Bins out / waiting + countdown</td><td>Verdict under the week banner</td><td>Pinned next item</td></tr>
+    <tr><th>Looking ahead</th><td>Next recycling row</td><td>Next 6 weeks</td><td>One line</td><td>Next recycling under the bin</td><td>Next week's letter</td><td>Full timeline</td></tr>
+    <tr><th>Holiday delay</th><td>Purple note</td><td>Holiday marked in the strip</td><td>Pill</td><td>Banner</td><td>Pill in the banner</td><td>Holiday row + tag on the pickup</td></tr>
+    <tr><th>Several addresses</th><td>Main card + list</td><td>Tabs</td><td>Swipe pages</td><td>List with mini bins</td><td>Tile grid</td><td>Filter chips, merged list</td></tr>
+    <tr><th>Extras</th><td>Yard waste, drop-off rows</td><td>None</td><td>None</td><td>Drop-off banner</td><td>None</td><td>Drop-off, holidays, .ics export</td></tr>
+    <tr><th>Mood</th><td>Clean app</td><td>Calendar-y, light</td><td>Dark, editorial</td><td>Playful</td><td>Bold color block</td><td>Utility</td></tr>
+  </tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

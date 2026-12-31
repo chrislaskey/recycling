@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design 4 · Bins · Bin Day mockups</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .d4 { background: #eef6f0; }
+  .d4 .app { gap: .85rem; }
+  .d4 .top { display: flex; justify-content: space-between; align-items: center; }
+  .d4 .logo { font-weight: 900; font-size: 1.05rem; color: var(--brand); letter-spacing: -.01em; }
+  .d4 .tagline { font-size: .72rem; font-weight: 800; color: var(--brand); background: #d6ebdd; padding: .15rem .55rem; border-radius: 999px; }
+  /* illustrated bins */
+  .d4 .yard { display: flex; justify-content: center; align-items: flex-end; gap: 1.4rem; padding: .6rem 0 .2rem; position: relative; }
+  .d4 .yard::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: .15rem; height: 6px; border-radius: 3px; background: #cfe3d5; }
+  .d4 .bin { --c: #3d4450; width: 5.2rem; position: relative; display: flex; flex-direction: column; align-items: center; z-index: 1; }
+  .d4 .bin .lid { width: 108%; height: .85rem; border-radius: 6px 6px 3px 3px; background: var(--c); filter: brightness(.85); }
+  .d4 .bin .body {
+    width: 100%; height: 6.2rem; background: var(--c); margin-top: 2px;
+    clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%); border-radius: 0 0 10px 10px;
+    display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 1.6rem;
+  }
+  .d4 .bin .wheels { display: flex; justify-content: space-between; width: 80%; margin-top: -4px; }
+  .d4 .bin .wheels i { width: .8rem; height: .8rem; border-radius: 50%; background: #23262d; }
+  .d4 .bin .cap { margin-top: .4rem; font-size: .72rem; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; color: var(--ink); text-align: center; line-height: 1.2; }
+  .d4 .bin .cap small { display: block; font-weight: 700; color: var(--muted); text-transform: none; letter-spacing: 0; font-size: .72rem; }
+  .d4 .bin.rec-b { --c: var(--b); }
+  .d4 .bin.rec-a { --c: var(--a); }
+  .d4 .bin.wait { opacity: .35; filter: grayscale(.6); transform: translateY(-.5rem) scale(.92); }
+  .d4 .bin.go { animation: hop 1.6s ease-in-out infinite; }
+  @keyframes hop { 0%, 70%, 100% { transform: translateY(0); } 80% { transform: translateY(-8px); } 90% { transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { .d4 .bin.go { animation: none; } }
+  .d4 .count { text-align: center; }
+  .d4 .count .n { font-size: 2.6rem; font-weight: 900; letter-spacing: -.03em; line-height: 1; }
+  .d4 .count .n.today { color: var(--b); }
+  .d4 .count .d { font-weight: 800; font-size: 1rem; margin-top: .2rem; }
+  .d4 .count .s { font-size: .85rem; color: var(--muted); margin-top: .1rem; }
+  .d4 .banner { background: #fff; border-radius: 14px; padding: .55rem .8rem; font-size: .82rem; font-weight: 700; display: flex; gap: .5rem; align-items: center; }
+  .d4 .banner .dot { width: .7rem; height: .7rem; border-radius: 50%; background: var(--holiday); flex: none; }
+  .d4 .addrbar { display: flex; justify-content: space-between; align-items: center; background: #fff; border-radius: 14px; padding: .55rem .8rem; font-weight: 800; font-size: .92rem; }
+  .d4 .addrbar small { font-size: .72rem; font-weight: 800; padding: .1rem .5rem; border-radius: 999px; }
+  .d4 .addrbar small.b { background: var(--b-soft); color: var(--b); }
+  .d4 .addrbar small.a { background: var(--a-soft); color: var(--a); }
+  .d4 h1 { font-size: 1.7rem; line-height: 1.1; text-align: center; margin: .2rem 0 0; letter-spacing: -.02em; }
+  .d4 .lead { text-align: center; color: var(--muted); margin: 0; font-size: .92rem; }
+  .d4 .field { background: #fff; border-radius: 16px; padding: .85rem 1rem; font-size: 1.05rem; color: #a7a39b; border: 2px solid #cfe3d5; }
+  .d4 .btn { background: var(--brand); color: #fff; border-radius: 16px; padding: .85rem; text-align: center; font-weight: 900; font-size: 1.05rem; }
+  .d4 .foot { font-size: .7rem; color: var(--muted); text-align: center; margin: 0; }
+  .d4 .mini { display: grid; grid-template-columns: auto 1fr auto; gap: .7rem; align-items: center; background: #fff; border-radius: 16px; padding: .6rem .8rem; }
+  .d4 .mini .pair { display: flex; gap: 3px; align-items: flex-end; }
+  .d4 .mini .pair i { width: .9rem; height: 1.3rem; border-radius: 2px 2px 4px 4px; background: #3d4450; }
+  .d4 .mini .pair i.r { background: var(--a); }
+  .d4 .mini .pair i.rb { background: var(--b); }
+  .d4 .mini .pair i.off { opacity: .25; }
+  .d4 .mini b { display: block; font-size: .92rem; }
+  .d4 .mini span { font-size: .8rem; color: var(--muted); }
+  .d4 .mini .when { font-weight: 900; font-size: .85rem; text-align: right; color: var(--ink); }
+  .d4 .mini.big { padding: .8rem; box-shadow: 0 0 0 2px var(--brand) inset; }
+  .d4 .q { font-size: 3rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html">All designs</a><a href="design-1.html">1 · Cards</a><a href="design-2.html">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html" aria-current="page">4 · Bins</a><a href="design-5.html">5 · This week first</a><a href="design-6.html">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Design 4 · Bins</h1>
+  <p>Playful and literal. The answer is drawn as the bins at the curb: the ones going out stand tall, and the one that waits is faded. A countdown ("in 2 days") replaces date math.</p>
+  <p class="scenario">"Now" is <strong>Mon Jan 18, 2027, 8:15 AM ET</strong> (MLK Day, a Week A week) unless a screen says otherwise.</p>
+</div>
+<div class="tradeoffs">
+  <div><h3>Strengths</h3><ul><li>Understood without reading, even by kids</li><li>Friendly, memorable personality</li></ul></div>
+  <div><h3>Tradeoffs</h3><ul><li>Drawn bins take vertical space</li><li>Real Swampscott bins may not match the colors</li></ul></div>
+</div>
+
+<div class="board">
+  <section class="shot"><h2>First visit</h2><p>The empty curb invites you to fill it in.</p>
+    <div class="phone d4"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="logo">Bin Day</span><span class="tagline">unofficial</span></div>
+      <div class="yard"><div class="bin wait"><div class="lid"></div><div class="body">?</div><div class="wheels"><i></i><i></i></div></div><div class="bin wait"><div class="lid"></div><div class="body">?</div><div class="wheels"><i></i><i></i></div></div></div>
+      <h1>Which bins go out?</h1>
+      <p class="lead">Tell us your Swampscott address.</p>
+      <div class="field">e.g. 42 Humphrey St</div>
+      <div class="btn">Show my bins</div>
+      <div class="spacer"></div>
+      <p class="foot">Unofficial · from the town's directory &amp; calendar · <a href="#">town page</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: holiday week, trash only</h2><p>The trash bin is out and the recycling bin waits for next week.</p>
+    <div class="phone d4"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="addrbar"><span>42 Humphrey St</span><small class="b">Week B · Tue</small></div>
+      <div class="count"><div class="n">In 2 days</div><div class="d">Wednesday, Jan 20</div></div>
+      <div class="yard">
+        <div class="bin"><div class="lid"></div><div class="body">T</div><div class="wheels"><i></i><i></i></div><div class="cap">Trash<small>goes out</small></div></div>
+        <div class="bin rec-b wait"><div class="lid"></div><div class="body">♻</div><div class="wheels"><i></i><i></i></div><div class="cap">Recycling<small>next week · Tue 26</small></div></div>
+      </div>
+      <div class="banner"><span class="dot"></span>MLK Day: everything runs one day late this week.</div>
+      <div class="spacer"></div>
+      <p class="foot"><a href="#">Full calendar</a> · <a href="#">Change address</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: today (Tue Jan 26, 7:00 AM)</h2><p>"Today!" and both bins hop. A small animation that's off when the device asks for reduced motion.</p>
+    <div class="phone d4"><div class="status-bar"><span>7:00</span></div><div class="app">
+      <div class="addrbar"><span>42 Humphrey St</span><small class="b">Week B · Tue</small></div>
+      <div class="count"><div class="n today">Today!</div><div class="d">Tuesday, Jan 26</div><div class="s">Both bins go out.</div></div>
+      <div class="yard">
+        <div class="bin go"><div class="lid"></div><div class="body">T</div><div class="wheels"><i></i><i></i></div><div class="cap">Trash</div></div>
+        <div class="bin rec-b go" style="animation-delay:.15s"><div class="lid"></div><div class="body">♻</div><div class="wheels"><i></i><i></i></div><div class="cap">Recycling</div></div>
+      </div>
+      <div class="banner" style="background:#fff7ea"><span class="dot" style="background:var(--ink)"></span>Drop-off Saturday Jan 30: styrofoam, cardboard &amp; metal</div>
+      <div class="spacer"></div>
+      <p class="foot"><a href="#">Full calendar</a> · <a href="#">Change address</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Return visit: saved addresses</h2><p>Each saved address gets a mini bin pair, so the list is easy to scan.</p>
+    <div class="phone d4"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span class="logo">Bin Day</span><span class="tagline">Mon, Jan 18</span></div>
+      <div class="mini big"><span class="pair"><i></i><i class="rb off"></i></span><div><b>42 Humphrey St</b><span>Trash only</span></div><span class="when">Wed<br>in 2 days</span></div>
+      <div class="mini"><span class="pair"><i></i><i class="r"></i></span><div><b>120 Walker Rd</b><span>Trash + recycling</span></div><span class="when">Thu<br>in 3 days</span></div>
+      <div class="mini"><span class="pair"><i></i><i class="rb off"></i></span><div><b>8 Puritan Rd</b><span>Trash only</span></div><span class="when">Fri<br>in 4 days</span></div>
+      <div class="banner"><span class="dot"></span>MLK Day: everything runs one day late this week.</div>
+      <div class="field" style="text-align:center;font-weight:800;color:var(--brand);border-style:dashed">+ Add an address</div>
+      <div class="spacer"></div>
+      <p class="foot">Saved on this phone only.</p>
+    </div></div></section>
+
+  <section class="shot"><h2>Number not listed</h2><p>Bins with question marks, the listed ranges, and who to call.</p>
+    <div class="phone d4"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="addrbar"><span>301 Humphrey St</span><small style="background:#eee">not listed</small></div>
+      <div class="yard"><div class="bin wait"><div class="lid"></div><div class="body">?</div><div class="wheels"><i></i><i></i></div></div><div class="bin wait"><div class="lid"></div><div class="body">?</div><div class="wheels"><i></i><i></i></div></div></div>
+      <h1 style="font-size:1.3rem">We couldn't find 301 on Humphrey St.</h1>
+      <p class="lead">The town lists these odd-numbered ranges:<br><b>#193–287</b> Wed · B &nbsp; <b>#471–729</b> Thu · B &nbsp; <b>#849–1111</b> Fri · A</p>
+      <div class="spacer"></div>
+      <div class="btn">Try another address</div>
+      <p class="foot">Republic Services: 781-289-0500 · <a href="#">town page</a></p>
+    </div></div></section>
+</div>
+</main>
+</body>
+</html>

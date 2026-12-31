@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design 6 · Agenda · Bin Day mockups</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .d6 { background: #fff; }
+  .d6 .app { gap: .75rem; }
+  .d6 .top { display: flex; justify-content: space-between; align-items: center; }
+  .d6 .top b { font-size: 1.05rem; }
+  .d6 .top small { font-size: .72rem; color: var(--muted); font-weight: 700; }
+  .d6 .field { background: var(--paper); border-radius: 12px; padding: .7rem .85rem; color: #a7a39b; font-size: 1rem; }
+  .d6 .field.filled { color: var(--ink); font-weight: 700; display: flex; justify-content: space-between; }
+  .d6 .field.filled span:last-child { font-size: .72rem; font-weight: 800; padding: .1rem .5rem; border-radius: 999px; background: var(--b-soft); color: var(--b); align-self: center; }
+  .d6 h1 { font-size: 1.45rem; margin: .3rem 0 0; letter-spacing: -.02em; }
+  .d6 .lede { margin: .1rem 0 0; color: var(--muted); font-size: .9rem; }
+  .d6 .sec { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 800; color: var(--muted); margin: .2rem 0 -.3rem; }
+  .d6 .agenda { display: flex; flex-direction: column; }
+  .d6 .ev { display: grid; grid-template-columns: 2.6rem 1fr; gap: .7rem; padding: .5rem 0; border-top: 1px solid var(--line); align-items: start; }
+  .d6 .ev:first-child { border-top: 0; }
+  .d6 .date { text-align: center; line-height: 1; }
+  .d6 .date small { display: block; font-size: .62rem; font-weight: 800; text-transform: uppercase; color: var(--muted); letter-spacing: .05em; }
+  .d6 .date b { font-size: 1.25rem; font-weight: 900; }
+  .d6 .what b { display: block; font-size: .92rem; }
+  .d6 .what span { font-size: .78rem; color: var(--muted); }
+  .d6 .what .tags { display: flex; gap: .25rem; margin-top: .2rem; flex-wrap: wrap; }
+  .d6 .t { font-size: .66rem; font-weight: 800; padding: .08rem .45rem; border-radius: 999px; background: var(--paper); color: var(--ink); }
+  .d6 .t.rb { background: var(--b); color: #fff; }
+  .d6 .t.ra { background: var(--a); color: #fff; }
+  .d6 .t.hol { background: var(--holiday-soft); color: var(--holiday); }
+  .d6 .t.who { background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); }
+  .d6 .ev.next { background: var(--paper); border-radius: 14px; border-top-color: transparent; padding: .65rem .6rem; margin: 0 -.6rem; }
+  .d6 .ev.next + .ev { border-top-color: transparent; }
+  .d6 .ev.next .what b { font-size: 1.1rem; }
+  .d6 .ev.next .date b { font-size: 1.5rem; }
+  .d6 .ev.town .what b { font-weight: 700; color: var(--muted); }
+  .d6 .ev.hol .what b { color: var(--holiday); }
+  .d6 .ev.today { background: var(--b-soft); }
+  .d6 .badge { font-size: .62rem; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; color: var(--brand); }
+  .d6 .actions { display: flex; gap: .5rem; }
+  .d6 .actions span { flex: 1; text-align: center; font-size: .8rem; font-weight: 800; padding: .55rem; border-radius: 10px; background: var(--paper); }
+  .d6 .chips { display: flex; gap: .3rem; overflow: hidden; }
+  .d6 .chips span { font-size: .75rem; font-weight: 800; padding: .3rem .65rem; border-radius: 999px; background: var(--paper); white-space: nowrap; }
+  .d6 .chips span.on { background: var(--ink); color: #fff; }
+  .d6 .notice { background: var(--paper); border-radius: 14px; padding: .75rem .85rem; font-size: .85rem; }
+  .d6 .notice b { display: block; font-size: .98rem; margin-bottom: .2rem; }
+  .d6 .foot { font-size: .7rem; color: var(--muted); text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html">All designs</a><a href="design-1.html">1 · Cards</a><a href="design-2.html">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html">4 · Bins</a><a href="design-5.html">5 · This week first</a><a href="design-6.html" aria-current="page">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Design 6 · Agenda</h1>
+  <p>A calendar-app style timeline of what's coming up: your pickups plus the town events that matter, such as holidays, drop-off Saturdays, yard waste and hazardous waste days. The next item is pinned at the top. "Add to calendar" exports an .ics file, which a static site can do with no server.</p>
+  <p class="scenario">"Now" is <strong>Mon Jan 18, 2027, 8:15 AM ET</strong> (MLK Day, a Week A week) unless a screen says otherwise.</p>
+</div>
+<div class="tradeoffs">
+  <div><h3>Strengths</h3><ul><li>Shows everything from the calendar, not just your bin day</li><li>Export to your phone's calendar means you might never need to come back</li></ul></div>
+  <div><h3>Tradeoffs</h3><ul><li>Densest design; the main answer competes with the list</li><li>Merging several addresses makes the list long</li></ul></div>
+</div>
+
+<div class="board">
+  <section class="shot"><h2>First visit</h2><p>Town-wide events are useful before you even type.</p>
+    <div class="phone d6"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><b>Bin Day</b><small>Unofficial · Swampscott</small></div>
+      <div><h1>What's coming up?</h1><p class="lede">Add your address to see your pickups.</p></div>
+      <div class="field">e.g. 42 Humphrey St</div>
+      <div class="sec">Around town</div>
+      <div class="agenda">
+        <div class="ev town hol"><div class="date"><small>Today</small><b>18</b></div><div class="what"><b>MLK Day</b><span>All pickups run one day late this week</span></div></div>
+        <div class="ev town"><div class="date"><small>Sat</small><b>30</b></div><div class="what"><b>Drop-off: styrofoam, cardboard &amp; metal</b><span>DPW Yard, 200 Paradise Rd · 8 AM–12 PM</span></div></div>
+        <div class="ev town hol"><div class="date"><small>Mon Feb</small><b>15</b></div><div class="what"><b>Presidents Day</b><span>Pickups one day late that week</span></div></div>
+        <div class="ev town"><div class="date"><small>Sat Feb</small><b>27</b></div><div class="what"><b>Drop-off Saturday</b><span>DPW Yard · 8 AM–12 PM</span></div></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="foot">From the town's directory &amp; 2027 calendar · <a href="#">town page</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: holiday week, trash only</h2><p>The next pickup is pinned. Your pickups and town events interleave below it.</p>
+    <div class="phone d6"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="field filled"><span>42 Humphrey St</span><span>Week B · Tue</span></div>
+      <div class="agenda">
+        <div class="ev next"><div class="date"><small>Wed</small><b>20</b></div><div class="what"><span class="badge">Next pickup</span><b>Trash only</b><div class="tags"><span class="t">Trash</span><span class="t hol">MLK Day delay</span></div></div></div>
+        <div class="ev"><div class="date"><small>Tue</small><b>26</b></div><div class="what"><b>Trash + recycling</b><div class="tags"><span class="t">Trash</span><span class="t rb">Recycling</span></div></div></div>
+        <div class="ev town"><div class="date"><small>Sat</small><b>30</b></div><div class="what"><b>Drop-off Saturday</b><span>Styrofoam, cardboard &amp; metal · DPW Yard</span></div></div>
+        <div class="ev"><div class="date"><small>Tue Feb</small><b>2</b></div><div class="what"><b>Trash</b></div></div>
+        <div class="ev"><div class="date"><small>Tue Feb</small><b>9</b></div><div class="what"><b>Trash + recycling</b><div class="tags"><span class="t">Trash</span><span class="t rb">Recycling</span></div></div></div>
+        <div class="ev town hol"><div class="date"><small>Mon Feb</small><b>15</b></div><div class="what"><b>Presidents Day</b><span>Your pickup moves to Wed Feb 17</span></div></div>
+      </div>
+      <div class="spacer"></div>
+      <div class="actions"><span>📅 Add to calendar</span><span>Full calendar</span></div>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: today (Tue Jan 26, 7:00 AM)</h2><p>Today's item is highlighted in your week's color and stays pinned all day.</p>
+    <div class="phone d6"><div class="status-bar"><span>7:00</span></div><div class="app">
+      <div class="field filled"><span>42 Humphrey St</span><span>Week B · Tue</span></div>
+      <div class="agenda">
+        <div class="ev next today"><div class="date"><small>Today</small><b>26</b></div><div class="what"><span class="badge" style="color:var(--b)">Today</span><b>Trash + recycling</b><div class="tags"><span class="t">Trash</span><span class="t rb">Recycling</span></div></div></div>
+        <div class="ev town"><div class="date"><small>Sat</small><b>30</b></div><div class="what"><b>Drop-off Saturday</b><span>Styrofoam, cardboard &amp; metal · DPW Yard</span></div></div>
+        <div class="ev"><div class="date"><small>Tue Feb</small><b>2</b></div><div class="what"><b>Trash</b></div></div>
+        <div class="ev"><div class="date"><small>Tue Feb</small><b>9</b></div><div class="what"><b>Trash + recycling</b><div class="tags"><span class="t">Trash</span><span class="t rb">Recycling</span></div></div></div>
+        <div class="ev town hol"><div class="date"><small>Mon Feb</small><b>15</b></div><div class="what"><b>Presidents Day</b><span>Your pickup moves to Wed Feb 17</span></div></div>
+        <div class="ev"><div class="date"><small>Wed Feb</small><b>17</b></div><div class="what"><b>Trash</b><div class="tags"><span class="t hol">Holiday delay</span></div></div></div>
+      </div>
+      <div class="spacer"></div>
+      <div class="actions"><span>📅 Add to calendar</span><span>Full calendar</span></div>
+    </div></div></section>
+
+  <section class="shot"><h2>Return visit: saved addresses</h2><p>Filter chips choose one address or "All", which merges them into one list.</p>
+    <div class="phone d6"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><b>Bin Day</b><small>Mon, Jan 18</small></div>
+      <div class="chips"><span class="on">All</span><span>42 Humphrey</span><span>120 Walker</span><span>8 Puritan</span><span>+</span></div>
+      <div class="agenda">
+        <div class="ev town hol"><div class="date"><small>Today</small><b>18</b></div><div class="what"><b>MLK Day</b><span>All pickups run one day late this week</span></div></div>
+        <div class="ev next"><div class="date"><small>Wed</small><b>20</b></div><div class="what"><span class="badge">Next</span><b>Trash only</b><div class="tags"><span class="t who">42 Humphrey</span><span class="t hol">delay</span></div></div></div>
+        <div class="ev"><div class="date"><small>Thu</small><b>21</b></div><div class="what"><b>Trash + recycling</b><div class="tags"><span class="t who">120 Walker</span><span class="t ra">Recycling</span><span class="t hol">delay</span></div></div></div>
+        <div class="ev"><div class="date"><small>Fri</small><b>22</b></div><div class="what"><b>Trash only</b><div class="tags"><span class="t who">8 Puritan</span><span class="t hol">delay</span></div></div></div>
+        <div class="ev"><div class="date"><small>Tue</small><b>26</b></div><div class="what"><b>Trash + recycling</b><div class="tags"><span class="t who">42 Humphrey</span><span class="t rb">Recycling</span></div></div></div>
+        <div class="ev"><div class="date"><small>Wed</small><b>27</b></div><div class="what"><b>Trash only</b><div class="tags"><span class="t who">120 Walker</span></div></div></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="foot">Saved on this device only.</p>
+    </div></div></section>
+
+  <section class="shot"><h2>Number not listed</h2><p>The town events still show, so the page is useful even without a match.</p>
+    <div class="phone d6"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="field filled"><span>301 Humphrey St</span><span style="background:#eee;color:var(--muted)">not listed</span></div>
+      <div class="notice"><b>301 isn't in the town's list.</b>Humphrey St odd numbers listed: #193–287 Wed · B, #471–729 Thu · B, #849–1111 Fri · A. Republic Services: 781-289-0500.</div>
+      <div class="sec">Around town</div>
+      <div class="agenda">
+        <div class="ev town hol"><div class="date"><small>Today</small><b>18</b></div><div class="what"><b>MLK Day</b><span>All pickups run one day late this week</span></div></div>
+        <div class="ev town"><div class="date"><small>Sat</small><b>30</b></div><div class="what"><b>Drop-off Saturday</b><span>DPW Yard · 8 AM–12 PM</span></div></div>
+        <div class="ev town hol"><div class="date"><small>Mon Feb</small><b>15</b></div><div class="what"><b>Presidents Day</b><span>Pickups one day late that week</span></div></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="foot"><a href="#">Town Trash &amp; Recycling page</a></p>
+    </div></div></section>
+</div>
+</main>
+</body>
+</html>

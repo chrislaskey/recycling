@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design 2 · Week strip · Bin Day mockups</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .d2 { background: #fff; }
+  .d2 .top { display: flex; justify-content: space-between; align-items: center; font-weight: 800; }
+  .d2 .top small { font-weight: 600; color: var(--muted); font-size: .78rem; }
+  .d2 .search { display: flex; align-items: center; gap: .5rem; background: var(--paper); border-radius: 12px; padding: .7rem .85rem; font-size: 1rem; color: #a7a39b; }
+  .d2 .search.filled { color: var(--ink); font-weight: 700; }
+  .d2 .search::before { content: "⌕"; font-size: 1.1rem; color: var(--muted); }
+  .d2 h1 { font-size: 1.55rem; margin: .4rem 0 0; letter-spacing: -.02em; }
+  .d2 .lede { color: var(--muted); margin: .2rem 0 0; font-size: .92rem; }
+  /* week strip */
+  .d2 .strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .d2 .day { border-radius: 12px; background: var(--paper); text-align: center; padding: .45rem 0 .5rem; font-size: .7rem; color: var(--muted); font-weight: 700; position: relative; }
+  .d2 .day b { display: block; font-size: 1.05rem; color: var(--ink); margin-top: .1rem; }
+  .d2 .day.hol { background: var(--holiday-soft); color: var(--holiday); }
+  .d2 .day.hol::after { content: "holiday"; display: block; font-size: .55rem; text-transform: uppercase; letter-spacing: .04em; }
+  .d2 .day.pick { background: var(--ink); color: #fff; }
+  .d2 .day.pick b { color: #fff; }
+  .d2 .day.pick.rec-b { background: var(--b); }
+  .d2 .day.pick.rec-a { background: var(--a); }
+  .d2 .day.today { box-shadow: 0 0 0 2px var(--ink) inset; }
+  .d2 .day .ic { display: block; font-size: .6rem; margin-top: .15rem; text-transform: uppercase; letter-spacing: .03em; }
+  .d2 .strip.ghost .day { opacity: .45; }
+  .d2 .say { font-size: 1.15rem; font-weight: 800; line-height: 1.3; margin: 0; }
+  .d2 .say em { font-style: normal; color: var(--holiday); }
+  .d2 .say .b { color: var(--b); }
+  .d2 .say .a { color: var(--a); }
+  .d2 .meta { display: flex; gap: .4rem; flex-wrap: wrap; }
+  .d2 .tag { font-size: .72rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; background: var(--paper); }
+  .d2 .tag.b { background: var(--b-soft); color: var(--b); }
+  .d2 .tag.a { background: var(--a-soft); color: var(--a); }
+  /* weeks ahead */
+  .d2 .ahead h3 { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 .35rem; }
+  .d2 .wk { display: grid; grid-template-columns: 1.6rem 1fr auto; align-items: center; gap: .6rem; padding: .48rem .6rem; border-radius: 10px; font-size: .86rem; margin-bottom: 3px; }
+  .d2 .wk .l { font-weight: 800; }
+  .d2 .wk.A { background: var(--a-soft); } .d2 .wk.A .l { color: var(--a); }
+  .d2 .wk.B { background: var(--b-soft); } .d2 .wk.B .l { color: var(--b); }
+  .d2 .wk .what { font-weight: 700; font-size: .78rem; }
+  .d2 .wk .what i { font-style: normal; color: var(--holiday); }
+  .d2 .seg { display: flex; background: var(--paper); border-radius: 12px; padding: 3px; gap: 3px; font-size: .78rem; font-weight: 700; }
+  .d2 .seg span { flex: 1; text-align: center; padding: .4rem .2rem; border-radius: 9px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .d2 .seg span.on { background: #fff; color: var(--ink); box-shadow: var(--shadow); }
+  .d2 .seg span.add { flex: 0 0 2rem; }
+  .d2 .empty { background: var(--paper); border-radius: 14px; padding: .9rem; font-size: .88rem; }
+  .d2 .empty b { display: block; font-size: 1rem; margin-bottom: .25rem; }
+  .d2 .foot { font-size: .7rem; color: var(--muted); text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html">All designs</a><a href="design-1.html">1 · Cards</a><a href="design-2.html" aria-current="page">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html">4 · Bins</a><a href="design-5.html">5 · This week first</a><a href="design-6.html">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Design 2 · Week strip</h1>
+  <p>The answer is a picture of your week: seven days with your pickup day lit up and holidays marked. Below it, the next six weeks as A/B stripes, so the every-other-week rhythm is obvious.</p>
+  <p class="scenario">"Now" is <strong>Mon Jan 18, 2027, 8:15 AM ET</strong> (MLK Day, a Week A week) unless a screen says otherwise.</p>
+</div>
+<div class="tradeoffs">
+  <div><h3>Strengths</h3><ul><li>Shows <em>why</em> pickup moved (holiday sits right before it)</li><li>Teaches the A/B rhythm; you can plan ahead</li></ul></div>
+  <div><h3>Tradeoffs</h3><ul><li>More to read than a single answer</li><li>The seven-day strip is tight on small phones</li></ul></div>
+</div>
+
+<div class="board">
+  <section class="shot"><h2>First visit</h2><p>The search box sits on top of a faded week, which hints at what you'll get.</p>
+    <div class="phone d2"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span>Bin Day</span><small>Unofficial</small></div>
+      <div><h1>Your bin week, at a glance.</h1><p class="lede">Type your Swampscott address.</p></div>
+      <div class="search">42 Humphrey St</div>
+      <div class="strip ghost">
+        <div class="day">S<b>17</b></div><div class="day">M<b>18</b></div><div class="day">T<b>19</b></div><div class="day">W<b>20</b></div><div class="day">T<b>21</b></div><div class="day">F<b>22</b></div><div class="day">S<b>23</b></div>
+      </div>
+      <div class="ahead">
+        <div class="wk A" style="opacity:.5"><span class="l">A</span><span>Week of Jan 17</span><span></span></div>
+        <div class="wk B" style="opacity:.4"><span class="l">B</span><span>Week of Jan 24</span><span></span></div>
+        <div class="wk A" style="opacity:.3"><span class="l">A</span><span>Week of Jan 31</span><span></span></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="foot">Unofficial · from the town's Street Directory &amp; 2027 Calendar · <a href="#">town page</a></p>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: holiday week, trash only</h2><p>Monday's holiday pushes Tuesday to Wednesday. You can see that in the strip.</p>
+    <div class="phone d2"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="search filled">42 Humphrey St</div>
+      <div class="meta"><span class="tag b">Week B</span><span class="tag">Tuesdays</span></div>
+      <p class="say">Trash goes out <u>Wednesday</u>. <em>MLK Day</em> pushes pickups a day.</p>
+      <div class="strip">
+        <div class="day">S<b>17</b></div><div class="day hol">M<b>18</b></div><div class="day">T<b>19</b></div><div class="day pick">W<b>20</b><span class="ic">trash</span></div><div class="day">T<b>21</b></div><div class="day">F<b>22</b></div><div class="day">S<b>23</b></div>
+      </div>
+      <div class="ahead"><h3>Next six weeks</h3>
+        <div class="wk A"><span class="l">A</span><span>Wed Jan 20</span><span class="what">Trash <i>· delay</i></span></div>
+        <div class="wk B"><span class="l">B</span><span>Tue Jan 26</span><span class="what">Trash + recycling</span></div>
+        <div class="wk A"><span class="l">A</span><span>Tue Feb 2</span><span class="what">Trash</span></div>
+        <div class="wk B"><span class="l">B</span><span>Tue Feb 9</span><span class="what">Trash + recycling</span></div>
+        <div class="wk A"><span class="l">A</span><span>Wed Feb 17</span><span class="what">Trash <i>· delay</i></span></div>
+        <div class="wk B"><span class="l">B</span><span>Tue Feb 23</span><span class="what">Trash + recycling</span></div>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: today (Tue Jan 26, 7:00 AM)</h2><p>Today has a ring around it and fills with your week's color because it's a recycling day.</p>
+    <div class="phone d2"><div class="status-bar"><span>7:00</span></div><div class="app">
+      <div class="search filled">42 Humphrey St</div>
+      <div class="meta"><span class="tag b">Week B</span><span class="tag">Tuesdays</span></div>
+      <p class="say">Today: trash <span class="b">+ recycling</span>.</p>
+      <div class="strip">
+        <div class="day">S<b>24</b></div><div class="day">M<b>25</b></div><div class="day pick rec-b today">T<b>26</b><span class="ic">both</span></div><div class="day">W<b>27</b></div><div class="day">T<b>28</b></div><div class="day">F<b>29</b></div><div class="day">S<b>30</b></div>
+      </div>
+      <div class="ahead"><h3>Next six weeks</h3>
+        <div class="wk B"><span class="l">B</span><span>Today</span><span class="what">Trash + recycling</span></div>
+        <div class="wk A"><span class="l">A</span><span>Tue Feb 2</span><span class="what">Trash</span></div>
+        <div class="wk B"><span class="l">B</span><span>Tue Feb 9</span><span class="what">Trash + recycling</span></div>
+        <div class="wk A"><span class="l">A</span><span>Wed Feb 17</span><span class="what">Trash <i>· delay</i></span></div>
+        <div class="wk B"><span class="l">B</span><span>Tue Feb 23</span><span class="what">Trash + recycling</span></div>
+        <div class="wk A"><span class="l">A</span><span>Tue Mar 2</span><span class="what">Trash</span></div>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Return visit: saved addresses</h2><p>Saved addresses become tabs. The last one you viewed opens first.</p>
+    <div class="phone d2"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="top"><span>Bin Day</span><small>Mon, Jan 18</small></div>
+      <div class="seg"><span>42 Humphrey</span><span class="on">120 Walker</span><span>8 Puritan</span><span class="add">+</span></div>
+      <div class="meta"><span class="tag a">Week A</span><span class="tag">Wednesdays</span></div>
+      <p class="say">Trash <span class="a">+ recycling</span> goes out <u>Thursday</u>. <em>MLK Day</em> pushes pickups a day.</p>
+      <div class="strip">
+        <div class="day">S<b>17</b></div><div class="day hol">M<b>18</b></div><div class="day">T<b>19</b></div><div class="day">W<b>20</b></div><div class="day pick rec-a">T<b>21</b><span class="ic">both</span></div><div class="day">F<b>22</b></div><div class="day">S<b>23</b></div>
+      </div>
+      <div class="ahead"><h3>Next weeks</h3>
+        <div class="wk A"><span class="l">A</span><span>Thu Jan 21</span><span class="what">Trash + recycling <i>· delay</i></span></div>
+        <div class="wk B"><span class="l">B</span><span>Wed Jan 27</span><span class="what">Trash</span></div>
+        <div class="wk A"><span class="l">A</span><span>Wed Feb 3</span><span class="what">Trash + recycling</span></div>
+        <div class="wk B"><span class="l">B</span><span>Wed Feb 10</span><span class="what">Trash</span></div>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Number not listed</h2><p>The strip stays empty. The street's listed ranges show where the weeks would be.</p>
+    <div class="phone d2"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="search filled">301 Humphrey St</div>
+      <div class="strip ghost">
+        <div class="day">S<b>17</b></div><div class="day">M<b>18</b></div><div class="day">T<b>19</b></div><div class="day">W<b>20</b></div><div class="day">T<b>21</b></div><div class="day">F<b>22</b></div><div class="day">S<b>23</b></div>
+      </div>
+      <div class="empty"><b>301 isn't in the town's list for Humphrey St.</b>Humphrey St is split. These odd-numbered ranges are listed:</div>
+      <div class="ahead">
+        <div class="wk B"><span class="l">B</span><span>#193–287 odd</span><span class="what">Wednesday</span></div>
+        <div class="wk B"><span class="l">B</span><span>#471–729 odd</span><span class="what">Thursday</span></div>
+        <div class="wk A"><span class="l">A</span><span>#849–1111 odd</span><span class="what">Friday</span></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="foot">Check with Republic Services: 781-289-0500 · <a href="#">town page</a></p>
+    </div></div></section>
+</div>
+</main>
+</body>
+</html>

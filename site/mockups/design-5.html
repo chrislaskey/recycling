@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design 5 · This week first · Bin Day mockups</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="board.css">
+<style>
+  .d5 .app { padding: 0 0 1rem; gap: 0; }
+  .d5 .wkhero { padding: 1rem 1.2rem 1.3rem; color: #fff; }
+  .d5 .wkhero.A { background: var(--a); }
+  .d5 .wkhero.B { background: var(--b); }
+  .d5 .wkhero .row1 { display: flex; justify-content: space-between; font-size: .75rem; font-weight: 800; opacity: .85; text-transform: uppercase; letter-spacing: .06em; }
+  .d5 .wkhero .label { font-size: .95rem; font-weight: 700; margin-top: .9rem; opacity: .9; }
+  .d5 .wkhero .letter { font-size: 4.6rem; font-weight: 900; line-height: .9; letter-spacing: -.04em; }
+  .d5 .wkhero .range { font-weight: 700; font-size: .92rem; margin-top: .3rem; }
+  .d5 .wkhero .hol { display: inline-block; margin-top: .6rem; background: rgba(255,255,255,.2); padding: .25rem .6rem; border-radius: 999px; font-size: .78rem; font-weight: 800; }
+  .d5 .nextwk { display: flex; justify-content: space-between; padding: .55rem 1.2rem; font-size: .82rem; font-weight: 700; background: var(--b-soft); color: var(--b); }
+  .d5 .nextwk.A { background: var(--a-soft); color: var(--a); }
+  .d5 .body { padding: 1rem 1.2rem 0; display: flex; flex-direction: column; gap: .8rem; flex: 1; }
+  .d5 .q { font-weight: 800; font-size: 1.05rem; margin: 0; }
+  .d5 .field { display: flex; gap: .5rem; }
+  .d5 .field div { flex: 1; background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: .7rem .85rem; color: #a7a39b; }
+  .d5 .field button { border: 0; border-radius: 12px; background: var(--ink); color: #fff; font: inherit; font-weight: 800; padding: 0 1rem; }
+  .d5 .hint { font-size: .78rem; color: var(--muted); margin: 0; }
+  .d5 .verdict { background: #fff; border-radius: 18px; box-shadow: var(--shadow); padding: .9rem 1rem; }
+  .d5 .verdict .who { font-size: .8rem; color: var(--muted); font-weight: 700; display: flex; justify-content: space-between; }
+  .d5 .verdict .big { font-size: 1.45rem; font-weight: 900; letter-spacing: -.02em; margin: .25rem 0 .15rem; line-height: 1.15; }
+  .d5 .verdict .big .no { color: var(--muted); }
+  .d5 .verdict .sub { font-size: .9rem; }
+  .d5 .verdict .sub b { color: var(--b); }
+  .d5 .chip { font-size: .7rem; font-weight: 800; padding: .1rem .5rem; border-radius: 999px; }
+  .d5 .chip.a { background: var(--a-soft); color: var(--a); }
+  .d5 .chip.b { background: var(--b-soft); color: var(--b); }
+  /* widget tiles */
+  .d5 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .d5 .tile { background: #fff; border-radius: 18px; box-shadow: var(--shadow); padding: .75rem .8rem; display: flex; flex-direction: column; gap: .1rem; min-height: 7.4rem; }
+  .d5 .tile .a1 { font-size: .74rem; font-weight: 800; color: var(--muted); }
+  .d5 .tile .day { font-size: 1.7rem; font-weight: 900; letter-spacing: -.03em; line-height: 1.05; margin-top: .25rem; }
+  .d5 .tile .date { font-size: .8rem; font-weight: 700; }
+  .d5 .tile .bins { margin-top: auto; display: flex; gap: .25rem; }
+  .d5 .tile .bins i { font-style: normal; font-size: .65rem; font-weight: 800; padding: .1rem .4rem; border-radius: 999px; background: var(--paper); }
+  .d5 .tile .bins i.ra { background: var(--a); color: #fff; }
+  .d5 .tile .bins i.rb { background: var(--b); color: #fff; }
+  .d5 .tile.add { border: 2px dashed var(--line); box-shadow: none; background: transparent; align-items: center; justify-content: center; font-weight: 800; color: var(--muted); }
+  .d5 .tile.mine { box-shadow: 0 0 0 2.5px var(--b) inset, var(--shadow); }
+  .d5 .foot { font-size: .7rem; color: var(--muted); text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Mockups</span>
+</header>
+<main>
+<nav class="design-nav"><a href="index.html">All designs</a><a href="design-1.html">1 · Cards</a><a href="design-2.html">2 · Week strip</a><a href="design-3.html">3 · Big type</a><a href="design-4.html">4 · Bins</a><a href="design-5.html" aria-current="page">5 · This week first</a><a href="design-6.html">6 · Agenda</a></nav>
+<div class="board-head">
+  <h1>Design 5 · This week first</h1>
+  <p>Opens with the town-wide answer, <strong>"This week is Week A"</strong>, before you type anything. Many residents already know their letter, so they're done in zero taps. Your address personalizes it, and saved addresses become home-screen-style tiles.</p>
+  <p class="scenario">"Now" is <strong>Mon Jan 18, 2027, 8:15 AM ET</strong> (MLK Day, a Week A week) unless a screen says otherwise.</p>
+</div>
+<div class="tradeoffs">
+  <div><h3>Strengths</h3><ul><li>Useful with no input at all</li><li>Tiles handle several addresses well (family, rentals)</li></ul></div>
+  <div><h3>Tradeoffs</h3><ul><li>Two answers on one screen (town week vs. your pickup) could confuse</li><li>The address question sits lower on the page</li></ul></div>
+</div>
+
+<div class="board">
+  <section class="shot"><h2>First visit</h2><p>This week's letter is the hero. The address field sits underneath.</p>
+    <div class="phone d5"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="wkhero A">
+        <div class="row1"><span>Bin Day · Swampscott</span><span>Unofficial</span></div>
+        <div class="label">This week is</div>
+        <div class="letter">Week A</div>
+        <div class="range">Sun Jan 17 – Sat Jan 23</div>
+        <span class="hol">MLK Day · pickups one day late</span>
+      </div>
+      <div class="nextwk"><span>Next week</span><span>Week B · Jan 24 – 30</span></div>
+      <div class="body">
+        <p class="q">Not sure which week you are?</p>
+        <div class="field"><div>e.g. 42 Humphrey St</div><button>Go</button></div>
+        <p class="hint">We'll remember it on this device.</p>
+        <div class="spacer"></div>
+        <p class="foot">From the town's directory &amp; 2027 calendar · <a href="#">town page</a></p>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: holiday week, trash only</h2><p>Your address is checked against this week, and the verdict sits right under the hero.</p>
+    <div class="phone d5"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="wkhero A">
+        <div class="row1"><span>Bin Day</span><span>Mon Jan 18</span></div>
+        <div class="label">This week is</div>
+        <div class="letter">Week A</div>
+        <span class="hol">MLK Day · pickups one day late</span>
+      </div>
+      <div class="nextwk"><span>Next week</span><span>Week B · your recycling week</span></div>
+      <div class="body">
+        <div class="verdict">
+          <div class="who"><span>42 Humphrey St</span><span class="chip b">Week B · Tue</span></div>
+          <div class="big">Trash <span class="no">only</span> · Wed Jan 20</div>
+          <div class="sub">Not your recycling week. Recycling: <b>Tue Jan 26</b>.</div>
+        </div>
+        <div class="spacer"></div>
+        <p class="foot"><a href="#">Add another address</a> · <a href="#">Full calendar</a></p>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Answer: today (Tue Jan 26, 7:00 AM)</h2><p>When this week matches your letter, the hero says so in your color.</p>
+    <div class="phone d5"><div class="status-bar"><span>7:00</span></div><div class="app">
+      <div class="wkhero B">
+        <div class="row1"><span>Bin Day</span><span>Tue Jan 26</span></div>
+        <div class="label">This week is</div>
+        <div class="letter">Week B</div>
+        <div class="range">Your recycling week</div>
+      </div>
+      <div class="nextwk A"><span>Next week</span><span>Week A · Jan 31 – Feb 6</span></div>
+      <div class="body">
+        <div class="verdict" style="box-shadow:0 0 0 2.5px var(--b) inset, var(--shadow)">
+          <div class="who"><span>42 Humphrey St</span><span class="chip b">Week B · Tue</span></div>
+          <div class="big">Today: trash + recycling</div>
+          <div class="sub">Next pickup Tue Feb 2 (trash only).</div>
+        </div>
+        <div class="spacer"></div>
+        <p class="foot"><a href="#">Add another address</a> · <a href="#">Full calendar</a></p>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Return visit: saved addresses</h2><p>The hero gets smaller and saved addresses become a grid of glanceable tiles.</p>
+    <div class="phone d5"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="wkhero A" style="padding-bottom:.9rem">
+        <div class="row1"><span>Bin Day</span><span>Mon Jan 18</span></div>
+        <div class="letter" style="font-size:2.6rem;margin-top:.5rem">Week A</div>
+        <span class="hol">MLK Day · pickups one day late</span>
+      </div>
+      <div class="body">
+        <div class="tiles">
+          <div class="tile"><span class="a1">42 Humphrey St</span><span class="day">Wed</span><span class="date">Jan 20</span><span class="bins"><i>Trash</i></span></div>
+          <div class="tile"><span class="a1">120 Walker Rd</span><span class="day">Thu</span><span class="date">Jan 21</span><span class="bins"><i>Trash</i><i class="ra">Recycling</i></span></div>
+          <div class="tile"><span class="a1">8 Puritan Rd</span><span class="day">Fri</span><span class="date">Jan 22</span><span class="bins"><i>Trash</i></span></div>
+          <div class="tile add">+ Add</div>
+        </div>
+        <div class="spacer"></div>
+        <p class="foot">Saved on this device · <a href="#">Edit</a></p>
+      </div>
+    </div></div></section>
+
+  <section class="shot"><h2>Number not listed</h2><p>The town-wide week still helps. The verdict card explains the gap.</p>
+    <div class="phone d5"><div class="status-bar"><span>8:15</span></div><div class="app">
+      <div class="wkhero A" style="padding-bottom:.9rem">
+        <div class="row1"><span>Bin Day</span><span>Mon Jan 18</span></div>
+        <div class="letter" style="font-size:2.6rem;margin-top:.5rem">Week A</div>
+      </div>
+      <div class="body">
+        <div class="verdict">
+          <div class="who"><span>301 Humphrey St</span><span class="chip" style="background:#eee">not listed</span></div>
+          <div class="big" style="font-size:1.15rem">301 isn't in the town's list</div>
+          <div class="sub" style="color:var(--muted)">Humphrey St odd numbers: #193–287 Wed · B, #471–729 Thu · B, #849–1111 Fri · A.</div>
+        </div>
+        <p class="hint">If you know your letter, the banner above tells you whether it's your week. Otherwise call Republic Services at 781-289-0500.</p>
+        <div class="field"><div>Try another address</div><button>Go</button></div>
+      </div>
+    </div></div></section>
+</div>
+</main>
+</body>
+</html>
