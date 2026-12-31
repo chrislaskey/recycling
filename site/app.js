@@ -110,6 +110,25 @@
     if (v && v !== state.view) { state.view = v; render(); }
   });
 
+  // ------------------------------------------------------------ dots
+
+  /* One dot per saved address, then a + for the lookup. Shown on the answer
+   * pages (current = the page in view) and on the lookup (current = null, so
+   * the + is current). The + is a tap target, never a swipe page. */
+  function dotsHtml(current) {
+    // A lone + with no dots looks odd, so show nothing until there's an address.
+    if (!state.saved.length) return "";
+    var onAnswers = current !== null;
+    return '<nav class="dots" aria-label="Saved addresses">' +
+      state.saved.map(function (a, i) {
+        return '<button type="button" data-act="' + (onAnswers ? "page" : "open") + '" data-i="' + i + '" aria-label="' + esc(a) + '"' +
+          (i === current ? ' aria-current="true"' : "") + "></button>";
+      }).join("") +
+      '<button type="button" class="add" data-act="add" aria-label="Add another address"' +
+        (onAnswers ? "" : ' aria-current="true"') + "></button>" +
+      "</nav>";
+  }
+
   // ------------------------------------------------------------ ask
 
   function renderAsk() {
@@ -123,7 +142,7 @@
         }).join("") + "</ul></section>";
     }
     app.innerHTML =
-      '<section class="view">' +
+      '<section class="view' + (state.saved.length ? " has-dots" : "") + '">' +
         '<div class="bar">' + MENU_BUTTON + "</div>" +
         '<div class="spacer"></div>' +
         '<h1 class="hero sm">Which bins go out this week?</h1>' +
@@ -138,7 +157,8 @@
         '<div id="message">' + state.askMessage + "</div>" +
         '<div class="spacer"></div>' +
         savedHtml +
-      "</section>";
+      "</section>" +
+      dotsHtml(null);
     if (window.BinDayTheme) window.BinDayTheme.sync();
   }
 
@@ -256,13 +276,7 @@
     var total = saved.length;
     if (state.page >= total) state.page = 0;
     var pages = saved.map(function (a, i) { return answerPage(a, i, total); }).join("");
-    var dots = total > 1
-      ? '<nav class="dots" aria-label="Saved addresses">' + saved.map(function (a, i) {
-          return '<button type="button" data-act="page" data-i="' + i + '" aria-label="' + esc(a) + '"' +
-            (i === state.page ? ' aria-current="true"' : "") + "></button>";
-        }).join("") + "</nav>"
-      : "";
-    app.innerHTML = '<div class="pager' + (total > 1 ? " has-dots" : "") + '" id="pager">' + pages + "</div>" + dots;
+    app.innerHTML = '<div class="pager has-dots" id="pager">' + pages + "</div>" + dotsHtml(state.page);
 
     var pager = document.getElementById("pager");
     jumpTo(pager, state.page);
@@ -445,6 +459,14 @@
       go("ask", true);
       var inp = document.getElementById("addr");
       if (inp) { inp.focus(); inp.select(); }
+    } else if (act === "add") {
+      if (state.view !== "ask") {
+        state.askValue = "";
+        state.askMessage = "";
+        go("ask", true);
+      }
+      var addInput = document.getElementById("addr");
+      if (addInput) addInput.focus();
     } else if (act === "tab") {
       selectTab(el.getAttribute("data-tab"), false);
     } else if (act === "page") {

@@ -99,7 +99,24 @@
 }
 .dots button::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--faint); }
 .dots button[aria-current="true"]::before { background: var(--ink); }
-.has-dots .view { padding-bottom: calc(env(safe-area-inset-bottom) + 2.6rem); }
+/* The + after the dots: same weight as a dot, just a plus. */
+.dots button.add { margin-left: .1rem; }
+.dots button.add::before {
+  width: .7rem; height: .7rem; border-radius: 0; background:
+    linear-gradient(var(--faint), var(--faint)) center / 100% 2px no-repeat,
+    linear-gradient(var(--faint), var(--faint)) center / 2px 100% no-repeat;
+}
+.dots button.add[aria-current="true"]::before, .dots button.add:hover::before {
+  background:
+    linear-gradient(var(--ink), var(--ink)) center / 100% 2px no-repeat,
+    linear-gradient(var(--ink), var(--ink)) center / 2px 100% no-repeat;
+}
+.has-dots .view, .view.has-dots { padding-bottom: calc(env(safe-area-inset-bottom) + 2.6rem); }
+/* On touch screens the keyboard covers the bottom while typing, so the dots
+ * step aside instead of floating above it. With a mouse they always show. */
+@media (pointer: coarse) {
+  .app:has(input:focus) .dots { display: none; }
+}
 
 
 @media (min-width: 40rem) {
