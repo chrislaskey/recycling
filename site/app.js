@@ -343,7 +343,7 @@
       "Tap the <b>Share</b> button " + SHARE_ICON + ". If you don\'t see it, tap <b>⋯</b> first, then <b>Share</b>.",
       "Scroll down and tap <b>Add to Home Screen</b>.",
       "Tap <b>Add</b>.",
-    ], note: "The home screen icon keeps its own list of addresses, so you may need to type yours in once more the first time you open it." },
+    ] },
     { id: "android", label: "Android", steps: [
       "Open this page in <b>Chrome</b>.",
       "Tap the <b>⋮</b> menu in the top right.",
@@ -364,7 +364,7 @@
       return '<section class="howto" role="tabpanel" id="panel-' + t.id + '" aria-labelledby="tab-' + t.id + '"' +
         (state.installOpen && t.id === state.installTab ? "" : " hidden") + '><ol class="steps">' +
         t.steps.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" +
-        (t.note ? '<p class="small">' + t.note + "</p>" : "") + "</section>";
+        "</section>";
     }).join("");
     app.innerHTML =
       '<section class="view page">' +
@@ -474,7 +474,7 @@
           '<a href="index.html" data-menu-act="ask"' + current(state.view === "ask") + ">Lookup address</a>" +
           addrs +
         "</nav>" +
-        '<section class="menu-section"><h2>This site</h2><ul>' +
+        '<section class="menu-section" aria-label="This site"><ul>' +
           '<li><a href="#install" data-menu-act="page" data-view="install"' + current(state.view === "install") + ">Install app on your phone</a></li>" +
           '<li><a href="#about" data-menu-act="page" data-view="about"' + current(state.view === "about") + ">About</a></li>" +
           '<li class="menu-theme"><span>Theme</span>' +
