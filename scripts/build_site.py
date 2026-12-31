@@ -26,8 +26,8 @@ CALENDAR_URL = cal["source"]["url"]
 def page(title, body, current):
     nav_items = [
         ("index.html", "Home"),
-        ("directory.html", "Street Directory"),
-        ("calendar.html", f"{cal['year']} Calendar"),
+        ("directory.html", "Directory"),
+        ("calendar.html", "Calendar"),
     ]
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if href == current else ""}>{label}</a>'
@@ -38,12 +38,13 @@ def page(title, body, current):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} · Swampscott Recycling Week</title>
+<title>{escape(title)} · Bin Day Swampscott</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html">Swampscott Recycling Week</a>
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
+  <span class="pill-unofficial">Unofficial</span>
   <nav>{nav}</nav>
 </header>
 <main>
@@ -179,8 +180,8 @@ def fmt_date(iso):
 def build_calendar():
     months = "".join(build_month(m) for m in cal["months"])
     legend = f"""<div class="legend">
-  <span class="lg"><span class="sw sw-a"></span>Week A<br>Recycling</span>
-  <span class="lg"><span class="sw sw-b"></span>Week B<br>Recycling</span>
+  <span class="lg"><span class="sw sw-a"></span>Week A recycling</span>
+  <span class="lg"><span class="sw sw-b"></span>Week B recycling</span>
   <span class="lg"><span class="leaf" aria-hidden="true">🍁</span>Yard Waste Week</span>
   <span class="lg"><span class="dot"></span>Holiday / Service Delay*</span>
   <span class="lg">{TRIANGLE.replace('class="tri"', 'class="tri tri-legend"')}Hazardous Waste Collection</span>
@@ -230,10 +231,8 @@ def build_calendar():
 </div>
 <section class="pdf-page cal-page">
 <div class="cal-title">
-  <p class="town">TOWN OF SWAMPSCOTT</p>
-  <h1>{cal['year']} Trash &amp; Recycling<br>Collection Calendar</h1>
-  <p class="subtitle">TRASH WEEKLY &amp; RECYCLING EVERY OTHER WEEK *</p>
-  <p class="subtitle2">*Not Sure Which Week You Are? Visit www.Swampscottma.gov</p>
+  <h1>{cal['year']} collection calendar</h1>
+  <p>Trash weekly. Recycling every other week, Week A or Week B.</p>
 </div>
 <div class="months">{months}</div>
 {legend}
@@ -248,10 +247,10 @@ def build_calendar():
 
 def build_index():
     body = f"""<section class="hero">
-<h1>When is my recycling week?</h1>
+<h1>Is it recycling week?</h1>
 <p>Every Swampscott address has a collection <strong>day</strong> and a recycling week, <strong>Week A</strong> or <strong>Week B</strong>.
 Trash goes out weekly. Recycling goes out every other week.</p>
-<p class="status">Address lookup coming soon. For now, these pages show the parsed town data, laid out like the original PDFs for checking.</p>
+<p class="status">Address lookup coming soon. For now, check the parsed town data below.</p>
 </section>
 <section class="cards">
   <a class="card" href="directory.html"><h2>Street Directory</h2><p>Find your street’s collection day and Week A/B.</p></a>
