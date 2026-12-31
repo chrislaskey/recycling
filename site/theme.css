@@ -11,6 +11,7 @@
   --line: #2a2d35;
   --placeholder: #5d616b;
   --green: #5fd08f;          /* recycling accent, always */
+  --green-text: #5fd08f;     /* green used for words */
   --green-strong: #2f9e62;   /* focused input line */
   --hol-bg: #3b2a63;
   --hol-fg: #d7c6ff;
@@ -34,8 +35,9 @@
     --faint: #d3cfc5;
     --line: #e4e0d6;
     --placeholder: #a3a6ad;
-    --green: #1f9a55;
-    --green-strong: #0f6b38;
+    --green: #4cc07f;
+    --green-text: #1f9a55;
+    --green-strong: #1f9a55;
     --hol-bg: #ece4ff;
     --hol-fg: #5b2fc0;
     --a: #2f62d9;
@@ -57,8 +59,9 @@
   --faint: #d3cfc5;
   --line: #e4e0d6;
   --placeholder: #a3a6ad;
-  --green: #1f9a55;
-  --green-strong: #0f6b38;
+  --green: #4cc07f;
+  --green-text: #1f9a55;
+  --green-strong: #1f9a55;
   --hol-bg: #ece4ff;
   --hol-fg: #5b2fc0;
   --a: #2f62d9;
@@ -90,3 +93,47 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .theme-switch button:hover { color: var(--ink); }
 .theme-switch button[aria-pressed="true"] { background: var(--bg); color: var(--ink); }
+
+/* Round icon buttons: the menu button and the menu's close button. */
+.icon-btn {
+  flex: none; width: 2.75rem; height: 2.75rem; margin-left: -.6rem; border: 0; border-radius: 50%;
+  background: none; color: var(--ink); display: grid; place-items: center; padding: 0;
+}
+.icon-btn:hover { background: var(--line); }
+.icon-btn svg { width: 1.5rem; height: 1.5rem; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; fill: none; }
+
+/* Full-screen menu (a <dialog>; see menu.js). */
+html:has(dialog.menu[open]) { overflow: hidden; }
+dialog.menu {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: var(--bg); color: var(--ink); overflow-y: auto;
+}
+dialog.menu::backdrop { background: var(--bg); }
+.menu-inner {
+  max-width: 34rem; min-height: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem;
+  padding: calc(env(safe-area-inset-top) + 1rem) clamp(1.25rem, 6vw, 2rem) calc(env(safe-area-inset-bottom) + 1.5rem);
+}
+.menu-top { display: flex; align-items: center; min-height: 2.75rem; }
+.menu-links { display: flex; flex-direction: column; gap: .35rem; }
+.menu-links a {
+  font-size: clamp(2rem, 9vw, 2.6rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.15;
+  color: var(--ink); text-decoration: none; padding: .15rem 0; align-self: flex-start;
+}
+.menu-links a:hover { color: var(--green-text); }
+.menu-links a[aria-current="page"] { box-shadow: inset 0 -4px 0 var(--green); }
+.menu-section h2 {
+  font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 0 0 .5rem;
+}
+.menu-section ul { list-style: none; margin: 0; padding: 0; }
+.menu-section li { border-bottom: 1px solid var(--line); }
+.menu-section li a {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  padding: .8rem 0; font-size: 1.1rem; font-weight: 700; color: var(--soft); text-decoration: none;
+}
+.menu-section li a:hover { color: var(--ink); }
+.menu-section li a span { flex: none; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+.menu-fine { margin: auto 0 0; font-size: .8rem; color: var(--dim); line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  dialog.menu[open] { animation: menu-in .18s ease-out; }
+  @keyframes menu-in { from { opacity: 0; transform: translateY(-.5rem); } to { opacity: 1; transform: none; } }
+}

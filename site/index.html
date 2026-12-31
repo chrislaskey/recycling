@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#15171c">
 <meta name="description" content="Which bins go out this week in Swampscott? Unofficial trash and recycling lookup.">
-<title>Bin Day · Swampscott</title>
+<title>Which bins go out? · Swampscott trash &amp; recycling</title>
 <link rel="stylesheet" href="theme.css">
 <script src="theme.js"></script>
 <link rel="stylesheet" href="app.css">
@@ -14,11 +14,31 @@
 <main id="app" class="app" aria-live="polite">
   <noscript>
     <section class="view">
-      <p class="hero sm">Bin Day needs JavaScript to look up your address.</p>
+      <p class="hero sm">This page needs JavaScript to look up your address.</p>
       <p class="line dim">You can still browse the <a href="directory.html">street directory</a> and <a href="calendar.html">2027 calendar</a>.</p>
     </section>
   </noscript>
 </main>
+<!-- menu:start -->
+<dialog class="menu" id="menu" aria-label="Menu">
+<div class="menu-inner">
+  <div class="menu-top"><button class="icon-btn" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <nav class="menu-links" aria-label="Pages"><a href="index.html" aria-current="page">Your bin day</a><a href="directory.html">Street directory</a><a href="calendar.html">2027 calendar</a></nav>
+  <section class="menu-section">
+    <h2>From the town</h2>
+    <ul>
+      <li><a href="https://www.swampscottma.gov/DocumentCenter/View/8284/Street-Directory">Street Directory <span>PDF</span></a></li>
+      <li><a href="https://www.swampscottma.gov/DocumentCenter/View/8288/2027-Trash-and-Recycling--Collection-Calendar">2027 Collection Calendar <span>PDF</span></a></li>
+      <li><a href="https://www.swampscottma.gov/1295/Trash-Recycling-Information">Trash &amp; Recycling Information</a></li>
+      <li><a href="tel:+17812890500">Republic Services <span>781-289-0500</span></a></li>
+    </ul>
+  </section>
+  <section class="menu-section"><h2>Theme</h2><span class="theme-switch" role="group" aria-label="Theme"><button type="button" data-set-theme="auto">Auto</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="dark">Dark</button></span></section>
+  <p class="menu-fine">Unofficial. Not made by or affiliated with the Town of Swampscott. Always check the town's PDFs if something looks off.</p>
+</div>
+</dialog>
+<!-- menu:end -->
+<script src="menu.js"></script>
 <script src="data.js"></script>
 <script src="lookup.js"></script>
 <script src="app.js"></script>

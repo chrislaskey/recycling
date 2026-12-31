@@ -23,31 +23,65 @@ DIRECTORY_URL = directory["source"]["url"]
 CALENDAR_URL = cal["source"]["url"]
 
 
-def page(title, body, current):
-    nav_items = [
-        ("index.html", "Look up"),
-        ("directory.html", "Directory"),
-        ("calendar.html", "Calendar"),
+MENU_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+CLOSE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+MENU_BUTTON = (
+    '<button class="icon-btn" type="button" data-menu-open aria-label="Menu" '
+    f'aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">{MENU_ICON}</button>'
+)
+THEME_SWITCH = (
+    '<span class="theme-switch" role="group" aria-label="Theme">'
+    '<button type="button" data-set-theme="auto">Auto</button>'
+    '<button type="button" data-set-theme="light">Light</button>'
+    '<button type="button" data-set-theme="dark">Dark</button></span>'
+)
+
+
+def menu_html(current):
+    """The full-screen menu, the same on every page."""
+    pages = [
+        ("index.html", "Your bin day"),
+        ("directory.html", "Street directory"),
+        ("calendar.html", f"{cal['year']} calendar"),
     ]
-    nav = "".join(
+    links = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if href == current else ""}>{label}</a>'
-        for href, label in nav_items
+        for href, label in pages
     )
+    return f"""<dialog class="menu" id="menu" aria-label="Menu">
+<div class="menu-inner">
+  <div class="menu-top"><button class="icon-btn" type="button" data-menu-close aria-label="Close menu">{CLOSE_ICON}</button></div>
+  <nav class="menu-links" aria-label="Pages">{links}</nav>
+  <section class="menu-section">
+    <h2>From the town</h2>
+    <ul>
+      <li><a href="{DIRECTORY_URL}">Street Directory <span>PDF</span></a></li>
+      <li><a href="{CALENDAR_URL}">{cal['year']} Collection Calendar <span>PDF</span></a></li>
+      <li><a href="{LANDING_URL}">Trash &amp; Recycling Information</a></li>
+      <li><a href="tel:+17812890500">Republic Services <span>781-289-0500</span></a></li>
+    </ul>
+  </section>
+  <section class="menu-section"><h2>Theme</h2>{THEME_SWITCH}</section>
+  <p class="menu-fine">Unofficial. Not made by or affiliated with the Town of Swampscott. Always check the town's PDFs if something looks off.</p>
+</div>
+</dialog>"""
+
+
+def page(title, body, current):
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#15171c">
-<title>{escape(title)} · Bin Day Swampscott</title>
+<title>{escape(title)} · Swampscott trash &amp; recycling</title>
 <link rel="stylesheet" href="theme.css">
 <script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html">Bin Day · Unofficial</a>
-  <nav>{nav}</nav>
+  {MENU_BUTTON}
 </header>
 <main>
 {body}
@@ -57,11 +91,20 @@ def page(title, body, current):
   <a href="{DIRECTORY_URL}">Street Directory (PDF)</a> and
   <a href="{CALENDAR_URL}">{cal['year']} Collection Calendar (PDF)</a>.
   See the town's <a href="{LANDING_URL}">Trash &amp; Recycling Information</a> page for official details.</p>
-  <span class="theme-switch" role="group" aria-label="Theme"><button type="button" data-set-theme="auto">Auto</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="dark">Dark</button></span>
 </footer>
+{menu_html(current)}
+<script src="menu.js"></script>
 </body>
 </html>
 """
+
+
+def inject_menu(path, current):
+    """Write the menu into a hand-written page between its menu markers."""
+    html = path.read_text()
+    start, end = "<!-- menu:start -->", "<!-- menu:end -->"
+    a, b = html.index(start) + len(start), html.index(end)
+    path.write_text(html[:a] + "\n" + menu_html(current) + "\n" + html[b:])
 
 
 def notes_block(notes):
@@ -301,7 +344,8 @@ def main():
     (SITE / "data.js").write_text(build_data_js())
     (SITE / "directory.html").write_text(build_directory())
     (SITE / "calendar.html").write_text(build_calendar())
-    print("wrote site/data.js, site/directory.html, site/calendar.html")
+    inject_menu(SITE / "index.html", "index.html")
+    print("wrote site/data.js, site/directory.html, site/calendar.html, menu in site/index.html")
 
 
 if __name__ == "__main__":

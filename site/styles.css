@@ -10,15 +10,6 @@ h1, h2, h3 { line-height: 1.15; }
   padding-top: calc(env(safe-area-inset-top) + 1rem);
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem;
 }
-.brand {
-  font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-  color: var(--dim); text-decoration: none;
-}
-.brand:hover { color: var(--ink); }
-.site-header nav { display: flex; gap: 1.1rem; }
-.site-header nav a { color: var(--soft); text-decoration: none; font-weight: 700; padding: .5rem 0; }
-.site-header nav a:hover { color: var(--ink); }
-.site-header nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--green); }
 
 main { padding-top: 2.5rem; padding-bottom: 1rem; }
 .site-footer {

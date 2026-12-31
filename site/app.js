@@ -1,4 +1,4 @@
-/* Bin Day lookup UI. Screens:
+/* Lookup UI. Screens:
  *   ask      – "I live at ___" form (+ saved addresses when there are any)
  *   answers  – one full-height page per saved address, swiped sideways
  *   miss     – the street exists but the house number isn't listed
@@ -51,13 +51,19 @@
 
   function footer() {
     return '<p class="foot">Unofficial. From the town\'s <a href="' + esc(D.sources.directory) + '">Street Directory</a> and ' +
-      '<a href="' + esc(D.sources.calendar) + '">' + D.year + ' Calendar</a>. ' +
-      '<a href="directory.html">All streets</a> · <a href="calendar.html">Full calendar</a> · <a href="' + esc(D.sources.landing) + '">Town page</a><br>' +
-      '<span class="theme-switch" role="group" aria-label="Theme">' +
-        '<button type="button" data-set-theme="auto">Auto</button>' +
-        '<button type="button" data-set-theme="light">Light</button>' +
-        '<button type="button" data-set-theme="dark">Dark</button>' +
-      "</span></p>";
+      '<a href="' + esc(D.sources.calendar) + '">' + D.year + " Calendar</a>.</p>";
+  }
+
+  // Menu button (top left). menu.js opens the menu written into index.html.
+  var MENU_BUTTON = '<button class="icon-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">' +
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>';
+
+  // Top bar: menu on the left, the address (tap to change it) on the right.
+  function topBar(address, act) {
+    var right = address
+      ? '<button class="addr" type="button" data-act="' + act + '" aria-label="' + esc(address) + ', change address">' + esc(address) + "</button>"
+      : "";
+    return '<div class="bar">' + MENU_BUTTON + right + "</div>";
   }
 
   // ------------------------------------------------------------ state
@@ -94,9 +100,7 @@
 
   function renderAsk() {
     var saved = state.saved;
-    var top = saved.length
-      ? '<button class="textbtn" type="button" data-act="done">Done</button>'
-      : "<span>Unofficial</span>";
+    var top = saved.length ? '<button class="textbtn" type="button" data-act="done">Done</button>' : "";
     var savedHtml = "";
     if (saved.length) {
       savedHtml = '<section class="saved"><h2>Saved on this device</h2><ul>' +
@@ -107,7 +111,7 @@
     }
     app.innerHTML =
       '<section class="view">' +
-        '<div class="top"><span>Bin Day</span>' + top + "</div>" +
+        '<div class="bar">' + MENU_BUTTON + top + "</div>" +
         '<div class="spacer"></div>' +
         '<h1 class="hero sm">Which bins go out this week?</h1>' +
         '<form class="ask-form" novalidate autocomplete="on">' +
@@ -189,13 +193,12 @@
   // ------------------------------------------------------------ answers
 
   function answerPage(address, i, total) {
-    var bar = '<div class="bar"><span class="addr">' + esc(address) + '</span>' +
-      '<button class="textbtn" type="button" data-act="edit">Edit</button></div>';
+    var bar = topBar(address, "edit");
     var r = B.lookup(D, address);
     if (r.status !== "ok") {
       return '<section class="view" aria-label="' + esc(address) + '">' + bar + '<div class="spacer"></div>' +
         '<p class="hero sm">Can\'t find this one anymore.</p>' +
-        '<p class="line dim">The town\'s directory may have changed. Tap Edit to remove it and look it up again.</p>' +
+        '<p class="line dim">The town\'s directory may have changed. Tap the address to remove it and look it up again.</p>' +
         '<div class="spacer"></div></section>';
     }
     var p = B.nextPickup(D, r.rule, today());
@@ -287,7 +290,7 @@
     }).join("");
     app.innerHTML =
       '<section class="view">' +
-        '<div class="bar"><span class="addr">' + esc(r.address) + '</span><button class="textbtn" type="button" data-act="retry">Edit</button></div>' +
+        topBar(r.address, "retry") +
         '<div class="spacer"></div>' +
         '<h1 class="hero sm">Hmm. Not in the town\'s list.</h1>' +
         '<p class="line dim">' + intro + "</p>" +
@@ -341,6 +344,13 @@
     } else if (act === "page") {
       var pager = document.getElementById("pager");
       if (pager) pager.scrollTo({ left: i * pager.clientWidth });
+    }
+  });
+
+  // "Your bin day" in the menu: back to the answers instead of reloading.
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest('#menu a[aria-current="page"]') && state.saved.length && state.view !== "answers") {
+      go("answers", true);
     }
   });
 
