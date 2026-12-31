@@ -324,9 +324,9 @@
   }
   function townLinks() {
     return "<ul>" +
+      extLink(D.sources.landing, "Town Trash &amp; Recycling Information") +
       extLink(D.sources.directory, "Street Directory", "PDF") +
       extLink(D.sources.calendar, D.year + " Collection Calendar", "PDF") +
-      extLink(D.sources.landing, "Trash &amp; Recycling Information") +
       "</ul>";
   }
 
