@@ -38,7 +38,7 @@
 /* The answer: rule, day, sentence. Equal space above and below the day. */
 .answer { display: flex; flex-direction: column; gap: 1.75rem; }
 .answer .pill { margin-top: -.75rem; }
-.answer .rule { margin-bottom: .5rem; }
+.answer .rule { margin-bottom: .875rem; }
 .rule { height: 4px; width: 3rem; border-radius: 2px; background: var(--green); }
 .pill {
   align-self: flex-start; font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;

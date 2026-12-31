@@ -87,10 +87,7 @@ def page(title, body, current):
 {body}
 </main>
 <footer class="site-footer">
-  <p>Unofficial. Data parsed from the Town of Swampscott's
-  <a href="{DIRECTORY_URL}">Street Directory (PDF)</a> and
-  <a href="{CALENDAR_URL}">{cal['year']} Collection Calendar (PDF)</a>.
-  See the town's <a href="{LANDING_URL}">Trash &amp; Recycling Information</a> page for official details.</p>
+  <p>Unofficial. Not affiliated with the Town of Swampscott.</p>
 </footer>
 {menu_html(current)}
 <script src="menu.js"></script>

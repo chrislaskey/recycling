@@ -50,8 +50,7 @@
   }
 
   function footer() {
-    return '<p class="foot">Unofficial. From the town\'s <a href="' + esc(D.sources.directory) + '">Street Directory</a> and ' +
-      '<a href="' + esc(D.sources.calendar) + '">' + D.year + " Calendar</a>.</p>";
+    return '<p class="foot">Unofficial. Not affiliated with the Town of Swampscott.</p>';
   }
 
   // Menu button (top left). menu.js opens the menu written into index.html.
