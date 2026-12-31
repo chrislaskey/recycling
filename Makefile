@@ -1,6 +1,6 @@
 PY := .venv/bin/python -I
 
-.PHONY: setup data site serve all
+.PHONY: setup data site serve test all
 
 all: data site
 
@@ -16,3 +16,6 @@ site:
 
 serve:
 	cd site && python3 -m http.server 8000
+
+test:
+	node --test tests/*.test.js
