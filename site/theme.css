@@ -1,0 +1,92 @@
+/* Bin Day theme tokens, shared by every page.
+ * Dark is the default. Light applies when the system prefers it, unless the
+ * person picked a theme (theme.js sets <html data-theme="light|dark">). */
+:root {
+  --bg: #15171c;
+  --surface: #1c1f25;        /* panels on the directory / calendar pages */
+  --ink: #f4f1ea;
+  --soft: #c8cbd2;           /* secondary text that still reads as text */
+  --dim: #8b8f99;
+  --faint: #3a3d46;
+  --line: #2a2d35;
+  --placeholder: #5d616b;
+  --green: #5fd08f;          /* recycling accent, always */
+  --green-strong: #2f9e62;   /* focused input line */
+  --hol-bg: #3b2a63;
+  --hol-fg: #d7c6ff;
+  /* Town A/B colors, only on the PDF mirror pages. */
+  --a: #86abff;
+  --a-soft: rgba(126, 166, 255, .16);
+  --b: #ffad66;
+  --b-soft: rgba(255, 157, 71, .16);
+  --holiday: #8b5cf6;
+  --hazard: #ff6b9a;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f6f4ee;
+    --surface: #ffffff;
+    --ink: #17191e;
+    --soft: #3d4048;
+    --dim: #6b6f78;
+    --faint: #d3cfc5;
+    --line: #e4e0d6;
+    --placeholder: #a3a6ad;
+    --green: #1f9a55;
+    --green-strong: #0f6b38;
+    --hol-bg: #ece4ff;
+    --hol-fg: #5b2fc0;
+    --a: #2f62d9;
+    --a-soft: #e5edfc;
+    --b: #c8620a;
+    --b-soft: #fdebd7;
+    --holiday: #7c3aed;
+    --hazard: #b4235a;
+    color-scheme: light;
+  }
+}
+
+:root[data-theme="light"] {
+  --bg: #f6f4ee;
+  --surface: #ffffff;
+  --ink: #17191e;
+  --soft: #3d4048;
+  --dim: #6b6f78;
+  --faint: #d3cfc5;
+  --line: #e4e0d6;
+  --placeholder: #a3a6ad;
+  --green: #1f9a55;
+  --green-strong: #0f6b38;
+  --hol-bg: #ece4ff;
+  --hol-fg: #5b2fc0;
+  --a: #2f62d9;
+  --a-soft: #e5edfc;
+  --b: #c8620a;
+  --b-soft: #fdebd7;
+  --holiday: #7c3aed;
+  --hazard: #b4235a;
+  color-scheme: light;
+}
+
+:root {
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+a { color: var(--ink); text-underline-offset: 3px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+
+/* Auto / Light / Dark switch (theme.js wires up the buttons). */
+.theme-switch { display: inline-flex; gap: .15rem; padding: .2rem; border-radius: 999px; background: var(--line); }
+.theme-switch button {
+  border: 0; background: none; padding: .3rem .75rem; border-radius: 999px;
+  font-size: .8rem; font-weight: 700; color: var(--dim);
+}
+.theme-switch button:hover { color: var(--ink); }
+.theme-switch button[aria-pressed="true"] { background: var(--bg); color: var(--ink); }

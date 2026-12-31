@@ -52,7 +52,12 @@
   function footer() {
     return '<p class="foot">Unofficial. From the town\'s <a href="' + esc(D.sources.directory) + '">Street Directory</a> and ' +
       '<a href="' + esc(D.sources.calendar) + '">' + D.year + ' Calendar</a>. ' +
-      '<a href="directory.html">All streets</a> · <a href="calendar.html">Full calendar</a> · <a href="' + esc(D.sources.landing) + '">Town page</a></p>';
+      '<a href="directory.html">All streets</a> · <a href="calendar.html">Full calendar</a> · <a href="' + esc(D.sources.landing) + '">Town page</a><br>' +
+      '<span class="theme-switch" role="group" aria-label="Theme">' +
+        '<button type="button" data-set-theme="auto">Auto</button>' +
+        '<button type="button" data-set-theme="light">Light</button>' +
+        '<button type="button" data-set-theme="dark">Dark</button>' +
+      "</span></p>";
   }
 
   // ------------------------------------------------------------ state
@@ -118,6 +123,7 @@
         savedHtml +
         footer() +
       "</section>";
+    if (window.BinDayTheme) window.BinDayTheme.sync();
   }
 
   function showSuggestions(value) {
@@ -196,16 +202,15 @@
     var who = '<p class="small">You\'re <b>Week ' + r.rule.week + "</b>, normally <b>" + B.pluralDay(r.rule.day) + "</b>.</p>";
     if (p.status !== "ok") {
       return '<section class="view" aria-label="' + esc(address) + '">' + bar + '<div class="spacer"></div>' +
-        '<div class="rule"></div>' +
+        '<div class="answer"><div class="rule"></div>' +
         '<p class="hero sm">No ' + (D.year + 1) + " calendar yet.</p>" +
-        '<p class="line dim">This site only has the town\'s ' + D.year + ' schedule. Check the <a href="' + esc(D.sources.landing) + '">town page</a> for the new one.</p>' +
+        '<p class="line dim">This site only has the town\'s ' + D.year + ' schedule. Check the <a href="' + esc(D.sources.landing) + '">town page</a> for the new one.</p></div>' +
         '<div class="spacer"></div>' + who + "</section>";
     }
     var hero = p.isToday ? "Today." : B.dayName(p.date) + ".";
-    var date = B.shortDate(p.date);
     var line = p.recycling
-      ? 'Trash <span class="rec">and recycling</span> on ' + date + '. <span class="dim">Both bins go out.</span>'
-      : "Just trash on " + date + '. <span class="dim">Not a recycling week.</span>';
+      ? 'Trash <span class="rec">and recycling.</span> <span class="dim">Both bins go out.</span>'
+      : 'Just trash. <span class="dim">Not a recycling week.</span>';
     var pill = p.holiday ? '<span class="pill hol">' + esc(p.holiday) + " · one day late</span>" : "";
     var season = p.beforeSeason
       ? '<p class="small">The town\'s ' + D.year + " schedule starts " + B.shortDate(D.coverage.start) + ". This is its first pickup for you.</p>"
@@ -213,10 +218,12 @@
     return '<section class="view" aria-label="' + esc(address) + (total > 1 ? ", " + (i + 1) + " of " + total : "") + '">' +
       bar +
       '<div class="spacer"></div>' +
-      '<div class="rule' + (p.recycling ? " rec" : "") + '"></div>' +
-      '<h1 class="hero">' + hero + "</h1>" +
-      '<p class="line">' + line + "</p>" +
-      pill +
+      '<div class="answer">' +
+        '<div class="rule"></div>' +
+        '<h1 class="hero">' + hero + "</h1>" +
+        '<p class="line">' + line + "</p>" +
+        pill +
+      "</div>" +
       '<div class="spacer"></div>' +
       season +
       who +

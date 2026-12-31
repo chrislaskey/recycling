@@ -1,27 +1,6 @@
 /* Bin Day lookup: dark, big type, mobile first. */
-:root {
-  --bg: #15171c;
-  --ink: #f4f1ea;
-  --dim: #8b8f99;
-  --faint: #3a3d46;
-  --line: #2a2d35;
-  --green: #5fd08f;          /* recycling accent, always */
-  --hol-bg: #3b2a63;
-  --hol-fg: #d7c6ff;
-  --pad: clamp(1.25rem, 6vw, 2rem);
-  color-scheme: dark;
-  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: var(--bg);
-  color: var(--ink);
-  -webkit-text-size-adjust: 100%;
-}
-
-* { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; }
-body { background: var(--bg); }
-a { color: var(--ink); text-underline-offset: 3px; }
-button { font: inherit; color: inherit; cursor: pointer; }
-:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+/* Colors and base styles come from theme.css. */
+:root { --pad: clamp(1.25rem, 6vw, 2rem); }
 
 .app {
   max-width: 34rem; margin: 0 auto; min-height: 100vh; min-height: 100dvh;
@@ -40,10 +19,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   display: flex; justify-content: space-between; align-items: center; gap: 1rem;
   font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
 }
-.bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-weight: 700; color: #c8cbd2; min-height: 2.5rem; }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-weight: 700; color: var(--soft); min-height: 2.5rem; }
 .bar .addr { font-size: 1rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .textbtn {
-  background: none; border: 0; padding: .5rem 0 .5rem .75rem; font-weight: 700; color: #c8cbd2; font-size: 1rem;
+  background: none; border: 0; padding: .5rem 0 .5rem .75rem; font-weight: 700; color: var(--soft); font-size: 1rem;
 }
 .textbtn:hover { color: var(--ink); }
 
@@ -55,34 +34,36 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .rec { color: var(--green); }
 .small { font-size: .95rem; color: var(--dim); margin: 0; line-height: 1.45; }
 .small b { color: var(--ink); }
-.rule { height: 4px; width: 3rem; border-radius: 2px; background: var(--faint); }
-.rule.rec { background: var(--green); }
+/* The answer: rule, day, sentence. Equal space above and below the day. */
+.answer { display: flex; flex-direction: column; gap: 1.75rem; }
+.answer .pill { margin-top: -.75rem; }
+.rule { height: 4px; width: 3rem; border-radius: 2px; background: var(--green); }
 .pill {
   align-self: flex-start; font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
-  padding: .3rem .7rem; border-radius: 999px; background: var(--line); color: #c8cbd2;
+  padding: .3rem .7rem; border-radius: 999px; background: var(--line); color: var(--soft);
 }
 .pill.hol { background: var(--hol-bg); color: var(--hol-fg); }
 
 /* Form */
 .ask-form { position: relative; }
 .ask-label { display: block; margin-bottom: .25rem; }
-.input-line { display: flex; align-items: center; gap: .75rem; border-bottom: 3px solid var(--ink); }
+.input-line { display: flex; align-items: center; gap: .75rem; border-bottom: 3px solid var(--green); transition: border-color .15s; }
 .input-line input {
   flex: 1; min-width: 0; background: transparent; border: 0; color: var(--ink);
   font: inherit; font-size: clamp(1.4rem, 6.4vw, 1.75rem); font-weight: 700; padding: .45rem 0;
 }
-.input-line input::placeholder { color: #5d616b; }
+.input-line input::placeholder { color: var(--placeholder); }
 .input-line input:focus { outline: none; }
-.input-line:focus-within { border-color: var(--green); }
+.input-line:focus-within { border-color: var(--green-strong); }
 .go {
   flex: none; width: 2.9rem; height: 2.9rem; border-radius: 50%; border: 0;
   background: var(--ink); color: var(--bg); font-size: 1.35rem; font-weight: 800; display: grid; place-items: center;
 }
-.go:hover { background: #fff; }
+.go:hover { opacity: .85; }
 .suggestions { list-style: none; margin: .5rem 0 0; padding: 0; }
 .suggestions button, .choice {
   width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line);
-  padding: .7rem 0; font-size: 1.15rem; font-weight: 700; color: #c8cbd2;
+  padding: .7rem 0; font-size: 1.15rem; font-weight: 700; color: var(--soft);
 }
 .suggestions button:hover, .choice:hover { color: var(--ink); }
 .suggestions b { color: var(--ink); }
@@ -123,7 +104,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .has-dots .view { padding-bottom: calc(env(safe-area-inset-bottom) + 2.6rem); }
 
 .foot { font-size: .8rem; color: var(--dim); line-height: 1.5; margin: 0; }
-.foot a { color: #c8cbd2; }
+.foot .theme-switch { margin-top: .75rem; }
+.foot a { color: var(--soft); }
 
 @media (min-width: 40rem) {
   .view { padding-top: 2.5rem; }

@@ -37,14 +37,16 @@ def page(title, body, current):
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15171c">
 <title>{escape(title)} · Bin Day Swampscott</title>
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Bin Day <span class="brand-town">Swampscott</span></a>
-  <span class="pill-unofficial">Unofficial</span>
+  <a class="brand" href="index.html">Bin Day · Unofficial</a>
   <nav>{nav}</nav>
 </header>
 <main>
@@ -55,6 +57,7 @@ def page(title, body, current):
   <a href="{DIRECTORY_URL}">Street Directory (PDF)</a> and
   <a href="{CALENDAR_URL}">{cal['year']} Collection Calendar (PDF)</a>.
   See the town's <a href="{LANDING_URL}">Trash &amp; Recycling Information</a> page for official details.</p>
+  <span class="theme-switch" role="group" aria-label="Theme"><button type="button" data-set-theme="auto">Auto</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="dark">Dark</button></span>
 </footer>
 </body>
 </html>
@@ -118,7 +121,8 @@ def build_directory():
         f'<a href="{DIRECTORY_URL}">Open the original PDF</a></p>'
     )
     body = (
-        '<div class="view-head"><p class="view-intro">Parsed copy of the town’s Street Directory, laid out like the PDF for spot-checking.</p>'
+        '<div class="view-head"><div class="rule"></div><h1>Street directory.</h1>'
+        '<p class="view-intro">The town’s Street Directory, parsed and laid out like the PDF so it’s easy to spot-check.</p>'
         f"{summary}</div>"
         + "".join(pages)
         + notes_block(directory.get("parse_notes"))
@@ -226,7 +230,9 @@ def build_calendar():
 </section>"""
 
     body = f"""<div class="view-head">
-<p class="view-intro">Parsed copy of the town’s {cal['year']} collection calendar, laid out like the PDF for spot-checking.
+<div class="rule"></div>
+<h1>{cal['year']} calendar.</h1>
+<p class="view-intro">The town’s collection calendar, parsed and laid out like the PDF so it’s easy to spot-check.
 <a href="{CALENDAR_URL}">Open the original PDF</a></p>
 </div>
 <section class="pdf-page cal-page">

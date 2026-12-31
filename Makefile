@@ -15,7 +15,7 @@ site:
 	$(PY) scripts/build_site.py
 
 serve:
-	cd site && python3 -m http.server 8000
+	python3 scripts/serve.py 8000
 
 test:
 	node --test tests/*.test.js
