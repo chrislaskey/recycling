@@ -3,15 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#15171c">
-<title>2027 Calendar · Swampscott trash &amp; recycling</title>
-<link rel="stylesheet" href="theme.css">
-<script src="theme.js"></script>
-<link rel="stylesheet" href="styles.css">
+<title>2027 calendar · data check</title>
+<link rel="stylesheet" href="../../theme.css">
+<script src="../../theme.js"></script>
+<link rel="stylesheet" href="../check.css">
 </head>
 <body>
 <header class="site-header">
-  <button class="icon-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <span class="check-label">Data check</span>
+  <nav><a href="../streets/">Streets</a><a href="../calendar/" aria-current="page">Calendar</a><a href="../../index.html">Lookup</a></nav>
 </header>
 <main>
 <div class="view-head">
@@ -134,25 +136,7 @@
 <aside class="parse-notes"><h2>Parser notes</h2><p>Automatic corrections or inconsistencies found while parsing the PDF:</p><ul><li>week of 2027-05-30: yard waste leaf shown in only one of the two months; treating as yard waste week</li><li>week of 2026-12-27 has no A/B letter; schedule starts week of 2027-01-03</li></ul></aside>
 </main>
 <footer class="site-footer">
-  <p>Unofficial. Not affiliated with the Town of Swampscott.</p>
+  <p>For checking the parser by hand against the town's PDFs. Not linked from the site.</p>
 </footer>
-<dialog class="menu" id="menu" aria-label="Menu">
-<div class="menu-inner">
-  <div class="menu-top"><button class="icon-btn" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-  <nav class="menu-links" aria-label="Pages"><a href="index.html">Your bin day</a><a href="directory.html">Street directory</a><a href="calendar.html" aria-current="page">2027 calendar</a></nav>
-  <section class="menu-section">
-    <h2>From the town</h2>
-    <ul>
-      <li><a href="https://www.swampscottma.gov/DocumentCenter/View/8284/Street-Directory">Street Directory <span>PDF</span></a></li>
-      <li><a href="https://www.swampscottma.gov/DocumentCenter/View/8288/2027-Trash-and-Recycling--Collection-Calendar">2027 Collection Calendar <span>PDF</span></a></li>
-      <li><a href="https://www.swampscottma.gov/1295/Trash-Recycling-Information">Trash &amp; Recycling Information</a></li>
-      <li><a href="tel:+17812890500">Republic Services <span>781-289-0500</span></a></li>
-    </ul>
-  </section>
-  <section class="menu-section"><h2>Theme</h2><span class="theme-switch" role="group" aria-label="Theme"><button type="button" data-set-theme="auto">Auto</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="dark">Dark</button></span></section>
-  <p class="menu-fine">Unofficial. Not made by or affiliated with the Town of Swampscott. Always check the town's PDFs if something looks off.</p>
-</div>
-</dialog>
-<script src="menu.js"></script>
 </body>
 </html>

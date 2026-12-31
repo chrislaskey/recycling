@@ -1,6 +1,6 @@
-/* Full-screen menu, shared by every page. The markup is a <dialog id="menu">
- * written into each page by scripts/build_site.py. Any [data-menu-open]
- * button opens it; [data-menu-close] closes it. Esc closes it too. */
+/* Full-screen menu: a <dialog id="menu">. Any [data-menu-open] button opens
+ * it; [data-menu-close] closes it, and so does Esc. Just before it opens, the
+ * dialog gets a "menu:beforeopen" event so the page can fill in its contents. */
 (function () {
   "use strict";
 
@@ -9,6 +9,7 @@
   function open(trigger) {
     var m = menu();
     if (!m || m.open) return;
+    m.dispatchEvent(new CustomEvent("menu:beforeopen"));
     if (m.showModal) m.showModal();
     else m.setAttribute("open", "");
     var buttons = document.querySelectorAll("[data-menu-open]");
@@ -29,10 +30,7 @@
     if (!e.target.closest) return;
     var opener = e.target.closest("[data-menu-open]");
     if (opener) { open(opener); return; }
-    if (e.target.closest("[data-menu-close]")) { close(); return; }
-    // The link to the page you're already on just closes the menu.
-    var here = e.target.closest('#menu a[aria-current="page"]');
-    if (here) { e.preventDefault(); close(); }
+    if (e.target.closest("[data-menu-close]")) close();
   });
 
   document.addEventListener("close", function (e) {

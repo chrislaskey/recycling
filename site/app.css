@@ -22,10 +22,6 @@
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .bar .addr:hover { color: var(--ink); background: var(--line); }
-.textbtn {
-  background: none; border: 0; padding: .5rem 0 .5rem .75rem; font-weight: 700; color: var(--soft); font-size: 1rem;
-}
-.textbtn:hover { color: var(--ink); }
 
 /* Type */
 .hero { font-size: clamp(3rem, 15vw, 4.4rem); font-weight: 800; letter-spacing: -.04em; line-height: .95; margin: 0; overflow-wrap: anywhere; }
@@ -105,9 +101,6 @@
 .dots button[aria-current="true"]::before { background: var(--ink); }
 .has-dots .view { padding-bottom: calc(env(safe-area-inset-bottom) + 2.6rem); }
 
-.foot { font-size: .8rem; color: var(--dim); line-height: 1.5; margin: 0; }
-.foot .theme-switch { margin-top: .75rem; }
-.foot a { color: var(--soft); }
 
 @media (min-width: 40rem) {
   .view { padding-top: 2.5rem; }
@@ -115,3 +108,30 @@
 @media (prefers-reduced-motion: no-preference) {
   .pager { scroll-behavior: smooth; }
 }
+
+/* Install and about pages: content reads from the top, with room to breathe. */
+.view.page { gap: 1.5rem; }
+.view.page > .rule { margin-top: 2.5rem; }
+.view.page .line { max-width: 30rem; }
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .85rem; }
+.steps li {
+  counter-increment: step; position: relative; padding-left: 2.5rem;
+  font-size: 1.1rem; font-weight: 700; line-height: 1.4; color: var(--soft);
+}
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: -.05rem; width: 1.75rem; height: 1.75rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--line); color: var(--green-text); font-size: .9rem; font-weight: 800;
+}
+.steps b { color: var(--ink); }
+.inline-icon { width: 1.15em; height: 1.15em; vertical-align: -.2em; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Install page: iPhone / Android tabs, a bigger take on the theme switch. */
+.tabs { display: flex; gap: .25rem; padding: .3rem; border-radius: 999px; background: var(--line); margin-top: .5rem; }
+.tabs button {
+  flex: 1; border: 0; background: none; border-radius: 999px; padding: .75rem 1rem;
+  font-size: 1.05rem; font-weight: 800; color: var(--dim);
+}
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-selected="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .25); }
+.howto { display: flex; flex-direction: column; gap: 1.25rem; }
+.howto[hidden] { display: none; }

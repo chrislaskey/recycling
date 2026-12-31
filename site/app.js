@@ -2,6 +2,8 @@
  *   ask      – "I live at ___" form (+ saved addresses when there are any)
  *   answers  – one full-height page per saved address, swiped sideways
  *   miss     – the street exists but the house number isn't listed
+ *   install  – how to add the site to a phone's home screen (#install)
+ *   about    – who made this and why (#about)
  * Saved addresses live in localStorage on this device only.
  * Testing: add ?date=YYYY-MM-DD to pretend it's another day.
  */
@@ -49,10 +51,6 @@
     return rule.label.replace(/-/g, "–").replace(/\((odd|even|rear)\)/, "$1");
   }
 
-  function footer() {
-    return '<p class="foot">Unofficial. Not affiliated with the Town of Swampscott.</p>';
-  }
-
   // Menu button (top left). menu.js opens the menu written into index.html.
   var MENU_BUTTON = '<button class="icon-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">' +
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>';
@@ -82,24 +80,40 @@
     storageSet(PAGE_KEY, state.page);
   }
 
+  // About and install have their own URLs (#about, #install); the rest share one.
+  var PAGES = { about: 1, install: 1 };
+  function urlFor(view) {
+    return location.pathname + location.search + (PAGES[view] ? "#" + view : "");
+  }
+  function pageFromHash() {
+    var h = location.hash.replace(/^#/, "");
+    return PAGES[h] ? h : null;
+  }
+  function homeView() { return state.saved.length ? "answers" : "ask"; }
+
   function go(view, push) {
     state.view = view;
-    if (push) history.pushState({ view: view }, "");
+    if (push) history.pushState({ view: view }, "", urlFor(view));
+    else history.replaceState({ view: view }, "", urlFor(view));
     render();
   }
 
   window.addEventListener("popstate", function (e) {
-    var v = e.state && e.state.view;
-    state.view = v === "ask" || v === "miss" ? v : state.saved.length ? "answers" : "ask";
+    var v = (e.state && e.state.view) || pageFromHash();
+    state.view = v === "ask" || v === "miss" || PAGES[v] ? v : homeView();
     if (state.view === "miss" && !state.miss) state.view = "ask";
     render();
+  });
+  // Someone edits the URL to #about or #install by hand.
+  window.addEventListener("hashchange", function () {
+    var v = pageFromHash();
+    if (v && v !== state.view) { state.view = v; render(); }
   });
 
   // ------------------------------------------------------------ ask
 
   function renderAsk() {
     var saved = state.saved;
-    var top = saved.length ? '<button class="textbtn" type="button" data-act="done">Done</button>' : "";
     var savedHtml = "";
     if (saved.length) {
       savedHtml = '<section class="saved"><h2>Saved on this device</h2><ul>' +
@@ -110,7 +124,7 @@
     }
     app.innerHTML =
       '<section class="view">' +
-        '<div class="bar">' + MENU_BUTTON + top + "</div>" +
+        '<div class="bar">' + MENU_BUTTON + "</div>" +
         '<div class="spacer"></div>' +
         '<h1 class="hero sm">Which bins go out this week?</h1>' +
         '<form class="ask-form" novalidate autocomplete="on">' +
@@ -124,7 +138,6 @@
         '<div id="message">' + state.askMessage + "</div>" +
         '<div class="spacer"></div>' +
         savedHtml +
-        footer() +
       "</section>";
     if (window.BinDayTheme) window.BinDayTheme.sync();
   }
@@ -161,7 +174,6 @@
         state.askValue = "";
         state.askMessage = "";
         persist();
-        history.replaceState({ view: "answers" }, "");
         go("answers", false);
         return;
       case "not-listed":
@@ -174,7 +186,7 @@
         break;
       case "street-not-found":
         msg = '<p class="message">We couldn\'t find “' + esc(r.query) + '” in the town\'s list.' +
-          (r.options.length ? " Did you mean:" : " Check the spelling, or browse <a href=\"directory.html\">all streets</a>.") + "</p>" +
+          (r.options.length ? " Did you mean:" : " Check the spelling and try again.") + "</p>" +
           (r.options.length ? choicesHtml(r.options, r.number, r.suffix) : "");
         break;
       case "need-number":
@@ -296,7 +308,100 @@
         '<ul class="ranges">' + ranges + "</ul>" +
         '<button class="secondary" type="button" data-act="retry">Try another address</button>' +
         '<div class="spacer"></div>' +
-        '<p class="small">Not sure? Republic Services: <b><a href="tel:+17812890500">781-289-0500</a></b> · <a href="' + esc(D.sources.landing) + '">Town page</a></p>' +
+        '<p class="small">Not sure? Check the town\'s <a href="' + esc(D.sources.landing) + '">Trash &amp; Recycling Information</a> page.</p>' +
+      "</section>";
+  }
+
+  // ------------------------------------------------------------ install + about
+
+  // External links open in a new tab, with the site they go to underneath.
+  function extLink(href, label, tag) {
+    var site = href.replace(/^(https?:\/\/)(www\.)?([^\/]+).*$/, "$1$3");
+    return '<li><a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="ext-text"><span>' + label + '</span><span class="ext-url">' + esc(site) + "</span></span>" +
+      (tag ? '<span class="tag">' + tag + "</span>" : "") +
+      '<span class="sr-only"> (opens in a new tab)</span></a></li>';
+  }
+  function townLinks() {
+    return "<ul>" +
+      extLink(D.sources.directory, "Street Directory", "PDF") +
+      extLink(D.sources.calendar, D.year + " Collection Calendar", "PDF") +
+      extLink(D.sources.landing, "Trash &amp; Recycling Information") +
+      "</ul>";
+  }
+
+  var SHARE_ICON = '<svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5L12 3l4.5 4.5M7 11H5.5v9.5h13V11H17"/></svg>';
+
+  function installed() {
+    return navigator.standalone === true ||
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  }
+
+  var INSTALL_TABS = [
+    { id: "ios", label: "iPhone and iPad", steps: [
+      "Open this page in <b>Safari</b>.",
+      "Tap the <b>Share</b> button " + SHARE_ICON + ". If you don\'t see it, tap <b>⋯</b> first, then <b>Share</b>.",
+      "Scroll down and tap <b>Add to Home Screen</b>.",
+      "Tap <b>Add</b>.",
+    ], note: "The home screen icon keeps its own list of addresses, so you may need to type yours in once more the first time you open it." },
+    { id: "android", label: "Android", steps: [
+      "Open this page in <b>Chrome</b>.",
+      "Tap the <b>⋮</b> menu in the top right.",
+      "Tap <b>Add to Home screen</b> or <b>Install app</b>.",
+      "Tap <b>Install</b> or <b>Add</b>.",
+    ] },
+  ];
+
+  function renderInstall() {
+    // iPhone starts highlighted, but no steps show until a tab is tapped.
+    if (!state.installTab) state.installTab = "ios";
+    var tabs = INSTALL_TABS.map(function (t) {
+      var on = t.id === state.installTab;
+      return '<button type="button" role="tab" id="tab-' + t.id + '" aria-controls="panel-' + t.id + '"' +
+        ' aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '" data-act="tab" data-tab="' + t.id + '">' + t.label + "</button>";
+    }).join("");
+    var panels = INSTALL_TABS.map(function (t) {
+      return '<section class="howto" role="tabpanel" id="panel-' + t.id + '" aria-labelledby="tab-' + t.id + '"' +
+        (state.installOpen && t.id === state.installTab ? "" : " hidden") + '><ol class="steps">' +
+        t.steps.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" +
+        (t.note ? '<p class="small">' + t.note + "</p>" : "") + "</section>";
+    }).join("");
+    app.innerHTML =
+      '<section class="view page">' +
+        topBar() +
+        '<div class="rule"></div>' +
+        '<h1 class="hero sm">Put it on your home screen.</h1>' +
+        '<p class="line dim">It opens straight to your address, full screen, like your other apps. Nothing to download from an app store.</p>' +
+        (installed() ? '<p class="line">You\'re already using it from your home screen.</p>' : "") +
+        '<div class="tabs" role="tablist" aria-label="Phone">' + tabs + "</div>" +
+        panels +
+      "</section>";
+  }
+
+  // Switch install tabs in place (no re-render), so focus stays on the tab.
+  function selectTab(id, focus) {
+    state.installTab = id;
+    state.installOpen = true;
+    INSTALL_TABS.forEach(function (t) {
+      var tab = document.getElementById("tab-" + t.id);
+      var panel = document.getElementById("panel-" + t.id);
+      if (!tab || !panel) return;
+      var on = t.id === id;
+      tab.setAttribute("aria-selected", String(on));
+      tab.tabIndex = on ? 0 : -1;
+      panel.hidden = !on;
+      if (on && focus) tab.focus();
+    });
+  }
+
+  function renderAbout() {
+    app.innerHTML =
+      '<section class="view page">' +
+        topBar() +
+        '<div class="rule"></div>' +
+        '<h1 class="hero sm">About.</h1>' +
+        '<p class="line">This is an unofficial site built by a fellow Swampscott resident. Built to help me keep track of it, others are welcome to use it too.</p>' +
+        '<p class="line dim">Note: Information may be out of date. Please refer to the town links for all official information. This is not affiliated with the Town of Swampscott.</p>' +
       "</section>";
   }
 
@@ -307,6 +412,8 @@
     state.renderedFor = today();
     if (state.view === "answers") renderAnswers();
     else if (state.view === "miss" && state.miss) renderMiss();
+    else if (state.view === "install") renderInstall();
+    else if (state.view === "about") renderAbout();
     else renderAsk();
     window.scrollTo(0, 0);
   }
@@ -321,8 +428,6 @@
       go("ask", true);
       var input = document.getElementById("addr");
       if (input && !state.saved.length) input.focus();
-    } else if (act === "done") {
-      go("answers", true);
     } else if (act === "open") {
       state.page = i;
       persist();
@@ -340,17 +445,80 @@
       go("ask", true);
       var inp = document.getElementById("addr");
       if (inp) { inp.focus(); inp.select(); }
+    } else if (act === "tab") {
+      selectTab(el.getAttribute("data-tab"), false);
     } else if (act === "page") {
       var pager = document.getElementById("pager");
       if (pager) pager.scrollTo({ left: i * pager.clientWidth });
     }
   });
 
-  // "Your bin day" in the menu: back to the answers instead of reloading.
-  document.addEventListener("click", function (e) {
-    if (e.target.closest && e.target.closest('#menu a[aria-current="page"]') && state.saved.length && state.view !== "answers") {
-      go("answers", true);
-    }
+  // ------------------------------------------------------------ menu
+
+  var menuEl = document.getElementById("menu");
+
+  function renderMenu() {
+    if (!menuEl) return;
+    var current = function (on) { return on ? ' aria-current="page"' : ""; };
+    var addrs = state.saved.length
+      ? '<ul class="menu-addrs">' + state.saved.map(function (a, i) {
+          return '<li><a href="index.html" data-menu-act="open" data-i="' + i + '"' +
+            current(state.view === "answers" && state.page === i) + ">" + esc(a) + "</a></li>";
+        }).join("") + "</ul>"
+      : "";
+    menuEl.innerHTML =
+      '<div class="menu-inner">' +
+        '<div class="menu-top"><button class="icon-btn" type="button" data-menu-close aria-label="Close menu">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
+        '<nav class="menu-links" aria-label="Addresses">' +
+          '<a href="index.html" data-menu-act="ask"' + current(state.view === "ask") + ">Lookup address</a>" +
+          addrs +
+        "</nav>" +
+        '<section class="menu-section"><h2>This site</h2><ul>' +
+          '<li><a href="#install" data-menu-act="page" data-view="install"' + current(state.view === "install") + ">Install app on your phone</a></li>" +
+          '<li><a href="#about" data-menu-act="page" data-view="about"' + current(state.view === "about") + ">About</a></li>" +
+          '<li class="menu-theme"><span>Theme</span>' +
+            '<span class="theme-switch" role="group" aria-label="Theme">' +
+              '<button type="button" data-set-theme="auto">Auto</button>' +
+              '<button type="button" data-set-theme="light">Light</button>' +
+              '<button type="button" data-set-theme="dark">Dark</button>' +
+            "</span></li>" +
+        "</ul></section>" +
+        '<section class="menu-section"><h2>External links</h2>' + townLinks() + "</section>" +
+        '<p class="menu-fine">Unofficial. Not made by or affiliated with the Town of Swampscott. Information may be out of date. Always refer to the official town information.</p>' +
+      "</div>";
+    if (window.BinDayTheme) window.BinDayTheme.sync();
+  }
+
+  if (menuEl) {
+    menuEl.addEventListener("menu:beforeopen", renderMenu);
+    menuEl.addEventListener("click", function (e) {
+      var el = e.target.closest("[data-menu-act]");
+      if (!el) return;
+      e.preventDefault();
+      window.BinDayMenu.close();
+      var act = el.getAttribute("data-menu-act");
+      if (act === "ask") {
+        state.askMessage = "";
+        go("ask", true);
+      } else if (act === "page") {
+        go(el.getAttribute("data-view"), true);
+      } else {
+        state.page = parseInt(el.getAttribute("data-i"), 10) || 0;
+        persist();
+        go("answers", true);
+      }
+    });
+  }
+
+  // Arrow keys move between install tabs.
+  app.addEventListener("keydown", function (e) {
+    if (!e.target.closest || !e.target.closest('[role="tab"]')) return;
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    var ids = INSTALL_TABS.map(function (t) { return t.id; });
+    var i = ids.indexOf(state.installTab) + (e.key === "ArrowRight" ? 1 : -1);
+    selectTab(ids[(i + ids.length) % ids.length], true);
+    e.preventDefault();
   });
 
   app.addEventListener("submit", function (e) {
@@ -379,7 +547,7 @@
     if (pager) jumpTo(pager, state.page);
   });
 
-  state.view = state.saved.length ? "answers" : "ask";
-  history.replaceState({ view: state.view }, "");
+  state.view = pageFromHash() || homeView();
+  history.replaceState({ view: state.view }, "", urlFor(state.view));
   render();
 })();
