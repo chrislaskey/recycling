@@ -206,10 +206,28 @@
     return get("year") + "-" + get("month") + "-" + get("day");
   }
 
-  /* Next pickup on or after `today` for a directory rule.
+  /* The pickup in the week starting Sunday `w` for a directory rule.
    * Holiday rule: each marked holiday on or before the regular pickup day in
    * the same week moves collection one day later. Weekend holidays are never
-   * marked, so they never shift anything.
+   * marked, so they never shift anything. Returns null for an unlettered week. */
+  function pickupInWeek(data, rule, w) {
+    var letter = data.weeks[w];
+    if (!letter) return null;
+    var regular = addDays(w, rule.day);
+    var shift = 0, holiday = null;
+    for (var d = addDays(w, 1); d <= regular; d = addDays(d, 1)) {
+      if (data.holidays[d]) { shift++; holiday = data.holidays[d]; }
+    }
+    return {
+      date: addDays(regular, shift),
+      regular: regular,
+      recycling: letter === rule.week,
+      weekLetter: letter,
+      holiday: holiday,
+    };
+  }
+
+  /* Next pickup on or after `today` for a directory rule.
    * Returns {status: "ok", date, recycling, isToday, holiday, beforeSeason}
    *       | {status: "after-season"} */
   function nextPickup(data, rule, today) {
@@ -218,34 +236,33 @@
     var w = weekStart(today);
     if (w < cov.start) w = cov.start;
     for (; w <= cov.end; w = addDays(w, 7)) {
-      var letter = data.weeks[w];
-      if (!letter) continue;
-      var regular = addDays(w, rule.day);
-      var shift = 0, holiday = null;
-      for (var d = addDays(w, 1); d <= regular; d = addDays(d, 1)) {
-        if (data.holidays[d]) { shift++; holiday = data.holidays[d]; }
-      }
-      var date = addDays(regular, shift);
-      if (date >= today) {
-        return {
-          status: "ok",
-          date: date,
-          regular: regular,
-          recycling: letter === rule.week,
-          weekLetter: letter,
-          isToday: date === today,
-          holiday: holiday,
-          beforeSeason: today < cov.start,
-        };
+      var p = pickupInWeek(data, rule, w);
+      if (p && p.date >= today) {
+        p.status = "ok";
+        p.isToday = p.date === today;
+        p.beforeSeason = today < cov.start;
+        return p;
       }
     }
     return { status: "after-season" };
+  }
+
+  /* Every pickup in the calendar for a directory rule, in date order. */
+  function schedule(data, rule) {
+    var out = [];
+    for (var w = data.coverage.start; w <= data.coverage.end; w = addDays(w, 7)) {
+      var p = pickupInWeek(data, rule, w);
+      if (p) out.push(p);
+    }
+    return out;
   }
 
   // ------------------------------------------------------------ wording
 
   var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   function dayName(iso) { return DAY_NAMES[dayOfWeek(iso)]; }
+  var MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function monthName(iso) { return MONTH_NAMES[toDate(iso).getUTCMonth()]; }
   function shortDate(iso) { var d = toDate(iso); return (d.getUTCMonth() + 1) + "/" + d.getUTCDate(); }
   function pluralDay(dayIndex) { return DAY_NAMES[dayIndex] + "s"; }
 
@@ -260,8 +277,10 @@
     addDays: addDays,
     weekStart: weekStart,
     nextPickup: nextPickup,
+    schedule: schedule,
     dayName: dayName,
     shortDate: shortDate,
+    monthName: monthName,
     pluralDay: pluralDay,
   };
 });

@@ -1,4 +1,4 @@
-// Run with: node --test tests/
+// Run with: make test
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -173,8 +173,23 @@ test("every street rule yields a pickup every week of the year", () => {
   }
 });
 
+test("schedule lists every pickup of the year", () => {
+  const { r } = pickup("42 Humphrey St", "2027-01-18");
+  const list = B.schedule(data, r.rule);
+  assert.equal(list.length, 52);
+  assert.equal(list.filter((p) => p.recycling).length, 26);
+  assert.equal(list[0].date, "2027-01-05");
+  const mlk = list.find((p) => p.holiday === "MLK Day");
+  assert.equal(mlk.date, "2027-01-20");
+  assert.equal(mlk.regular, "2027-01-19");
+  // Matches nextPickup week by week.
+  for (const p of list) assert.equal(B.nextPickup(data, r.rule, p.date).date, p.date);
+  assert.ok(list.every((p, i) => i === 0 || p.date > list[i - 1].date));
+});
+
 test("wording helpers", () => {
   assert.equal(B.dayName("2027-01-20"), "Wednesday");
   assert.equal(B.shortDate("2027-09-12"), "9/12");
   assert.equal(B.pluralDay(2), "Tuesdays");
+  assert.equal(B.monthName("2027-09-12"), "September");
 });

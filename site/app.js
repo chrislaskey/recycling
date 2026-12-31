@@ -4,6 +4,8 @@
  *   miss     – the street exists but the house number isn't listed
  *   install  – how to add the site to a phone's home screen (#install)
  *   about    – who made this and why (#about)
+ * Overlays: the menu, and the schedule (every pickup of the year for one
+ * address, at #schedule so the back button closes it).
  * Saved addresses live in localStorage on this device only.
  * Testing: add ?date=YYYY-MM-DD to pretend it's another day.
  */
@@ -99,6 +101,11 @@
   }
 
   window.addEventListener("popstate", function (e) {
+    if (skipPop) { skipPop = false; return; }
+    // Back from the schedule overlay: just close it.
+    var toSheet = e.state && e.state.sheet === "schedule";
+    if (sheetEl && sheetEl.open && !toSheet) { sheetPushed = false; sheetEl.close(); return; }
+    if (toSheet) { state.view = "answers"; render(); openSchedule(state.page, false); return; }
     var v = (e.state && e.state.view) || pageFromHash();
     state.view = v === "ask" || v === "miss" || PAGES[v] ? v : homeView();
     if (state.view === "miss" && !state.miss) state.view = "ask";
@@ -233,7 +240,8 @@
         '<div class="spacer"></div></section>';
     }
     var p = B.nextPickup(D, r.rule, today());
-    var who = '<p class="small">You\'re <b>Week ' + r.rule.week + "</b>, normally <b>" + B.pluralDay(r.rule.day) + "</b>.</p>";
+    var who = '<p class="small">' + weekLine(r.rule) +
+      ' <a class="sched-link" href="#schedule" data-act="schedule" data-i="' + i + '">View schedule.</a></p>';
     if (p.status !== "ok") {
       return '<section class="view" aria-label="' + esc(address) + '">' + bar + '<div class="spacer"></div>' +
         '<div class="answer"><div class="rule"></div>' +
@@ -320,6 +328,89 @@
         '<div class="spacer"></div>' +
         '<p class="small">Not sure? Check the town\'s <a href="' + esc(D.sources.landing) + '">Trash &amp; Recycling Information</a> page.</p>' +
       "</section>";
+  }
+
+  // ------------------------------------------------------------ schedule
+
+  function weekLine(rule) {
+    return "You\'re <b>Week " + rule.week + "</b>, normally <b>" + B.pluralDay(rule.day) + "</b>.";
+  }
+
+  var sheetEl = document.getElementById("schedule");
+  var sheetPushed = false;   // did opening it add a history entry?
+  var skipPop = false;       // closing popped that entry; nothing to redraw
+
+  /* The schedule overlay: every pickup of the year for saved address i, by
+   * month. Past weeks fade; the next pickup is marked and scrolled into view. */
+  function openSchedule(i, push) {
+    if (!sheetEl || !state.saved.length) return;
+    state.page = i >= 0 && i < state.saved.length ? i : 0;
+    persist();
+    var address = state.saved[state.page];
+    var r = B.lookup(D, address);
+    if (r.status !== "ok") return;
+    var t = today();
+    var next = B.nextPickup(D, r.rule, t);
+    var nextDate = next.status === "ok" ? next.date : null;
+    var months = [], month = null;
+    B.schedule(D, r.rule).forEach(function (p) {
+      var name = B.monthName(p.date);
+      if (!month || month.name !== name) { month = { name: name, rows: [] }; months.push(month); }
+      var cls = p.date < t ? "past" : p.date === nextDate ? "next" : "";
+      var tag = p.date === nextDate ? '<span class="tag">' + (p.date === t ? "Today" : "Next") + "</span>" : "";
+      month.rows.push(
+        '<li' + (cls ? ' class="' + cls + '"' : "") + (cls === "next" ? ' id="sched-next" aria-current="date"' : "") + ">" +
+          '<span class="when"><b>' + B.dayName(p.date).slice(0, 3) + "</b> " + B.shortDate(p.date) + "</span>" +
+          '<span class="what">' + (p.recycling ? 'Trash <span class="rec">and recycling</span>' : "Trash") +
+            (p.holiday ? '<span class="hol-note">' + esc(p.holiday) + " · one day late</span>" : "") + "</span>" +
+          tag +
+        "</li>");
+    });
+    sheetEl.setAttribute("aria-label", D.year + " schedule for " + address);
+    sheetEl.innerHTML =
+      '<div class="sheet-inner">' +
+        '<div class="sheet-top">' +
+          '<button class="icon-btn" type="button" data-sheet-close aria-label="Close schedule">' +
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+          '<span class="sheet-addr">' + esc(address) + "</span>" +
+        "</div>" +
+        '<div class="rule"></div>' +
+        '<h1 class="hero sm">' + D.year + " schedule.</h1>" +
+        '<p class="small">' + weekLine(r.rule) + "</p>" +
+        months.map(function (m) {
+          return '<section class="sched-month"><h2>' + m.name + '</h2><ol class="sched-list">' + m.rows.join("") + "</ol></section>";
+        }).join("") +
+      "</div>";
+    if (!sheetEl.open) {
+      if (sheetEl.showModal) sheetEl.showModal();
+      else sheetEl.setAttribute("open", "");
+    }
+    var url = urlFor("answers") + "#schedule";
+    var hs = { view: "answers", sheet: "schedule" };
+    if (push) history.pushState(hs, "", url);
+    else history.replaceState(hs, "", url);
+    sheetPushed = !!push;
+    var closeBtn = sheetEl.querySelector("[data-sheet-close]");
+    if (closeBtn) closeBtn.focus();
+    sheetEl.scrollTop = 0;
+    var el = document.getElementById("sched-next");
+    if (el && el.scrollIntoView) el.scrollIntoView({ block: "center" });
+  }
+
+  if (sheetEl) {
+    sheetEl.addEventListener("click", function (e) {
+      if (e.target.closest("[data-sheet-close]")) sheetEl.close ? sheetEl.close() : sheetEl.removeAttribute("open");
+    });
+    // However it closed (X, Esc), drop the #schedule entry and return focus.
+    sheetEl.addEventListener("close", function () {
+      if (location.hash === "#schedule") {
+        if (sheetPushed) { skipPop = true; history.back(); }
+        else history.replaceState({ view: state.view }, "", urlFor(state.view));
+      }
+      sheetPushed = false;
+      var link = app.querySelector('.sched-link[data-i="' + state.page + '"]');
+      if (link) link.focus({ preventScroll: true });
+    });
   }
 
   // ------------------------------------------------------------ install + about
@@ -420,12 +511,12 @@
   function render() {
     if (state.view === "answers" && !state.saved.length) state.view = "ask";
     state.renderedFor = today();
+    window.scrollTo(0, 0);
     if (state.view === "answers") renderAnswers();
     else if (state.view === "miss" && state.miss) renderMiss();
     else if (state.view === "install") renderInstall();
     else if (state.view === "about") renderAbout();
     else renderAsk();
-    window.scrollTo(0, 0);
   }
 
   app.addEventListener("click", function (e) {
@@ -455,6 +546,9 @@
       go("ask", true);
       var inp = document.getElementById("addr");
       if (inp) { inp.focus(); inp.select(); }
+    } else if (act === "schedule") {
+      e.preventDefault();
+      openSchedule(i, true);
     } else if (act === "add") {
       if (state.view !== "ask") {
         state.askValue = "";
@@ -566,6 +660,8 @@
   });
 
   state.view = pageFromHash() || homeView();
+  var startOnSchedule = location.hash === "#schedule" && state.saved.length;
   history.replaceState({ view: state.view }, "", urlFor(state.view));
   render();
+  if (startOnSchedule) openSchedule(state.page, false);
 })();
