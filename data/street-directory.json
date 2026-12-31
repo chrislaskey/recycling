@@ -1,0 +1,5227 @@
+{
+  "source": {
+    "title": "Street Directory: Recycling Day and Week",
+    "url": "https://www.swampscottma.gov/DocumentCenter/View/8284/Street-Directory"
+  },
+  "parse_notes": [
+    "split 'AtlanticXing' -> 'Atlantic Xing'",
+    "split 'BradleeAve' -> 'Bradlee Ave'",
+    "split 'WillowTer' -> 'Willow Ter'"
+  ],
+  "streets": [
+    {
+      "street": "Alden Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Allen Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Alvin Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Andrew Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Arbutus Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Archer St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Aspen Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Atlantic Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#1-37 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 1,
+            "to": 37,
+            "parity": "odd"
+          },
+          "day": "Thursday",
+          "week": "A"
+        },
+        {
+          "addresses": "#69-441 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 69,
+            "to": 441,
+            "parity": "odd"
+          },
+          "day": "Friday",
+          "week": "B"
+        },
+        {
+          "addresses": "#28-444 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 28,
+            "to": 444,
+            "parity": "even"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Atlantic Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Atlantic Xing",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Aycliffe Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Aylward Ln",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Banks Cir",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Banks Ct",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Banks Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#4-48",
+          "rule": {
+            "kind": "range",
+            "from": 4,
+            "to": 48
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#72-109",
+          "rule": {
+            "kind": "range",
+            "from": 72,
+            "to": 109
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Banks Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Barnstable St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Bates Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bay View Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bay View Dr",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Beach Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Beach Bluff Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Beaumont Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Belleair Dr",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Bellevue Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Berkshire St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Beverly Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bickford Way",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Birch Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Blaney Cir",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Blaney St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Blodgett Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bond St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Boulder Way",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Boynton St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bradlee Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Brewster Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Bristol Ave",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Brooks Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Brown Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Buena Vista St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Burke Dr",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Burpee Rd",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Burpee Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Burrill St",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#40-137",
+          "rule": {
+            "kind": "range",
+            "from": 40,
+            "to": 137
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#139-259",
+          "rule": {
+            "kind": "range",
+            "from": 139,
+            "to": 259
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Carson Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Cedar Hill Ter",
+      "source": {
+        "page": 1,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Cedar Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Charles Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Charlotte Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Cherry St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Chesterlee Ln",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Claremont Ter",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Clark St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Clarke Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Cliff Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Columbia St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Commonwealth Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Commonwealth Ter",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Conant Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Connolly Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Coolidge Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Crescent St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Crest Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Cropley Ct",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Crosman Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Currier Ct",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Curry Cir",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Cutting Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Dale St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Deer Cove Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Dennison Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Devens Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Didio Dr",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Dilisio Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Duke St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Eastern Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Eastman Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Edgehill Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Elliott St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Ellis Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Ellis Ter",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Elm Pl",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Elmwood Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#6-56",
+          "rule": {
+            "kind": "range",
+            "from": 6,
+            "to": 56
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#94-156",
+          "rule": {
+            "kind": "range",
+            "from": 94,
+            "to": 156
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Elmwood Ter",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Elwin St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Erie St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Essex Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Essex St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#8-268",
+          "rule": {
+            "kind": "range",
+            "from": 8,
+            "to": 268
+          },
+          "day": "Monday",
+          "week": "B"
+        },
+        {
+          "addresses": "#329-445",
+          "rule": {
+            "kind": "range",
+            "from": 329,
+            "to": 445
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Essex Ter",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Estabrook Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Eulow St",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Eureka Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Fairview Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Farragut Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Fisher Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Forest Ave",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#26-193",
+          "rule": {
+            "kind": "range",
+            "from": 26,
+            "to": 193
+          },
+          "day": "Friday",
+          "week": "A"
+        },
+        {
+          "addresses": "#194-359",
+          "rule": {
+            "kind": "range",
+            "from": 194,
+            "to": 359
+          },
+          "day": "Thursday",
+          "week": "A"
+        },
+        {
+          "addresses": "#363",
+          "rule": {
+            "kind": "range",
+            "from": 363,
+            "to": 363
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#366",
+          "rule": {
+            "kind": "range",
+            "from": 366,
+            "to": 366
+          },
+          "day": "Thursday",
+          "week": "A"
+        },
+        {
+          "addresses": "#367-389",
+          "rule": {
+            "kind": "range",
+            "from": 367,
+            "to": 389
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Foster Rd",
+      "source": {
+        "page": 1,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Francis Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Franklin Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Fuller Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Fuller Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Gale Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Galloupes Point Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Galloupes Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Glen Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Gracie Ln",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Grand View Pl",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Grant Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#3-48",
+          "rule": {
+            "kind": "range",
+            "from": 3,
+            "to": 48
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#71",
+          "rule": {
+            "kind": "range",
+            "from": 71,
+            "to": 71
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Greenwood Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Greenwood Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Hampden St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Hampshire St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Hanley St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Hardy Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Harrison Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Hawthorne Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Hemenway Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Higgins Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Highland Pl",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Highland St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Hillcrest Cir",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Hillside Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Holly Cir",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Humphrey St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#193-267 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 193,
+            "to": 267,
+            "parity": "odd"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#267R (rear)",
+          "rule": {
+            "kind": "range",
+            "from": 267,
+            "to": 267,
+            "suffix": "R",
+            "rear": true
+          },
+          "day": "Friday",
+          "week": "A"
+        },
+        {
+          "addresses": "#269-287 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 269,
+            "to": 287,
+            "parity": "odd"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#471-729 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 471,
+            "to": 729,
+            "parity": "odd"
+          },
+          "day": "Thursday",
+          "week": "B"
+        },
+        {
+          "addresses": "#849-1111 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 849,
+            "to": 1111,
+            "parity": "odd"
+          },
+          "day": "Friday",
+          "week": "A"
+        },
+        {
+          "addresses": "#2-84 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 2,
+            "to": 84,
+            "parity": "even"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#168-496 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 168,
+            "to": 496,
+            "parity": "even"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#584-748 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 584,
+            "to": 748,
+            "parity": "even"
+          },
+          "day": "Thursday",
+          "week": "B"
+        },
+        {
+          "addresses": "#778-1104 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 778,
+            "to": 1104,
+            "parity": "even"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Humphrey Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Huron St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Ingalls Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Ingraham Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Jessie St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Juniper Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Kensington Ln",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "King St",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Kings Beach Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Laurel Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Lawrence Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Lawrence Ter",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Lewis Rd",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Lexington Cir",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Lexington Park",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Lincoln Cir",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Lincoln House Pt",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#2-17",
+          "rule": {
+            "kind": "range",
+            "from": 2,
+            "to": 17
+          },
+          "day": "Thursday",
+          "week": "B"
+        },
+        {
+          "addresses": "#19",
+          "rule": {
+            "kind": "range",
+            "from": 19,
+            "to": 19
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#20-69",
+          "rule": {
+            "kind": "range",
+            "from": 20,
+            "to": 69
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Linden Ave",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Littles Point Ln",
+      "source": {
+        "page": 2,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Littles Point Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Lodge Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Lombard Ter",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Longley Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Longwood Dr",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#2-26",
+          "rule": {
+            "kind": "range",
+            "from": 2,
+            "to": 26
+          },
+          "day": "Tuesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#27-31",
+          "rule": {
+            "kind": "range",
+            "from": 27,
+            "to": 31
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Macarthur Cir",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Magnolia Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Manson Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Manson St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Manton Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Maple Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Mapledale Pl",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Martin St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Melvin Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Merrymount Dr",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Middlesex Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#8-15",
+          "rule": {
+            "kind": "range",
+            "from": 8,
+            "to": 15
+          },
+          "day": "Monday",
+          "week": "B"
+        },
+        {
+          "addresses": "#17-92",
+          "rule": {
+            "kind": "range",
+            "from": 17,
+            "to": 92
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Millett Ln",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Millett Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#2-4",
+          "rule": {
+            "kind": "range",
+            "from": 2,
+            "to": 4
+          },
+          "day": "Thursday",
+          "week": "A"
+        },
+        {
+          "addresses": "#7-86",
+          "rule": {
+            "kind": "range",
+            "from": 7,
+            "to": 86
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Minerva St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Monument Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Morningside Dr",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#1-5 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 1,
+            "to": 5,
+            "parity": "odd"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#2-4 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 2,
+            "to": 4,
+            "parity": "even"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Morton Hill Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Morton Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Mostyn St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Mountain Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Mountwood Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Mudge St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Muriel Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Nantucket Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Nason Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Neighborhood Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "New Ocean St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#5-44",
+          "rule": {
+            "kind": "range",
+            "from": 5,
+            "to": 44
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#50",
+          "rule": {
+            "kind": "range",
+            "from": 50,
+            "to": 50
+          },
+          "day": "Monday",
+          "week": "B"
+        },
+        {
+          "addresses": "#51-66",
+          "rule": {
+            "kind": "range",
+            "from": 51,
+            "to": 66
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Nichols St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Nirvana Dr",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Norfolk Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#6-9",
+          "rule": {
+            "kind": "range",
+            "from": 6,
+            "to": 9
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#10",
+          "rule": {
+            "kind": "range",
+            "from": 10,
+            "to": 10
+          },
+          "day": "Monday",
+          "week": "B"
+        },
+        {
+          "addresses": "#11-190",
+          "rule": {
+            "kind": "range",
+            "from": 11,
+            "to": 190
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Northstone Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Oak Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Oakledge Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Ocean Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Ocean View Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Oceanside Ter",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "One Salem St",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Orchard Cir",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Orchard Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Orchard Ter",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Outlook Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Overhill Rd",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Palleschi Dr",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Palmer Ave",
+      "source": {
+        "page": 2,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Palmer Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Paradise Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#14-177",
+          "rule": {
+            "kind": "range",
+            "from": 14,
+            "to": 177
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#221-330",
+          "rule": {
+            "kind": "range",
+            "from": 221,
+            "to": 330
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Park Sq",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Parsons Dr",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Paton Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Phillips Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Phillips Beach Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Phillips Cir",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Phillips St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Phillips Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Pierro Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Pine Hill Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Pine St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#9",
+          "rule": {
+            "kind": "range",
+            "from": 9,
+            "to": 9
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#11-98",
+          "rule": {
+            "kind": "range",
+            "from": 11,
+            "to": 98
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Pitman Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Pleasant St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Pleasant View Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Plummer Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Plymouth Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "#3-67 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 3,
+            "to": 67,
+            "parity": "odd"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#69-95 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 69,
+            "to": 95,
+            "parity": "odd"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#4-82 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 4,
+            "to": 82,
+            "parity": "even"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Plymouth Ln",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Porter Pl",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Preston Ct",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Priscilla Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Prospect Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Prospect St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Puritan Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Puritan Ln",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Puritan Park",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Puritan Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Redington St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Redington Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Reid Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Robin Ln",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Rock Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Rockland St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Rockyledge Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Rose St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Ross Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Roy St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Ryan Pl",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Salem St",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sampson Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sampson Avenue Ext",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sargent Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sculpin Way",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Shaw Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Shelton Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Shepard Ave",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Sheridan Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Sheridan Ter",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Sherwood Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Smith Ln",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Spinale Rd",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Spring Ct",
+      "source": {
+        "page": 3,
+        "table": 1
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Stanley Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Stanwood Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Stearns St",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Stetson Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Stone Ct",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Stonecleave Ln",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Stuart St",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Suffolk Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Summit View Dr",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sumner St",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sunset Dr",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Superior St",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Supreme Ct",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Sutton Pl",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Swampscott Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "The Greenway",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Thomas Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Thorndike Ter",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Wednesday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Tidd St",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Tip Top Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Tupelo Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Upland Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Valley Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Vaughan Pl",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Virginia Cir",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Walker Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "#25-183 (odd)",
+          "rule": {
+            "kind": "range",
+            "from": 25,
+            "to": 183,
+            "parity": "odd"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#16-42 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 16,
+            "to": 42,
+            "parity": "even"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        },
+        {
+          "addresses": "#44-96 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 44,
+            "to": 96,
+            "parity": "even"
+          },
+          "day": "Tuesday",
+          "week": "B"
+        },
+        {
+          "addresses": "#100-166 (even)",
+          "rule": {
+            "kind": "range",
+            "from": 100,
+            "to": 166,
+            "parity": "even"
+          },
+          "day": "Wednesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Walnut Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Westview Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Whitman Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Williams Ter",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Willow Ter",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Windsor Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Monday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Winshaw Rd",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "B"
+        }
+      ]
+    },
+    {
+      "street": "Woodbine Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Thursday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Worcester Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Tuesday",
+          "week": "A"
+        }
+      ]
+    },
+    {
+      "street": "Young Ave",
+      "source": {
+        "page": 3,
+        "table": 2
+      },
+      "assignments": [
+        {
+          "addresses": "All",
+          "rule": {
+            "kind": "all"
+          },
+          "day": "Friday",
+          "week": "A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+{
+  "source": {
+    "title": "2027 Trash & Recycling Collection Calendar",
+    "url": "https://www.swampscottma.gov/DocumentCenter/View/8288/2027-Trash-and-Recycling--Collection-Calendar"
+  },
+  "year": 2027,
+  "coverage": {
+    "start": "2027-01-03",
+    "end": "2028-01-01"
+  },
+  "timezone": "America/New_York",
+  "rules": {
+    "trash": "Weekly",
+    "recycling": "Every other week (Week A / Week B)",
+    "holiday_delay": "Collection moves one day later for the remainder of the affected week.",
+    "weekend_holidays": "Holidays that fall on a weekend cause no delay; only marked weekday holidays shift collection."
+  },
+  "weeks": [
+    {
+      "start": "2027-01-03",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-01-10",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-01-17",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-01-24",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-01-31",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-02-07",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-02-14",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-02-21",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-02-28",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-03-07",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-03-14",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-03-21",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-03-28",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-04-04",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-04-11",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-04-18",
+      "week": "B",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-04-25",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-05-02",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-05-09",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-05-16",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-05-23",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-05-30",
+      "week": "B",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-06-06",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-06-13",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-06-20",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-06-27",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-07-04",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-07-11",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-07-18",
+      "week": "A",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-07-25",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-08-01",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-08-08",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-08-15",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-08-22",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-08-29",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-09-05",
+      "week": "B",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-09-12",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-09-19",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-09-26",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-10-03",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-10-10",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-10-17",
+      "week": "B",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-10-24",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-10-31",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-11-07",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-11-14",
+      "week": "B",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-11-21",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-11-28",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-12-05",
+      "week": "A",
+      "yard_waste": true
+    },
+    {
+      "start": "2027-12-12",
+      "week": "B",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-12-19",
+      "week": "A",
+      "yard_waste": false
+    },
+    {
+      "start": "2027-12-26",
+      "week": "B",
+      "yard_waste": false
+    }
+  ],
+  "holidays": [
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-04-19",
+    "2027-05-31",
+    "2027-09-06",
+    "2027-10-11",
+    "2027-11-11",
+    "2027-11-25"
+  ],
+  "yard_waste_weeks": [
+    "2027-04-18",
+    "2027-05-30",
+    "2027-07-18",
+    "2027-09-05",
+    "2027-10-17",
+    "2027-11-14",
+    "2027-12-05"
+  ],
+  "hazardous_waste": {
+    "dates": [
+      "2027-04-29",
+      "2027-09-16"
+    ],
+    "note": "Visit the Town's website for registration details and fees."
+  },
+  "dropoff": {
+    "title": "Styrofoam, Cardboard & Metal Recycling Collection",
+    "dates": [
+      "2027-01-30",
+      "2027-02-27",
+      "2027-03-27",
+      "2027-04-24",
+      "2027-05-29",
+      "2027-06-26",
+      "2027-07-31",
+      "2027-08-28",
+      "2027-09-25",
+      "2027-10-30",
+      "2027-11-27",
+      "2027-12-26"
+    ],
+    "schedule": "Last Saturday of each month (Dec. 26 exception)",
+    "hours": "8:00 a.m.\u201312:00 p.m.",
+    "location": "DPW Yard, 200 Paradise Road"
+  },
+  "contacts": {
+    "bulk_pickup": "To schedule a pickup, contact Republic Services Customer Service at 781-289-0500.",
+    "missed_collection": "Residents should contact Republic Services directly at 781-289-0500 to report missed trash or recycling collection."
+  },
+  "parse_notes": [
+    "week of 2027-05-30: yard waste leaf shown in only one of the two months; treating as yard waste week",
+    "week of 2026-12-27 has no A/B letter; schedule starts week of 2027-01-03"
+  ],
+  "months": [
+    {
+      "month": 1,
+      "name": "January",
+      "rows": [
+        {
+          "week": null,
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            31,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-01-01",
+        "2027-01-18"
+      ],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-01-30"
+      ]
+    },
+    {
+      "month": 2,
+      "name": "February",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-02-15"
+      ],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-02-27"
+      ]
+    },
+    {
+      "month": 3,
+      "name": "March",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            28,
+            29,
+            30,
+            31,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-03-27"
+      ]
+    },
+    {
+      "month": 4,
+      "name": "April",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "A",
+          "days": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-04-19"
+      ],
+      "hazardous_waste": [
+        "2027-04-29"
+      ],
+      "dropoff": [
+        "2027-04-24"
+      ]
+    },
+    {
+      "month": 5,
+      "name": "May",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            30,
+            31,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-05-31"
+      ],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-05-29"
+      ]
+    },
+    {
+      "month": 6,
+      "name": "June",
+      "rows": [
+        {
+          "week": "B",
+          "days": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "A",
+          "days": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            27,
+            28,
+            29,
+            30,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-06-26"
+      ]
+    },
+    {
+      "month": 7,
+      "name": "July",
+      "rows": [
+        {
+          "week": "B",
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "B",
+          "days": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-07-31"
+      ]
+    },
+    {
+      "month": 8,
+      "name": "August",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            29,
+            30,
+            31,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-08-28"
+      ]
+    },
+    {
+      "month": 9,
+      "name": "September",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "A",
+          "days": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-09-06"
+      ],
+      "hazardous_waste": [
+        "2027-09-16"
+      ],
+      "dropoff": [
+        "2027-09-25"
+      ]
+    },
+    {
+      "month": 10,
+      "name": "October",
+      "rows": [
+        {
+          "week": "A",
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "A",
+          "days": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            31,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-10-11"
+      ],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-10-30"
+      ]
+    },
+    {
+      "month": 11,
+      "name": "November",
+      "rows": [
+        {
+          "week": "B",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "A",
+          "days": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            28,
+            29,
+            30,
+            0,
+            0,
+            0,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [
+        "2027-11-11",
+        "2027-11-25"
+      ],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-11-27"
+      ]
+    },
+    {
+      "month": 12,
+      "name": "December",
+      "rows": [
+        {
+          "week": "B",
+          "days": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "yard_waste": true
+        },
+        {
+          "week": "B",
+          "days": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "A",
+          "days": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "yard_waste": false
+        },
+        {
+          "week": "B",
+          "days": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            0
+          ],
+          "yard_waste": false
+        }
+      ],
+      "holiday": [],
+      "hazardous_waste": [],
+      "dropoff": [
+        "2027-12-26"
+      ]
+    }
+  ]
+}
