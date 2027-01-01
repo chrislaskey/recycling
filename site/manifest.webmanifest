@@ -1,6 +1,6 @@
 {
   "name": "Swampscott Trash & Recycling Schedule",
-  "short_name": "Recycling",
+  "short_name": "Recycling Day",
   "description": "Your trash day and recycling week in Swampscott, MA. Unofficial.",
   "start_url": "./index.html",
   "scope": "./",
