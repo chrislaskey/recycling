@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar reminders · mockups</title>
+<link rel="stylesheet" href="../theme.css">
+<style>
+  body { padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; max-width: 80rem; margin: 0 auto; line-height: 1.45; }
+  .crumbs a { color: var(--soft); font-weight: 700; font-size: .85rem; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); letter-spacing: -.04em; line-height: 1; margin: 1rem 0 .75rem; }
+  .lede { color: var(--dim); font-weight: 600; max-width: 46rem; margin: 0 0 1rem; }
+  .scenario { color: var(--soft); font-size: .9rem; margin: 0 0 2rem; }
+  .flow { border-top: 1px solid var(--line); padding: 1.75rem 0 1rem; }
+  .flow > h2 { margin: 0; font-size: 1.5rem; letter-spacing: -.02em; display: flex; align-items: center; gap: .6rem; }
+  .flow > h2 .k { font-size: .8rem; background: var(--green); color: var(--bg); min-width: 1.7rem; height: 1.7rem; padding: 0 .4rem; border-radius: 999px; display: grid; place-items: center; }
+  .flow > p { color: var(--dim); margin: .35rem 0 .75rem; font-weight: 600; max-width: 48rem; }
+  .pros { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font-size: .85rem; color: var(--soft); margin: 0 0 1.25rem; padding: 0; list-style: none; }
+  .pros li::before { content: "+ "; color: var(--green-text); font-weight: 800; }
+  .pros li.con::before { content: "– "; color: var(--hazard); }
+  .row { display: flex; flex-wrap: wrap; gap: 1.75rem; align-items: flex-start; }
+  .shot { width: 300px; }
+  .shot h3 { font-size: .9rem; margin: 0 0 .15rem; }
+  .shot > p { font-size: .8rem; color: var(--dim); margin: 0 0 .6rem; min-height: 2.4em; }
+
+  /* phone */
+  .phone {
+    width: 300px; height: 620px; border-radius: 38px; border: 9px solid #000; background: var(--bg);
+    box-shadow: 0 8px 30px rgba(0,0,0,.4); overflow: hidden; position: relative; display: flex; flex-direction: column;
+  }
+  .sb { display: flex; justify-content: space-between; font-size: .68rem; font-weight: 700; padding: .5rem 1.2rem .1rem; flex: none; }
+  .sb::after { content: "●●●"; letter-spacing: .08em; }
+  .scr { flex: 1; display: flex; flex-direction: column; gap: .85rem; padding: .5rem 1.2rem 1.1rem; overflow: hidden; }
+  .top { display: flex; justify-content: space-between; align-items: center; min-height: 2rem; font-weight: 700; color: var(--soft); font-size: .85rem; }
+  .ico { width: 1.25rem; height: 1.25rem; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; fill: none; }
+  .sp { flex: 1; }
+  .rule { height: 4px; width: 2.6rem; border-radius: 2px; background: var(--green); }
+  .hero { font-size: 2.6rem; font-weight: 800; letter-spacing: -.04em; line-height: .95; margin: 0; }
+  .hero.sm { font-size: 2rem; line-height: 1.02; }
+  .line { font-size: 1.1rem; font-weight: 700; line-height: 1.3; margin: 0; }
+  .dim { color: var(--dim); }
+  .rec { color: var(--green-text); }
+  .small { font-size: .78rem; color: var(--dim); margin: 0; line-height: 1.45; }
+  .small b { color: var(--ink); }
+  .purple { color: var(--hol-fg); font-weight: 700; }
+  .pill { align-self: flex-start; font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: .25rem .6rem; border-radius: 999px; background: var(--hol-bg); color: var(--hol-fg); }
+  .dots { display: flex; justify-content: center; gap: .55rem; align-items: center; }
+  .dots i { width: .42rem; height: .42rem; border-radius: 50%; background: var(--faint); }
+  .dots i.on { background: var(--ink); }
+  .dots b { color: var(--faint); font-size: .85rem; line-height: 1; }
+  .btn { display: block; text-align: center; background: var(--ink); color: var(--bg); border-radius: 999px; padding: .8rem 1rem; font-weight: 800; font-size: .95rem; }
+  .btn.ghost { background: var(--line); color: var(--ink); }
+  .chipbtn { display: inline-flex; align-items: center; gap: .35rem; background: var(--line); color: var(--ink); border-radius: 999px; padding: .45rem .8rem; font-weight: 800; font-size: .8rem; align-self: flex-start; }
+
+  /* sentence selects */
+  .sentence { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.35; margin: 0; }
+  .sel { color: var(--green-text); border-bottom: 3px solid var(--green); white-space: nowrap; }
+  .sel::after { content: " ▾"; font-size: .7em; }
+  /* labeled selects */
+  .field { display: flex; flex-direction: column; gap: .3rem; }
+  .field label { font-size: .65rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .select { display: flex; justify-content: space-between; align-items: center; border: 2px solid var(--line); border-radius: 14px; padding: .65rem .85rem; font-weight: 800; }
+  .select::after { content: "▾"; color: var(--dim); }
+  .select.focus { border-color: var(--green); }
+  .seg { display: flex; padding: .2rem; gap: .2rem; background: var(--line); border-radius: 999px; }
+  .seg span { flex: 1; text-align: center; padding: .5rem .3rem; border-radius: 999px; font-weight: 800; font-size: .75rem; color: var(--dim); }
+  .seg span.on { background: var(--bg); color: var(--ink); }
+  /* preview event */
+  .preview { border-radius: 14px; background: var(--surface, #1c1f25); border: 1px solid var(--line); padding: .7rem .85rem; display: flex; flex-direction: column; gap: .15rem; }
+  .preview .when { font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+  .preview .t { font-weight: 800; font-size: .92rem; }
+  .preview .n { font-size: .75rem; color: var(--hol-fg); font-weight: 700; }
+  /* big choice cards */
+  .choice { border: 2px solid var(--line); border-radius: 18px; padding: .9rem 1rem; display: flex; gap: .8rem; align-items: center; }
+  .choice.on { border-color: var(--green); background: color-mix(in srgb, var(--green) 10%, transparent); }
+  .choice .em { font-size: 1.6rem; }
+  .choice b { display: block; font-size: 1.05rem; }
+  .choice span span { font-size: .78rem; color: var(--dim); font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .chips span { padding: .55rem .85rem; border-radius: 999px; background: var(--line); font-weight: 800; font-size: .85rem; color: var(--soft); }
+  .chips span.on { background: var(--green); color: var(--bg); }
+  .steps { display: flex; gap: .3rem; }
+  .steps i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+  .steps i.on { background: var(--green); }
+  /* list rows (calendar picker) */
+  .list { display: flex; flex-direction: column; }
+  .list div { display: flex; justify-content: space-between; align-items: baseline; padding: .75rem 0; border-bottom: 1px solid var(--line); font-weight: 800; }
+  .list div span { font-size: .7rem; color: var(--dim); font-weight: 700; text-align: right; max-width: 55%; }
+  /* sheet */
+  .shade { position: absolute; inset: 0; background: rgba(0,0,0,.55); }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; background: var(--bg); border-radius: 22px 22px 0 0; padding: .6rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .8rem; border-top: 1px solid var(--line); }
+  .grab { width: 2.4rem; height: 4px; border-radius: 2px; background: var(--faint); align-self: center; }
+  /* native picker look */
+  .picker { position: absolute; left: 0; right: 0; bottom: 0; background: #2a2d35; padding: .5rem 0 1.2rem; border-radius: 16px 16px 0 0; }
+  .picker div { text-align: center; padding: .45rem; font-weight: 600; color: var(--dim); }
+  .picker div.on { color: var(--ink); font-weight: 800; background: rgba(255,255,255,.06); }
+  .picker .bar { display: flex; justify-content: flex-end; padding: .2rem 1rem .5rem; color: #6aa6ff; font-weight: 800; }
+  /* calendar app / lock screen */
+  .calapp { background: #fff; color: #111; }
+  .calapp .sb { color: #111; }
+  .calapp .scr { gap: .5rem; }
+  .cal-h { font-size: 1.4rem; font-weight: 800; color: #111; margin: 0; }
+  .ev { display: flex; gap: .6rem; padding: .5rem 0; border-bottom: 1px solid #eee; font-size: .8rem; }
+  .ev .d { width: 3rem; color: #888; font-weight: 700; flex: none; }
+  .ev .bar { width: 4px; border-radius: 2px; background: #34a36a; flex: none; }
+  .ev b { display: block; font-size: .85rem; color: #111; }
+  .ev span { color: #888; }
+  .lock { background: linear-gradient(170deg, #263b5e, #10141f 70%); }
+  .clock { text-align: center; color: #fff; margin-top: 1.5rem; }
+  .clock b { display: block; font-size: 3.6rem; font-weight: 300; letter-spacing: -.02em; line-height: 1; }
+  .clock span { font-weight: 600; font-size: .9rem; opacity: .85; }
+  .notif { margin-top: auto; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); border-radius: 18px; padding: .7rem .8rem; color: #fff; display: flex; gap: .6rem; align-items: flex-start; }
+  .notif .app { width: 2rem; height: 2rem; border-radius: 8px; background: #fff; color: #e33; font-size: .55rem; font-weight: 800; display: grid; place-items: center; flex: none; text-align: center; line-height: 1; }
+  .notif b { display: block; font-size: .85rem; }
+  .notif span { font-size: .78rem; opacity: .9; }
+  .notif small { margin-left: auto; font-size: .7rem; opacity: .7; }
+</style>
+</head>
+<body>
+<p class="crumbs"><a href="index.html">← All mockups</a></p>
+<h1>Calendar reminders.</h1>
+<p class="lede">Ways to put pickups into someone's own calendar, with a choice of the night before or the morning of, and a set time or an all-day event. Plain select dropdowns throughout, so phones show their native pickers.</p>
+<p class="scenario">Scenario: 42 Humphrey St, Week B, normally Tuesdays. "Now" is Mon Jan 18, 2027 (MLK Day), so this week's pickup moves to Wednesday.</p>
+
+<!-- ============================================================ entry -->
+<section class="flow">
+  <h2><span class="k">1</span>Where it starts</h2>
+  <p>Two places to offer it: a purple link next to "View schedule." on the answer page, and a button at the top of the schedule overlay.</p>
+  <div class="row">
+    <div class="shot"><h3>1a · Answer page link</h3><p>"Remind me." joins the bottom line, same purple as "View schedule."</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>42 Humphrey St</span></div>
+        <div class="sp"></div>
+        <div class="rule"></div>
+        <p class="hero">Wednesday.</p>
+        <p class="line">Just trash. <span class="dim">Not a recycling week.</span></p>
+        <span class="pill">MLK Day · one day late</span>
+        <div class="sp"></div>
+        <p class="small">You're <b>Week B</b>, normally <b>Tuesdays</b>. <span class="purple">View schedule.</span> <span class="purple">Remind me.</span></p>
+        <div class="dots"><i class="on"></i><i></i><b>+</b></div>
+      </div></div>
+    </div>
+    <div class="shot"><h3>1b · In the schedule</h3><p>The overlay gets an "Add to calendar" chip under the week line.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>42 Humphrey St</span></div>
+        <div class="rule" style="margin-top:.6rem"></div>
+        <p class="hero sm">2027 schedule.</p>
+        <p class="small">You're <b>Week B</b>, normally <b>Tuesdays</b>.</p>
+        <span class="chipbtn">＋ Add to calendar</span>
+        <div class="list" style="font-size:.85rem">
+          <div><span style="color:var(--ink);font-size:.85rem;max-width:none;text-align:left"><b>Tue</b> 1/12 · Trash <span class="rec" style="font-size:.85rem">and recycling</span></span></div>
+          <div><span style="color:var(--ink);font-size:.85rem;max-width:none;text-align:left"><b>Wed</b> 1/20 · Trash</span><span class="purple" style="font-size:.6rem">NEXT</span></div>
+          <div><span style="color:var(--ink);font-size:.85rem;max-width:none;text-align:left"><b>Tue</b> 1/26 · Trash <span class="rec" style="font-size:.85rem">and recycling</span></span></div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ A -->
+<section class="flow">
+  <h2><span class="k">A</span>Sentence</h2>
+  <p>One screen, written like the lookup ("I live at ___"): the dropdowns sit inside a sentence. A live preview shows the next reminder exactly as it will appear.</p>
+  <ul class="pros"><li>Matches the big-type style</li><li>Everything on one screen</li><li>Preview makes "night before" concrete</li><li class="con">Inline selects are a custom look over native selects</li></ul>
+  <div class="row">
+    <div class="shot"><h3>A1 · Choose</h3><p>"The night before" defaults to 7 PM; the time list changes with the first choice.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>42 Humphrey St</span></div>
+        <div class="rule" style="margin-top:.8rem"></div>
+        <p class="hero sm">Remind me.</p>
+        <p class="sentence">Put a reminder in my calendar <span class="sel">the night before</span> at <span class="sel">7 PM</span>.</p>
+        <div class="preview"><span class="when">Next · Tue 1/19, 7:00 PM</span><span class="t">Bins out tonight: trash only</span><span class="n">Pickup moved to Wed (MLK Day)</span></div>
+        <div class="sp"></div>
+        <span class="btn">Add to my calendar</span>
+        <p class="small" style="text-align:center">Stays up to date. Remove it anytime in your calendar app.</p>
+      </div></div>
+    </div>
+    <div class="shot"><h3>A2 · Native picker</h3><p>Tapping a dropdown opens the phone's own picker. Times: All day, then evening or morning hours.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>42 Humphrey St</span></div>
+        <div class="rule" style="margin-top:.8rem"></div>
+        <p class="hero sm">Remind me.</p>
+        <p class="sentence">Put a reminder in my calendar <span class="sel">the night before</span> at <span class="sel">7 PM</span>.</p>
+      </div>
+      <div class="picker"><div class="bar">Done</div><div>All day</div><div>5 PM</div><div>6 PM</div><div class="on">7 PM</div><div>8 PM</div><div>9 PM</div></div>
+      </div>
+    </div>
+    <div class="shot"><h3>A3 · All-day variant</h3><p>"All day" swaps "at" for "as", and the preview shows an all-day event.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>42 Humphrey St</span></div>
+        <div class="rule" style="margin-top:.8rem"></div>
+        <p class="hero sm">Remind me.</p>
+        <p class="sentence">Put a reminder in my calendar <span class="sel">the day of</span> as <span class="sel">an all-day event</span>.</p>
+        <div class="preview"><span class="when">Next · Wed 1/20 · All day</span><span class="t">Trash day: trash only</span><span class="n">Moved from Tue (MLK Day)</span></div>
+        <div class="sp"></div>
+        <span class="btn">Add to my calendar</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ B -->
+<section class="flow">
+  <h2><span class="k">B</span>Form</h2>
+  <p>Plain labeled dropdowns in a bottom sheet over the answer page. The most conventional option and the quickest to build.</p>
+  <ul class="pros"><li>Fully native selects</li><li>Calendar app chosen on the same sheet</li><li class="con">Feels more like settings than the rest of the app</li></ul>
+  <div class="row">
+    <div class="shot"><h3>B1 · Sheet</h3><p>Slides up over the answer. Two selects and the calendar choice.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>42 Humphrey St</span></div>
+        <div class="sp"></div><p class="hero">Wednesday.</p><p class="line">Just trash.</p><div class="sp"></div>
+      </div>
+      <div class="shade"></div>
+      <div class="sheet"><div class="grab"></div>
+        <p class="line">Calendar reminders</p>
+        <div class="field"><label>When</label><div class="select">Day before</div></div>
+        <div class="field"><label>Time</label><div class="select focus">7:00 PM</div></div>
+        <div class="field"><label>Calendar</label><div class="seg"><span class="on">Apple</span><span>Google</span><span>Outlook</span><span>File</span></div></div>
+        <span class="btn">Add reminders</span>
+      </div>
+      </div>
+    </div>
+    <div class="shot"><h3>B2 · Day-of options</h3><p>Choosing "Day of" offers morning times and "All day".</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>42 Humphrey St</span></div>
+        <div class="sp"></div><p class="hero">Wednesday.</p><p class="line">Just trash.</p><div class="sp"></div>
+      </div>
+      <div class="shade"></div>
+      <div class="sheet"><div class="grab"></div>
+        <p class="line">Calendar reminders</p>
+        <div class="field"><label>When</label><div class="select">Day of</div></div>
+        <div class="field"><label>Time</label><div class="select focus">All day</div></div>
+        <div class="picker" style="position:static;border-radius:12px;padding:.3rem 0"><div class="on">All day</div><div>5:30 AM</div><div>6:00 AM</div><div>6:30 AM</div></div>
+        <span class="btn">Add reminders</span>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ C -->
+<section class="flow">
+  <h2><span class="k">C</span>Steps</h2>
+  <p>Three short screens with big tap targets instead of dropdowns. Friendliest for less techy neighbors, but more taps.</p>
+  <ul class="pros"><li>Big, obvious choices</li><li>Room to explain each option</li><li class="con">Three screens for a small setting</li><li class="con">Not dropdowns (could keep them on step 2)</li></ul>
+  <div class="row">
+    <div class="shot"><h3>C1 · When</h3><p>Night before or morning of, with a one-line reason.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Step 1 of 3</span></div>
+        <div class="steps"><i class="on"></i><i></i><i></i></div>
+        <p class="hero sm" style="margin-top:.8rem">When should we remind you?</p>
+        <div class="choice on"><span class="em">🌙</span><span><b>The night before</b><span>Put the bins out in the evening.</span></span></div>
+        <div class="choice"><span class="em">☀️</span><span><b>The morning of</b><span>For early risers. Pickup can start at 7 AM.</span></span></div>
+        <div class="sp"></div><span class="btn">Next</span>
+      </div></div>
+    </div>
+    <div class="shot"><h3>C2 · Time</h3><p>Chips for common times, plus an all-day event.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Step 2 of 3</span></div>
+        <div class="steps"><i class="on"></i><i class="on"></i><i></i></div>
+        <p class="hero sm" style="margin-top:.8rem">What time?</p>
+        <div class="chips"><span>5 PM</span><span>6 PM</span><span class="on">7 PM</span><span>8 PM</span><span>9 PM</span></div>
+        <div class="chips"><span>All-day event instead</span></div>
+        <div class="preview"><span class="when">Tue 1/19, 7:00 PM</span><span class="t">Bins out tonight: trash only</span></div>
+        <div class="sp"></div><span class="btn">Next</span>
+      </div></div>
+    </div>
+    <div class="shot"><h3>C3 · Calendar</h3><p>Pick the calendar app; each row says what will happen.</p>
+      <div class="phone"><div class="sb"><span>8:15</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Step 3 of 3</span></div>
+        <div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <p class="hero sm" style="margin-top:.8rem">Which calendar?</p>
+        <div class="list">
+          <div>Apple Calendar<span>Opens "Subscribe"</span></div>
+          <div>Google Calendar<span>Opens Google in your browser</span></div>
+          <div>Outlook<span>Opens Outlook on the web</span></div>
+          <div>Something else<span>Download a calendar file</span></div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ result -->
+<section class="flow">
+  <h2><span class="k">2</span>After adding</h2>
+  <p>A confirmation, then what lands in the calendar and on the lock screen.</p>
+  <div class="row">
+    <div class="shot"><h3>Done</h3><p>Back in the app: a plain confirmation and how to undo it.</p>
+      <div class="phone"><div class="sb"><span>8:16</span></div><div class="scr">
+        <div class="top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span>42 Humphrey St</span></div>
+        <div class="sp"></div>
+        <div class="rule"></div>
+        <p class="hero sm">You're set.</p>
+        <p class="line dim">Reminders arrive the night before at 7 PM, starting Tue 1/19.</p>
+        <p class="small">To stop them, delete the "Trash day" calendar in your calendar app.</p>
+        <div class="sp"></div>
+        <span class="btn ghost">Done</span>
+      </div></div>
+    </div>
+    <div class="shot"><h3>In the calendar</h3><p>Its own "Trash day" calendar, one event per week, holiday moves included.</p>
+      <div class="phone calapp"><div class="sb"><span>8:16</span></div><div class="scr">
+        <p class="cal-h">January</p>
+        <div class="ev"><span class="d">Tue 19</span><span class="bar"></span><span><b>Bins out tonight: trash only</b><span>7:00 PM · Pickup moved to Wed (MLK Day)</span></span></div>
+        <div class="ev"><span class="d">Mon 25</span><span class="bar"></span><span><b>Bins out tonight: trash and recycling</b><span>7:00 PM · Pickup Tue 1/26</span></span></div>
+        <div class="ev"><span class="d">Mon 1</span><span class="bar"></span><span><b>Bins out tonight: trash only</b><span>7:00 PM · Pickup Tue 2/2</span></span></div>
+        <div class="ev"><span class="d">Mon 8</span><span class="bar"></span><span><b>Bins out tonight: trash and recycling</b><span>7:00 PM · Pickup Tue 2/9</span></span></div>
+        <div class="ev"><span class="d">Tue 16</span><span class="bar"></span><span><b>Bins out tonight: trash only</b><span>7:00 PM · Pickup moved to Wed (Presidents Day)</span></span></div>
+      </div></div>
+    </div>
+    <div class="shot"><h3>Lock screen</h3><p>The alert says which bins, so you don't need to open anything.</p>
+      <div class="phone lock"><div class="sb" style="color:#fff"><span></span></div><div class="scr">
+        <div class="clock"><b>7:00</b><span>Monday, January 25</span></div>
+        <div class="notif"><span class="app">JAN<br>25</span><span><b>Bins out tonight: trash and recycling</b><span>Pickup Tue 1/26 · 42 Humphrey St</span></span><small>now</small></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

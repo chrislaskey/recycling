@@ -1,7 +1,7 @@
 {
-  "name": "Swampscott trash & recycling",
+  "name": "Swampscott Trash & Recycling Schedule",
   "short_name": "Trash day",
-  "description": "Which bins go out this week in Swampscott. Unofficial.",
+  "description": "Your trash day and recycling week in Swampscott, MA. Unofficial.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -5,6 +5,7 @@
   "use strict";
   var KEY = "binday.theme.v1";
   var root = document.documentElement;
+  root.classList.add("js");
 
   function get() {
     try {

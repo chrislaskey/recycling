@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#15171c">
-<meta name="description" content="Which bins go out this week in Swampscott? Unofficial trash and recycling lookup.">
-<title>Which bins go out? · Swampscott trash &amp; recycling</title>
+<meta name="description" content="Swampscott, MA trash and recycling schedule. Enter your address to see your trash day and whether this week is a recycling week in Swampscott, Massachusetts. Unofficial.">
+<title>Swampscott Trash &amp; Recycling Schedule · Swampscott, MA</title>
+<link rel="canonical" href="https://swampscottrecyclingschedule.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swampscottrecyclingschedule.com/">
+<meta property="og:title" content="Swampscott Trash &amp; Recycling Schedule">
+<meta property="og:description" content="Your trash day and recycling week in Swampscott, MA, by address. Unofficial.">
+<meta property="og:image" content="https://swampscottrecyclingschedule.com/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Swampscott Trash & Recycling Schedule","url":"https://swampscottrecyclingschedule.com/","description":"Unofficial trash and recycling schedule lookup for Swampscott, Massachusetts. Not affiliated with the Town of Swampscott.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","areaServed":{"@type":"City","name":"Swampscott","containedInPlace":{"@type":"State","name":"Massachusetts"}}}
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -18,12 +28,13 @@
 </head>
 <body>
 <main id="app" class="app" aria-live="polite">
-  <noscript>
-    <section class="view">
-      <p class="hero sm">This page needs JavaScript to look up your address.</p>
-      <p class="line dim">The town's <a href="https://www.swampscottma.gov/1295/Trash-Recycling-Information">Trash &amp; Recycling Information</a> page has the official street directory and calendar.</p>
-    </section>
-  </noscript>
+  <!-- Shown to search engines and to browsers without JavaScript; app.js replaces it. -->
+  <section class="view static-intro">
+    <h1 class="hero sm">Swampscott trash and recycling schedule.</h1>
+    <p class="line dim">Look up your address to see your trash day in Swampscott, Massachusetts, and whether this week is a recycling week. Trash goes out every week; recycling goes out every other week, on Week A or Week B.</p>
+    <noscript><p class="line dim">This page needs JavaScript to look up your address.</p></noscript>
+    <p class="small">Unofficial. Not made by or affiliated with the Town of Swampscott. The town's <a href="https://www.swampscottma.gov/1295/Trash-Recycling-Information">Trash &amp; Recycling Information</a> page has the official street directory and calendar.</p>
+  </section>
 </main>
 <!-- Filled in by app.js (it lists your saved addresses). -->
 <dialog class="menu" id="menu" aria-label="Menu"></dialog>

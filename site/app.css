@@ -187,3 +187,6 @@
   padding: .25rem .6rem; border-radius: 999px; background: var(--ink); color: var(--bg);
 }
 .sched-list li.past { opacity: .4; }
+
+/* Crawlable intro in index.html; app.js replaces it, so hide it when JS runs. */
+.js .static-intro { display: none; }
