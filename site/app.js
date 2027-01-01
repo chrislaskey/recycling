@@ -55,7 +55,7 @@
 
   // Menu button (top left). menu.js opens the menu written into index.html.
   var MENU_BUTTON = '<button class="icon-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">' +
-    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>';
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h16M4 15.5h16"/></svg></button>';
 
   // Top bar: menu on the left, the address (tap to change it) on the right.
   function topBar(address, act) {
