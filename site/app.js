@@ -515,8 +515,9 @@
         topBar() +
         '<div class="rule"></div>' +
         '<h1 class="hero sm">About.</h1>' +
-        '<p class="line">This is an unofficial site built by a fellow Swampscott resident. Built to help me keep track of it, others are welcome to use it too.</p>' +
-        '<p class="line dim">Note: Information may be out of date. Please refer to the town links for all official information. This is not affiliated with the Town of Swampscott.</p>' +
+        '<p class="line">This is an unofficial site, not made by or affiliated with the Town of Swampscott.</p>' +
+        '<p class="line">Built by a Swampscott resident to make it easier to keep track. Made available to others in case it may help them too.</p>' +
+        '<p class="line dim">Note: When in doubt, refer to the town links for official information. Data may become out of date.</p>' +
       "</section>";
   }
 
@@ -543,10 +544,10 @@
 
   function renderReminders() {
     var head = '<section class="view page reminders">' + topBar() +
-      '<div class="rule"></div><h1 class="hero sm">Calendar reminders.</h1>';
+      '<div class="rule"></div><h1 class="hero sm">Add calendar reminders.</h1>';
     if (!state.saved.length) {
       app.innerHTML = head +
-        '<p class="line dim">Get a reminder in your own calendar before every pickup. Look up your address first, then come back here.</p>' +
+        '<p class="line dim">Add events to your calendar app. Look up your address first, then come back here.</p>' +
         '<button class="secondary" type="button" data-act="add">Look up an address</button></section>';
       return;
     }
@@ -586,7 +587,7 @@
       return "<li>" + tagOpen + '<span class="ext-text"><span>' + title + '</span><span class="ext-url">' + sub + "</span></span>" + PLUS + tagClose + "</li>";
     };
     app.innerHTML = head +
-      '<p class="line dim">Get a reminder in your own calendar before every pickup, with holiday weeks already moved.</p>' +
+      '<p class="line dim">Add events to your calendar app.</p>' +
       '<div class="rem-fields">' + fields + "</div>" +
       preview +
       '<section class="menu-section rem-add"><h2>Add to your calendar</h2><ul>' +
@@ -711,7 +712,7 @@
           addrs +
         "</nav>" +
         '<section class="menu-section" aria-label="This site"><ul>' +
-          '<li><a href="#reminders" data-menu-act="page" data-view="reminders"' + current(state.view === "reminders") + ">Calendar reminders</a></li>" +
+          '<li><a href="#reminders" data-menu-act="page" data-view="reminders"' + current(state.view === "reminders") + ">Add calendar reminders</a></li>" +
           '<li><a href="#install" data-menu-act="page" data-view="install"' + current(state.view === "install") + ">Install app on your phone</a></li>" +
           '<li><a href="#about" data-menu-act="page" data-view="about"' + current(state.view === "about") + ">About</a></li>" +
           '<li class="menu-theme"><span>Theme</span>' +
