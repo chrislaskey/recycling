@@ -456,9 +456,11 @@
   var INSTALL_TABS = [
     { id: "ios", label: "iPhone and iPad", steps: [
       "Open this page in <b>Safari</b>.",
-      "Tap the <b>Share</b> button " + SHARE_ICON + ". If you don\'t see it, tap <b>⋯</b> first, then <b>Share</b>.",
+      "Tap the button just to the <b>left of the web address</b>.",
+      "Tap <b>Share</b> " + SHARE_ICON + ".",
+      "Tap <b>View More</b>.",
       "Scroll down and tap <b>Add to Home Screen</b>.",
-      "Tap <b>Add</b>.",
+      "Leave <b>Open as Web App</b> on, then tap <b>Add</b>.",
     ] },
     { id: "android", label: "Android", steps: [
       "Open this page in <b>Chrome</b>.",
