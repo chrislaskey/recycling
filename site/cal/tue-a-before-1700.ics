@@ -31,14 +31,14 @@ UID:20270105-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270104T170000
 DTEND;TZID=America/New_York:20270104T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 1/5
 DESCRIPTION:Tuesday 1/5: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 1/5
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -47,13 +47,13 @@ UID:20270112-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270111T170000
 DTEND;TZID=America/New_York:20270111T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 1/12
 DESCRIPTION:Tuesday 1/12: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 1/12
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -62,7 +62,7 @@ UID:20270120-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 1/20
 DESCRIPTION:Wednesday 1/20: trash and recycling (Week A). Holiday week: MLK
   Day moves pickup from Tuesday to Wednesday. Unofficial: check the town's 
  information if anything looks off. https://swampscottrecyclingschedule.com
@@ -70,7 +70,7 @@ DESCRIPTION:Wednesday 1/20: trash and recycling (Week A). Holiday week: MLK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 1/20
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -79,13 +79,13 @@ UID:20270126-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270125T170000
 DTEND;TZID=America/New_York:20270125T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 1/26
 DESCRIPTION:Tuesday 1/26: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 1/26
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -94,14 +94,14 @@ UID:20270202-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270201T170000
 DTEND;TZID=America/New_York:20270201T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 2/2
 DESCRIPTION:Tuesday 2/2: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 2/2
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -110,13 +110,13 @@ UID:20270209-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270208T170000
 DTEND;TZID=America/New_York:20270208T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 2/9
 DESCRIPTION:Tuesday 2/9: trash only. Unofficial: check the town's informati
  on if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 2/9
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -125,7 +125,7 @@ UID:20270217-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270216T170000
 DTEND;TZID=America/New_York:20270216T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 2/17
 DESCRIPTION:Wednesday 2/17: trash and recycling (Week A). Holiday week: Pre
  sidents Day moves pickup from Tuesday to Wednesday. Unofficial: check the 
  town's information if anything looks off. https://swampscottrecyclingsched
@@ -133,7 +133,7 @@ DESCRIPTION:Wednesday 2/17: trash and recycling (Week A). Holiday week: Pre
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 2/17
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -142,13 +142,13 @@ UID:20270223-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270222T170000
 DTEND;TZID=America/New_York:20270222T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 2/23
 DESCRIPTION:Tuesday 2/23: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 2/23
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -157,14 +157,14 @@ UID:20270302-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270301T170000
 DTEND;TZID=America/New_York:20270301T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 3/2
 DESCRIPTION:Tuesday 3/2: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 3/2
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -173,13 +173,13 @@ UID:20270309-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270308T170000
 DTEND;TZID=America/New_York:20270308T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 3/9
 DESCRIPTION:Tuesday 3/9: trash only. Unofficial: check the town's informati
  on if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 3/9
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -188,14 +188,14 @@ UID:20270316-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270315T170000
 DTEND;TZID=America/New_York:20270315T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 3/16
 DESCRIPTION:Tuesday 3/16: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 3/16
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -204,13 +204,13 @@ UID:20270323-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270322T170000
 DTEND;TZID=America/New_York:20270322T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 3/23
 DESCRIPTION:Tuesday 3/23: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 3/23
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -219,14 +219,14 @@ UID:20270330-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270329T170000
 DTEND;TZID=America/New_York:20270329T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 3/30
 DESCRIPTION:Tuesday 3/30: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 3/30
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -235,13 +235,13 @@ UID:20270406-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270405T170000
 DTEND;TZID=America/New_York:20270405T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 4/6
 DESCRIPTION:Tuesday 4/6: trash only. Unofficial: check the town's informati
  on if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 4/6
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -250,14 +250,14 @@ UID:20270413-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270412T170000
 DTEND;TZID=America/New_York:20270412T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 4/13
 DESCRIPTION:Tuesday 4/13: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 4/13
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -266,14 +266,14 @@ UID:20270421-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270420T170000
 DTEND;TZID=America/New_York:20270420T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 4/21
 DESCRIPTION:Wednesday 4/21: trash only. Holiday week: Patriots' Day moves p
  ickup from Tuesday to Wednesday. Unofficial: check the town's information 
  if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 4/21
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -282,14 +282,14 @@ UID:20270427-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270426T170000
 DTEND;TZID=America/New_York:20270426T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 4/27
 DESCRIPTION:Tuesday 4/27: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 4/27
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -298,13 +298,13 @@ UID:20270504-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270503T170000
 DTEND;TZID=America/New_York:20270503T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 5/4
 DESCRIPTION:Tuesday 5/4: trash only. Unofficial: check the town's informati
  on if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 5/4
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -313,14 +313,14 @@ UID:20270511-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270510T170000
 DTEND;TZID=America/New_York:20270510T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 5/11
 DESCRIPTION:Tuesday 5/11: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 5/11
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -329,13 +329,13 @@ UID:20270518-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270517T170000
 DTEND;TZID=America/New_York:20270517T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 5/18
 DESCRIPTION:Tuesday 5/18: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 5/18
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -344,14 +344,14 @@ UID:20270525-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270524T170000
 DTEND;TZID=America/New_York:20270524T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 5/25
 DESCRIPTION:Tuesday 5/25: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 5/25
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -360,14 +360,14 @@ UID:20270602-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270601T170000
 DTEND;TZID=America/New_York:20270601T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 6/2
 DESCRIPTION:Wednesday 6/2: trash only. Holiday week: Memorial Day moves pic
  kup from Tuesday to Wednesday. Unofficial: check the town's information if
   anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 6/2
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -376,14 +376,14 @@ UID:20270608-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270607T170000
 DTEND;TZID=America/New_York:20270607T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 6/8
 DESCRIPTION:Tuesday 6/8: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 6/8
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -392,13 +392,13 @@ UID:20270615-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270614T170000
 DTEND;TZID=America/New_York:20270614T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 6/15
 DESCRIPTION:Tuesday 6/15: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 6/15
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -407,14 +407,14 @@ UID:20270622-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270621T170000
 DTEND;TZID=America/New_York:20270621T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 6/22
 DESCRIPTION:Tuesday 6/22: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 6/22
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -423,13 +423,13 @@ UID:20270629-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270628T170000
 DTEND;TZID=America/New_York:20270628T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 6/29
 DESCRIPTION:Tuesday 6/29: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 6/29
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -438,14 +438,14 @@ UID:20270706-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270705T170000
 DTEND;TZID=America/New_York:20270705T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 7/6
 DESCRIPTION:Tuesday 7/6: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 7/6
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -454,13 +454,13 @@ UID:20270713-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270712T170000
 DTEND;TZID=America/New_York:20270712T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 7/13
 DESCRIPTION:Tuesday 7/13: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 7/13
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -469,14 +469,14 @@ UID:20270720-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270719T170000
 DTEND;TZID=America/New_York:20270719T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 7/20
 DESCRIPTION:Tuesday 7/20: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 7/20
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -485,13 +485,13 @@ UID:20270727-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270726T170000
 DTEND;TZID=America/New_York:20270726T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 7/27
 DESCRIPTION:Tuesday 7/27: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 7/27
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -500,14 +500,14 @@ UID:20270803-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270802T170000
 DTEND;TZID=America/New_York:20270802T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 8/3
 DESCRIPTION:Tuesday 8/3: trash and recycling (Week A). Unofficial: check th
  e town's information if anything looks off. https://swampscottrecyclingsch
  edule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 8/3
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -516,13 +516,13 @@ UID:20270810-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270809T170000
 DTEND;TZID=America/New_York:20270809T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 8/10
 DESCRIPTION:Tuesday 8/10: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 8/10
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -531,14 +531,14 @@ UID:20270817-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270816T170000
 DTEND;TZID=America/New_York:20270816T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 8/17
 DESCRIPTION:Tuesday 8/17: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 8/17
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -547,13 +547,13 @@ UID:20270824-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270823T170000
 DTEND;TZID=America/New_York:20270823T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 8/24
 DESCRIPTION:Tuesday 8/24: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 8/24
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -562,14 +562,14 @@ UID:20270831-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270830T170000
 DTEND;TZID=America/New_York:20270830T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 8/31
 DESCRIPTION:Tuesday 8/31: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 8/31
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -578,14 +578,14 @@ UID:20270908-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270907T170000
 DTEND;TZID=America/New_York:20270907T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 9/8
 DESCRIPTION:Wednesday 9/8: trash only. Holiday week: Labor Day moves pickup
   from Tuesday to Wednesday. Unofficial: check the town's information if an
  ything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 9/8
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -594,14 +594,14 @@ UID:20270914-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270913T170000
 DTEND;TZID=America/New_York:20270913T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 9/14
 DESCRIPTION:Tuesday 9/14: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 9/14
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -610,13 +610,13 @@ UID:20270921-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270920T170000
 DTEND;TZID=America/New_York:20270920T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 9/21
 DESCRIPTION:Tuesday 9/21: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 9/21
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -625,14 +625,14 @@ UID:20270928-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270927T170000
 DTEND;TZID=America/New_York:20270927T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 9/28
 DESCRIPTION:Tuesday 9/28: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 9/28
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -641,13 +641,13 @@ UID:20271005-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271004T170000
 DTEND;TZID=America/New_York:20271004T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 10/5
 DESCRIPTION:Tuesday 10/5: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 10/5
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -656,7 +656,7 @@ UID:20271013-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271012T170000
 DTEND;TZID=America/New_York:20271012T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 10/13
 DESCRIPTION:Wednesday 10/13: trash and recycling (Week A). Holiday week: Co
  lumbus Day moves pickup from Tuesday to Wednesday. Unofficial: check the t
  own's information if anything looks off. https://swampscottrecyclingschedu
@@ -664,7 +664,7 @@ DESCRIPTION:Wednesday 10/13: trash and recycling (Week A). Holiday week: Co
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 10/13
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -673,13 +673,13 @@ UID:20271019-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271018T170000
 DTEND;TZID=America/New_York:20271018T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 10/19
 DESCRIPTION:Tuesday 10/19: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 10/19
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -688,14 +688,14 @@ UID:20271026-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271025T170000
 DTEND;TZID=America/New_York:20271025T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 10/26
 DESCRIPTION:Tuesday 10/26: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 10/26
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -704,13 +704,13 @@ UID:20271102-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271101T170000
 DTEND;TZID=America/New_York:20271101T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 11/2
 DESCRIPTION:Tuesday 11/2: trash only. Unofficial: check the town's informat
  ion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 11/2
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -719,14 +719,14 @@ UID:20271109-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271108T170000
 DTEND;TZID=America/New_York:20271108T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 11/9
 DESCRIPTION:Tuesday 11/9: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 11/9
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -735,13 +735,13 @@ UID:20271116-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271115T170000
 DTEND;TZID=America/New_York:20271115T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 11/16
 DESCRIPTION:Tuesday 11/16: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 11/16
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -750,14 +750,14 @@ UID:20271123-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271122T170000
 DTEND;TZID=America/New_York:20271122T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 11/23
 DESCRIPTION:Tuesday 11/23: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 11/23
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -766,13 +766,13 @@ UID:20271130-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271129T170000
 DTEND;TZID=America/New_York:20271129T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 11/30
 DESCRIPTION:Tuesday 11/30: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 11/30
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -781,14 +781,14 @@ UID:20271207-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271206T170000
 DTEND;TZID=America/New_York:20271206T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 12/7
 DESCRIPTION:Tuesday 12/7: trash and recycling (Week A). Unofficial: check t
  he town's information if anything looks off. https://swampscottrecyclingsc
  hedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 12/7
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -797,13 +797,13 @@ UID:20271214-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271213T170000
 DTEND;TZID=America/New_York:20271213T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 12/14
 DESCRIPTION:Tuesday 12/14: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 12/14
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -812,14 +812,14 @@ UID:20271221-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271220T170000
 DTEND;TZID=America/New_York:20271220T171500
-SUMMARY:Trash and recycling
+SUMMARY:Trash and recycling on 12/21
 DESCRIPTION:Tuesday 12/21: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling
+DESCRIPTION:Trash and recycling on 12/21
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
@@ -828,13 +828,13 @@ UID:20271228-tue-a-before-1700@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20271227T170000
 DTEND;TZID=America/New_York:20271227T171500
-SUMMARY:Trash only
+SUMMARY:Trash only on 12/28
 DESCRIPTION:Tuesday 12/28: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash only
+DESCRIPTION:Trash only on 12/28
 TRIGGER;RELATED=START:PT0M
 END:VALARM
 END:VEVENT
