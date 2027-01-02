@@ -255,7 +255,7 @@
         '<div class="spacer"></div>' + who + "</section>";
     }
     var hero = p.isToday ? "Today." : B.dayName(p.date) + ".";
-    var on = ' on <span class="date">' + B.shortDate(p.date) + "</span>.";
+    var on = ' on <span class="date">' + B.dayName(p.date).slice(0, 3) + " " + B.shortDate(p.date) + "</span>.";
     var line = p.recycling
       ? 'Trash <span class="rec">and recycling</span>' + on + ' <span class="dim">Both bins go out.</span>'
       : "Just trash" + on + ' <span class="dim">Not a recycling week.</span>';
