@@ -43,7 +43,7 @@
     return { when: when, time: time };
   }
 
-  function what(p) { return p.recycling ? "Trash and recycling bin" : "Trash bin only"; }
+  function what(p) { return p.recycling ? "Trash and recycling" : "Trash only"; }
 
   /* One event per pickup: the date (and time) to remind, and its wording. */
   function reminders(data, rule, opts) {

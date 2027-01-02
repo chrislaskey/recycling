@@ -29,8 +29,8 @@ test("day before: one reminder per pickup, the evening before, holiday-aware", (
   assert.ok(mlk, "has a holiday week");
   assert.equal(mlk.date, B.addDays(mlk.pickup.date, -1));
   assert.match(mlk.notes.join(" "), /moves pickup from Monday to Tuesday/);
-  assert.match(ev.find((e) => e.pickup.recycling).title, /^Trash and recycling bin$/);
-  assert.match(ev.find((e) => !e.pickup.recycling).title, /^Trash bin only$/);
+  assert.match(ev.find((e) => e.pickup.recycling).title, /^Trash and recycling$/);
+  assert.match(ev.find((e) => !e.pickup.recycling).title, /^Trash only$/);
 });
 
 test("options fall back to sensible defaults and from= trims past days", () => {

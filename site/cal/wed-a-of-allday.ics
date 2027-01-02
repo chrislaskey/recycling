@@ -31,14 +31,14 @@ UID:20270106-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 1/6: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -47,13 +47,13 @@ UID:20270113-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 1/13: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -62,7 +62,7 @@ UID:20270121-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Thursday 1/21: trash and recycling (Week A). Holiday week: MLK 
  Day moves pickup from Wednesday to Thursday. Unofficial: check the town's 
  information if anything looks off. https://swampscottrecyclingschedule.com
@@ -70,7 +70,7 @@ DESCRIPTION:Thursday 1/21: trash and recycling (Week A). Holiday week: MLK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -79,13 +79,13 @@ UID:20270127-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 1/27: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -94,14 +94,14 @@ UID:20270203-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 2/3: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -110,13 +110,13 @@ UID:20270210-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 2/10: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -125,7 +125,7 @@ UID:20270218-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Thursday 2/18: trash and recycling (Week A). Holiday week: Pres
  idents Day moves pickup from Wednesday to Thursday. Unofficial: check the 
  town's information if anything looks off. https://swampscottrecyclingsched
@@ -133,7 +133,7 @@ DESCRIPTION:Thursday 2/18: trash and recycling (Week A). Holiday week: Pres
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -142,13 +142,13 @@ UID:20270224-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 2/24: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -157,14 +157,14 @@ UID:20270303-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 3/3: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -173,13 +173,13 @@ UID:20270310-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 3/10: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -188,14 +188,14 @@ UID:20270317-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 3/17: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -204,13 +204,13 @@ UID:20270324-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 3/24: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -219,14 +219,14 @@ UID:20270331-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 3/31: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -235,13 +235,13 @@ UID:20270407-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 4/7: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -250,14 +250,14 @@ UID:20270414-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 4/14: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -266,14 +266,14 @@ UID:20270422-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Thursday 4/22: trash only. Holiday week: Patriots' Day moves pi
  ckup from Wednesday to Thursday. Unofficial: check the town's information 
  if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -282,14 +282,14 @@ UID:20270428-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 4/28: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -298,13 +298,13 @@ UID:20270505-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 5/5: trash only. Unofficial: check the town's informa
  tion if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -313,14 +313,14 @@ UID:20270512-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 5/12: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -329,13 +329,13 @@ UID:20270519-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 5/19: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -344,14 +344,14 @@ UID:20270526-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 5/26: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -360,14 +360,14 @@ UID:20270603-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Thursday 6/3: trash only. Holiday week: Memorial Day moves pick
  up from Wednesday to Thursday. Unofficial: check the town's information if
   anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -376,14 +376,14 @@ UID:20270609-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 6/9: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -392,13 +392,13 @@ UID:20270616-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 6/16: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -407,14 +407,14 @@ UID:20270623-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 6/23: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -423,13 +423,13 @@ UID:20270630-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 6/30: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -438,14 +438,14 @@ UID:20270707-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 7/7: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -454,13 +454,13 @@ UID:20270714-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 7/14: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -469,14 +469,14 @@ UID:20270721-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 7/21: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -485,13 +485,13 @@ UID:20270728-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 7/28: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -500,14 +500,14 @@ UID:20270804-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 8/4: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -516,13 +516,13 @@ UID:20270811-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 8/11: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -531,14 +531,14 @@ UID:20270818-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 8/18: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -547,13 +547,13 @@ UID:20270825-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 8/25: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -562,14 +562,14 @@ UID:20270901-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 9/1: trash and recycling (Week A). Unofficial: check 
  the town's information if anything looks off. https://swampscottrecyclings
  chedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -578,14 +578,14 @@ UID:20270909-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Thursday 9/9: trash only. Holiday week: Labor Day moves pickup 
  from Wednesday to Thursday. Unofficial: check the town's information if an
  ything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -594,14 +594,14 @@ UID:20270915-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 9/15: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -610,13 +610,13 @@ UID:20270922-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 9/22: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -625,14 +625,14 @@ UID:20270929-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 9/29: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -641,13 +641,13 @@ UID:20271006-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 10/6: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -656,7 +656,7 @@ UID:20271014-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Thursday 10/14: trash and recycling (Week A). Holiday week: Col
  umbus Day moves pickup from Wednesday to Thursday. Unofficial: check the t
  own's information if anything looks off. https://swampscottrecyclingschedu
@@ -664,7 +664,7 @@ DESCRIPTION:Thursday 10/14: trash and recycling (Week A). Holiday week: Col
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -673,13 +673,13 @@ UID:20271020-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 10/20: trash only. Unofficial: check the town's infor
  mation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -688,14 +688,14 @@ UID:20271027-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 10/27: trash and recycling (Week A). Unofficial: chec
  k the town's information if anything looks off. https://swampscottrecyclin
  gschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -704,13 +704,13 @@ UID:20271103-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 11/3: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -719,14 +719,14 @@ UID:20271110-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 11/10: trash and recycling (Week A). Unofficial: chec
  k the town's information if anything looks off. https://swampscottrecyclin
  gschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -735,13 +735,13 @@ UID:20271117-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 11/17: trash only. Unofficial: check the town's infor
  mation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -750,14 +750,14 @@ UID:20271124-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 11/24: trash and recycling (Week A). Unofficial: chec
  k the town's information if anything looks off. https://swampscottrecyclin
  gschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -766,13 +766,13 @@ UID:20271201-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 12/1: trash only. Unofficial: check the town's inform
  ation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -781,14 +781,14 @@ UID:20271208-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 12/8: trash and recycling (Week A). Unofficial: check
   the town's information if anything looks off. https://swampscottrecycling
  schedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -797,13 +797,13 @@ UID:20271215-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 12/15: trash only. Unofficial: check the town's infor
  mation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -812,14 +812,14 @@ UID:20271222-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
-SUMMARY:Trash and recycling bin
+SUMMARY:Trash and recycling
 DESCRIPTION:Wednesday 12/22: trash and recycling (Week A). Unofficial: chec
  k the town's information if anything looks off. https://swampscottrecyclin
  gschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash and recycling bin
+DESCRIPTION:Trash and recycling
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
@@ -828,13 +828,13 @@ UID:20271229-wed-a-of-allday@swampscottrecyclingschedule.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271229
 DTEND;VALUE=DATE:20271230
-SUMMARY:Trash bin only
+SUMMARY:Trash only
 DESCRIPTION:Wednesday 12/29: trash only. Unofficial: check the town's infor
  mation if anything looks off. https://swampscottrecyclingschedule.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trash bin only
+DESCRIPTION:Trash only
 TRIGGER;RELATED=START:PT6H
 END:VALARM
 END:VEVENT
