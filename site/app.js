@@ -457,10 +457,8 @@
     { id: "ios", label: "iPhone and iPad", steps: [
       "Open this page in <b>Safari</b>.",
       "Tap the button just to the <b>left of the web address</b>.",
-      "Tap <b>Share</b> " + SHARE_ICON + ".",
-      "Tap <b>View More</b>.",
-      "Scroll down and tap <b>Add to Home Screen</b>.",
-      "Leave <b>Open as Web App</b> on, then tap <b>Add</b>.",
+      "Tap <b>Share</b> " + SHARE_ICON + ", then <b>View More</b>, then <b>Add to Home Screen</b>.",
+      "Tap <b>Add</b>.",
     ] },
     { id: "android", label: "Android", steps: [
       "Open this page in <b>Chrome</b>.",
