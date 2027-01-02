@@ -41,6 +41,7 @@
   padding: .3rem .7rem; border-radius: 999px; background: var(--line); color: var(--soft);
 }
 .pill.hol { background: var(--hol-bg); color: var(--hol-fg); }
+.answer .line .date { color: var(--hol-fg); }
 
 /* Form */
 .ask-form { position: relative; }
