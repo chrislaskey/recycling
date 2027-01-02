@@ -258,7 +258,7 @@
     var on = " on " + B.shortDate(p.date) + ".";
     var line = p.recycling
       ? 'Trash <span class="rec">and recycling</span>' + on + ' <span class="dim">Both bins go out.</span>'
-      : "Trash only" + on + ' <span class="dim">Not a recycling week.</span>';
+      : "Just trash" + on + ' <span class="dim">Not a recycling week.</span>';
     var pill = p.holiday ? '<span class="pill hol">' + esc(p.holiday) + " · one day late</span>" : "";
     return '<section class="view" aria-label="' + esc(address) + (total > 1 ? ", " + (i + 1) + " of " + total : "") + '">' +
       bar +
