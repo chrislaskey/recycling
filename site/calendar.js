@@ -50,7 +50,7 @@
     var o = normalizeOpts(opts);
     return B.schedule(data, rule).map(function (p) {
       var date = o.when === "before" ? B.addDays(p.date, -1) : p.date;
-      var title = what(p) + " on " + B.shortDate(p.date);   // the pickup date, even for day-before reminders
+      var title = what(p) + (o.when === "before" ? " tomorrow" : " today");
       var notes = [
         B.dayName(p.date) + " " + B.shortDate(p.date) + ": " + (p.recycling ? "trash and recycling (Week " + rule.week + ")" : "trash only") + ".",
       ];

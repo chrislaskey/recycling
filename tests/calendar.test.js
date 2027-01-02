@@ -29,8 +29,8 @@ test("day before: one reminder per pickup, the evening before, holiday-aware", (
   assert.ok(mlk, "has a holiday week");
   assert.equal(mlk.date, B.addDays(mlk.pickup.date, -1));
   assert.match(mlk.notes.join(" "), /moves pickup from Monday to Tuesday/);
-  assert.match(ev.find((e) => e.pickup.recycling).title, /^Trash and recycling on \d+\/\d+$/);
-  assert.match(ev.find((e) => !e.pickup.recycling).title, /^Trash only on \d+\/\d+$/);
+  assert.match(ev.find((e) => e.pickup.recycling).title, /^Trash and recycling tomorrow$/);
+  assert.match(ev.find((e) => !e.pickup.recycling).title, /^Trash only tomorrow$/);
 });
 
 test("options fall back to sensible defaults and from= trims past days", () => {
@@ -59,9 +59,8 @@ test("ics file is well formed", () => {
   assert.equal(C.feedName(rule, { when: "before", time: "19:00" }), "mon-" + rule.week.toLowerCase() + "-before-1900.ics");
 });
 
-test("event titles name the pickup date, not the reminder date", () => {
-  const ev = C.reminders(data, mondayRule(), { when: "before", time: "19:00" });
-  const mlk = ev.find((e) => e.pickup.holiday);
-  assert.equal(mlk.title, (mlk.pickup.recycling ? "Trash and recycling" : "Trash only") + " on 1/19");
-  assert.equal(mlk.date, "2027-01-18");
+test("event titles say today or tomorrow", () => {
+  const rule = mondayRule();
+  assert.ok(C.reminders(data, rule, { when: "before", time: "allday" }).every((e) => / tomorrow$/.test(e.title)));
+  assert.ok(C.reminders(data, rule, { when: "of", time: "06:00" }).every((e) => / today$/.test(e.title)));
 });
