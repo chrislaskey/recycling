@@ -724,7 +724,7 @@
             "</span></li>" +
         "</ul></section>" +
         '<section class="menu-section"><h2>External links</h2>' + townLinks() + "</section>" +
-        '<p class="menu-fine">Unofficial. Not made by or affiliated with the Town of Swampscott. Information may be out of date. Always refer to the official town information.</p>' +
+        '<p class="menu-fine">Note: Not made by or affiliated with the Town of Swampscott. Information may be out of date. Always refer to the official town information.</p>' +
       "</div>";
     if (window.BinDayTheme) window.BinDayTheme.sync();
   }
