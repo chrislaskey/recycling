@@ -1,0 +1,842 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//swampscottrecyclingschedule.com//Reminders//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swampscott trash & recycling
+X-WR-CALDESC:Unofficial reminders for Thursdays\, Week A. Not affiliated wi
+ th the Town of Swampscott.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270107-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 1/7: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270113T200000
+DTEND;TZID=America/New_York:20270113T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 1/14: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270121T200000
+DTEND;TZID=America/New_York:20270121T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Friday 1/22: trash and recycling (Week A). Holiday week: MLK Da
+ y moves pickup from Thursday to Friday. Unofficial: check the town's infor
+ mation if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270127T200000
+DTEND;TZID=America/New_York:20270127T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 1/28: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270204-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270203T200000
+DTEND;TZID=America/New_York:20270203T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 2/4: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270210T200000
+DTEND;TZID=America/New_York:20270210T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 2/11: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270218T200000
+DTEND;TZID=America/New_York:20270218T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Friday 2/19: trash and recycling (Week A). Holiday week: Presid
+ ents Day moves pickup from Thursday to Friday. Unofficial: check the town'
+ s information if anything looks off. https://swampscottrecyclingschedule.c
+ om/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270224T200000
+DTEND;TZID=America/New_York:20270224T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 2/25: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270303T200000
+DTEND;TZID=America/New_York:20270303T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 3/4: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270311-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270310T200000
+DTEND;TZID=America/New_York:20270310T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 3/11: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270317T200000
+DTEND;TZID=America/New_York:20270317T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 3/18: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270325-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270324T200000
+DTEND;TZID=America/New_York:20270324T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 3/25: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270331T200000
+DTEND;TZID=America/New_York:20270331T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 4/1: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270408-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270407T200000
+DTEND;TZID=America/New_York:20270407T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 4/8: trash only. Unofficial: check the town's informat
+ ion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270414T200000
+DTEND;TZID=America/New_York:20270414T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 4/15: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270423-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270422T200000
+DTEND;TZID=America/New_York:20270422T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Friday 4/23: trash only. Holiday week: Patriots' Day moves pick
+ up from Thursday to Friday. Unofficial: check the town's information if an
+ ything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270429-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270428T200000
+DTEND;TZID=America/New_York:20270428T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 4/29: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270505T200000
+DTEND;TZID=America/New_York:20270505T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 5/6: trash only. Unofficial: check the town's informat
+ ion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270513-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270512T200000
+DTEND;TZID=America/New_York:20270512T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 5/13: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270519T200000
+DTEND;TZID=America/New_York:20270519T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 5/20: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270527-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270526T200000
+DTEND;TZID=America/New_York:20270526T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 5/27: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270603T200000
+DTEND;TZID=America/New_York:20270603T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Friday 6/4: trash only. Holiday week: Memorial Day moves pickup
+  from Thursday to Friday. Unofficial: check the town's information if anyt
+ hing looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270610-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270609T200000
+DTEND;TZID=America/New_York:20270609T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 6/10: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270617-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270616T200000
+DTEND;TZID=America/New_York:20270616T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 6/17: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270624-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270623T200000
+DTEND;TZID=America/New_York:20270623T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 6/24: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270701-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270630T200000
+DTEND;TZID=America/New_York:20270630T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 7/1: trash only. Unofficial: check the town's informat
+ ion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270708-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270707T200000
+DTEND;TZID=America/New_York:20270707T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 7/8: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270715-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270714T200000
+DTEND;TZID=America/New_York:20270714T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 7/15: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270722-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270721T200000
+DTEND;TZID=America/New_York:20270721T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 7/22: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270728T200000
+DTEND;TZID=America/New_York:20270728T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 7/29: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270805-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270804T200000
+DTEND;TZID=America/New_York:20270804T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 8/5: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270811T200000
+DTEND;TZID=America/New_York:20270811T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 8/12: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270819-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270818T200000
+DTEND;TZID=America/New_York:20270818T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 8/19: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270825T200000
+DTEND;TZID=America/New_York:20270825T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 8/26: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270901T200000
+DTEND;TZID=America/New_York:20270901T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 9/2: trash and recycling (Week A). Unofficial: check t
+ he town's information if anything looks off. https://swampscottrecyclingsc
+ hedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270910-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270909T200000
+DTEND;TZID=America/New_York:20270909T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Friday 9/10: trash only. Holiday week: Labor Day moves pickup f
+ rom Thursday to Friday. Unofficial: check the town's information if anythi
+ ng looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270915T200000
+DTEND;TZID=America/New_York:20270915T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 9/16: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270923-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270922T200000
+DTEND;TZID=America/New_York:20270922T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 9/23: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270929T200000
+DTEND;TZID=America/New_York:20270929T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 9/30: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271006T200000
+DTEND;TZID=America/New_York:20271006T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 10/7: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271014T200000
+DTEND;TZID=America/New_York:20271014T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Friday 10/15: trash and recycling (Week A). Holiday week: Colum
+ bus Day moves pickup from Thursday to Friday. Unofficial: check the town's
+  information if anything looks off. https://swampscottrecyclingschedule.co
+ m/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271021-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271020T200000
+DTEND;TZID=America/New_York:20271020T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 10/21: trash only. Unofficial: check the town's inform
+ ation if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271027T200000
+DTEND;TZID=America/New_York:20271027T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 10/28: trash and recycling (Week A). Unofficial: check
+  the town's information if anything looks off. https://swampscottrecycling
+ schedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271103T200000
+DTEND;TZID=America/New_York:20271103T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 11/4: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271112-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271111T200000
+DTEND;TZID=America/New_York:20271111T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Friday 11/12: trash and recycling (Week A). Holiday week: Veter
+ ans Day moves pickup from Thursday to Friday. Unofficial: check the town's
+  information if anything looks off. https://swampscottrecyclingschedule.co
+ m/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271118-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271117T200000
+DTEND;TZID=America/New_York:20271117T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 11/18: trash only. Unofficial: check the town's inform
+ ation if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271125T200000
+DTEND;TZID=America/New_York:20271125T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Friday 11/26: trash and recycling (Week A). Holiday week: Thank
+ sgiving moves pickup from Thursday to Friday. Unofficial: check the town's
+  information if anything looks off. https://swampscottrecyclingschedule.co
+ m/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271202-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271201T200000
+DTEND;TZID=America/New_York:20271201T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 12/2: trash only. Unofficial: check the town's informa
+ tion if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271208T200000
+DTEND;TZID=America/New_York:20271208T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 12/9: trash and recycling (Week A). Unofficial: check 
+ the town's information if anything looks off. https://swampscottrecyclings
+ chedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271216-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271215T200000
+DTEND;TZID=America/New_York:20271215T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 12/16: trash only. Unofficial: check the town's inform
+ ation if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271222T200000
+DTEND;TZID=America/New_York:20271222T201500
+SUMMARY:Trash and recycling bin
+DESCRIPTION:Thursday 12/23: trash and recycling (Week A). Unofficial: check
+  the town's information if anything looks off. https://swampscottrecycling
+ schedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash and recycling bin
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271230-thu-a-before-2000@swampscottrecyclingschedule.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20271229T200000
+DTEND;TZID=America/New_York:20271229T201500
+SUMMARY:Trash bin only
+DESCRIPTION:Thursday 12/30: trash only. Unofficial: check the town's inform
+ ation if anything looks off. https://swampscottrecyclingschedule.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trash bin only
+TRIGGER;RELATED=START:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

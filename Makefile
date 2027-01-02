@@ -13,6 +13,7 @@ data:
 
 site:
 	$(PY) scripts/build_site.py
+	node scripts/build_feeds.js
 
 serve:
 	python3 scripts/serve.py 8000

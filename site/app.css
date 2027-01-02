@@ -188,5 +188,36 @@
 }
 .sched-list li.past { opacity: .4; }
 
+/* Calendar reminders page */
+.rem-fields { display: flex; flex-direction: column; gap: 1.25rem; }
+.field-label { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-bottom: .1rem; }
+.field-static { margin: 0; font-size: clamp(1.4rem, 6.4vw, 1.75rem); font-weight: 700; padding: .35rem 0; }
+.select-line { position: relative; border-bottom: 3px solid var(--green); transition: border-color .15s; }
+.select-line:focus-within { border-color: var(--green-strong); }
+.select-line::after {
+  content: ""; position: absolute; right: .35rem; top: 50%; width: .6rem; height: .6rem; margin-top: -.45rem;
+  border-right: 3px solid var(--soft); border-bottom: 3px solid var(--soft); transform: rotate(45deg); pointer-events: none;
+}
+.select-line select {
+  appearance: none; -webkit-appearance: none; width: 100%; background: transparent; border: 0; border-radius: 0; color: var(--ink);
+  font: inherit; font-size: clamp(1.4rem, 6.4vw, 1.75rem); font-weight: 700; padding: .35rem 2rem .35rem 0; cursor: pointer;
+}
+.select-line select:focus { outline: none; }
+.select-line option { color: initial; background: initial; }
+.rem-preview h2, .reminders .menu-section h2 {
+  font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: .5rem 0 .25rem;
+}
+.rem-preview .rem-time { display: block; margin-top: .15rem; font-size: .9rem; color: var(--soft); }
+/* Add-to-calendar options: bigger rows, each ending in the lookup page's round button. */
+.rem-add li a, .rem-add li button {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; text-align: left;
+  background: none; border: 0; padding: .9rem 0; font: inherit; font-size: 1.25rem; font-weight: 800; line-height: 1.25;
+  color: var(--ink); text-decoration: none; cursor: pointer;
+}
+.rem-add li .ext-text { display: flex; flex-direction: column; min-width: 0; }
+.rem-add li .ext-url { font-size: .85rem; font-weight: 600; line-height: 1.2; color: var(--dim); margin-top: .2rem; }
+.rem-add .go svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
+.rem-add li a:hover .go, .rem-add li button:hover .go { opacity: .85; }
+
 /* Crawlable intro in index.html; app.js replaces it, so hide it when JS runs. */
 .js .static-intro { display: none; }

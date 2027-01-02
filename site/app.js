@@ -4,6 +4,7 @@
  *   miss     – the street exists but the house number isn't listed
  *   install  – how to add the site to a phone's home screen (#install)
  *   about    – who made this and why (#about)
+ *   reminders – add pickup reminders to your own calendar (#reminders)
  * Overlays: the menu, and the schedule (every pickup of the year for one
  * address, at #schedule so the back button closes it).
  * Saved addresses live in localStorage on this device only.
@@ -17,6 +18,8 @@
   var app = document.getElementById("app");
   var KEY = "binday.addresses.v1";
   var PAGE_KEY = "binday.page.v1";
+  var REMIND_KEY = "binday.reminder.v1";
+  var C = window.BinDayCalendar;
   var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
   // ------------------------------------------------------------ helpers
@@ -75,6 +78,8 @@
     askMessage: "",
     miss: null,
     renderedFor: null,
+    remindFor: null,   // which saved address the reminders page is for (index)
+    remind: C.normalizeOpts(storageGet(REMIND_KEY, {})),
   };
 
   function persist() {
@@ -82,8 +87,8 @@
     storageSet(PAGE_KEY, state.page);
   }
 
-  // About and install have their own URLs (#about, #install); the rest share one.
-  var PAGES = { about: 1, install: 1 };
+  // These pages have their own URLs (#about, ...); the rest share one.
+  var PAGES = { about: 1, install: 1, reminders: 1 };
   function urlFor(view) {
     return location.pathname + location.search + (PAGES[view] ? "#" + view : "");
   }
@@ -111,7 +116,7 @@
     if (state.view === "miss" && !state.miss) state.view = "ask";
     render();
   });
-  // Someone edits the URL to #about or #install by hand.
+  // Someone edits the URL to #about, #install or #reminders by hand.
   window.addEventListener("hashchange", function () {
     var v = pageFromHash();
     if (v && v !== state.view) { state.view = v; render(); }
@@ -376,7 +381,8 @@
         "</div>" +
         '<div class="rule"></div>' +
         '<h1 class="hero sm">' + D.year + " schedule.</h1>" +
-        '<p class="small">' + weekLine(r.rule) + "</p>" +
+        '<p class="small">' + weekLine(r.rule) +
+          ' <a class="sched-link" href="#reminders" data-sheet-act="reminders">Add reminders to your calendar.</a></p>' +
         months.map(function (m) {
           return '<section class="sched-month"><h2>' + m.name + '</h2><ol class="sched-list">' + m.rows.join("") + "</ol></section>";
         }).join("") +
@@ -400,6 +406,14 @@
   if (sheetEl) {
     sheetEl.addEventListener("click", function (e) {
       if (e.target.closest("[data-sheet-close]")) sheetEl.close ? sheetEl.close() : sheetEl.removeAttribute("open");
+      if (e.target.closest('[data-sheet-act="reminders"]')) {
+        // Swap the #schedule history entry for #reminders, so back returns to the answer.
+        e.preventDefault();
+        state.remindFor = state.page;
+        sheetPushed = false;
+        sheetEl.close ? sheetEl.close() : sheetEl.removeAttribute("open");
+        go("reminders", false);
+      }
     });
     // However it closed (X, Esc), drop the #schedule entry and return focus.
     sheetEl.addEventListener("close", function () {
@@ -506,6 +520,113 @@
       "</section>";
   }
 
+  // ------------------------------------------------------------ reminders
+
+  // Subscription feeds are static files, one per weekday, week and reminder choice.
+  function feedUrls(rule) {
+    var web = /^https?:$/.test(location.protocol) && location.host;
+    var path = (web ? location.host + location.pathname.replace(/[^\/]*$/, "") : "swampscottrecyclingschedule.com/") +
+      "cal/" + C.feedName(rule, state.remind);
+    return {
+      webcal: "webcal://" + path,
+      google: "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent("webcal://" + path),
+    };
+  }
+
+  function selectField(id, label, options, value) {
+    return '<div class="field"><label class="field-label" for="' + id + '">' + label + "</label>" +
+      '<div class="select-line"><select id="' + id + '">' +
+      options.map(function (o) {
+        return '<option value="' + esc(o.value) + '"' + (o.value === String(value) ? " selected" : "") + ">" + esc(o.label) + "</option>";
+      }).join("") + "</select></div></div>";
+  }
+
+  function renderReminders() {
+    var head = '<section class="view page reminders">' + topBar() +
+      '<div class="rule"></div><h1 class="hero sm">Calendar reminders.</h1>';
+    if (!state.saved.length) {
+      app.innerHTML = head +
+        '<p class="line dim">Get a reminder in your own calendar before every pickup. Look up your address first, then come back here.</p>' +
+        '<button class="secondary" type="button" data-act="add">Look up an address</button></section>';
+      return;
+    }
+    var i = state.remindFor !== null && state.remindFor < state.saved.length ? state.remindFor : state.page;
+    if (!(i >= 0 && i < state.saved.length)) i = 0;
+    state.remindFor = i;
+    var address = state.saved[i];
+    var r = B.lookup(D, address);
+    var o = state.remind;
+
+    var addrField = state.saved.length > 1
+      ? selectField("rem-addr", "Address", state.saved.map(function (a, k) { return { value: String(k), label: a }; }), i)
+      : '<div class="field"><span class="field-label">Address</span><p class="field-static">' + esc(address) + "</p></div>";
+    var fields = addrField +
+      selectField("rem-when", "Remind me", C.WHEN.map(function (w) { return { value: w.id, label: w.label }; }), o.when) +
+      selectField("rem-time", "Time", C.TIMES[o.when].map(function (t) { return { value: t, label: C.timeLabel(t) }; }), o.time);
+
+    if (r.status !== "ok") {
+      app.innerHTML = head + fields + '<p class="line dim">Can\'t find this address in the town\'s list anymore.</p></section>';
+      return;
+    }
+    var upcoming = C.reminders(D, r.rule, { when: o.when, time: o.time, from: today() }).slice(0, 3);
+    var timeText = o.time === "allday" ? "All day · alert " + C.timeLabel(C.ALLDAY_ALERT[o.when]) : C.timeLabel(o.time);
+    var preview = upcoming.length
+      ? '<section class="rem-preview"><h2>Preview</h2><ol class="sched-list">' + upcoming.map(function (e) {
+          return "<li>" +
+            '<span class="when"><b>' + B.dayName(e.date).slice(0, 3) + "</b> " + B.shortDate(e.date) + "</span>" +
+            '<span class="what">' + esc(e.title) + '<span class="rem-time">' + timeText + "</span>" +
+              (e.pickup.holiday ? '<span class="hol-note">' + esc(e.pickup.holiday) + " · one day late</span>" : "") + "</span>" +
+          "</li>";
+        }).join("") + "</ol></section>"
+      : '<p class="line dim">No more pickups in the ' + D.year + " schedule.</p>";
+    var urls = feedUrls(r.rule);
+    // Each option: title and note on the left, the lookup page's round button (with a +) on the right.
+    var PLUS = '<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>';
+    var opt = function (tagOpen, tagClose, title, sub) {
+      return "<li>" + tagOpen + '<span class="ext-text"><span>' + title + '</span><span class="ext-url">' + sub + "</span></span>" + PLUS + tagClose + "</li>";
+    };
+    app.innerHTML = head +
+      '<p class="line dim">Get a reminder in your own calendar before every pickup, with holiday weeks already moved.</p>' +
+      '<div class="rem-fields">' + fields + "</div>" +
+      preview +
+      '<section class="menu-section rem-add"><h2>Add to your calendar</h2><ul>' +
+        opt('<a href="' + esc(urls.webcal) + '">', "</a>", "Apple Calendar or Outlook", "Subscribes, so it stays up to date.") +
+        opt('<a href="' + esc(urls.google) + '" target="_blank" rel="noopener noreferrer">', '<span class="sr-only"> (opens in a new tab)</span></a>',
+          "Google Calendar", "Subscribes. Google uses its own alert settings.") +
+        opt('<button type="button" data-act="ics-download">', "</button>", "Download a file",
+          "A one-time copy of the rest of " + D.year + ", for any calendar app.") +
+      "</ul></section>" +
+    "</section>";
+  }
+
+  function downloadIcs() {
+    var address = state.saved[state.remindFor];
+    var r = address && B.lookup(D, address);
+    if (!r || r.status !== "ok") return;
+    var text = C.ics(D, r.rule, { when: state.remind.when, time: state.remind.time, from: today(), label: address });
+    var url = URL.createObjectURL(new Blob([text], { type: "text/calendar;charset=utf-8" }));
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "trash-reminders-" + D.year + ".ics";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+  }
+
+  // Changing a dropdown redraws the page (time choices depend on "Remind me").
+  app.addEventListener("change", function (e) {
+    var id = e.target.id;
+    if (id === "rem-addr") state.remindFor = parseInt(e.target.value, 10) || 0;
+    else if (id === "rem-when") state.remind = C.normalizeOpts({ when: e.target.value, time: state.remind.time });
+    else if (id === "rem-time") state.remind = C.normalizeOpts({ when: state.remind.when, time: e.target.value });
+    else return;
+    storageSet(REMIND_KEY, state.remind);
+    renderReminders();
+    var again = document.getElementById(id);
+    if (again) again.focus();
+  });
+
   // ------------------------------------------------------------ render + events
 
   function render() {
@@ -516,6 +637,7 @@
     else if (state.view === "miss" && state.miss) renderMiss();
     else if (state.view === "install") renderInstall();
     else if (state.view === "about") renderAbout();
+    else if (state.view === "reminders") renderReminders();
     else renderAsk();
   }
 
@@ -557,6 +679,8 @@
       }
       var addInput = document.getElementById("addr");
       if (addInput) addInput.focus();
+    } else if (act === "ics-download") {
+      downloadIcs();
     } else if (act === "tab") {
       selectTab(el.getAttribute("data-tab"), false);
     } else if (act === "page") {
@@ -587,6 +711,7 @@
           addrs +
         "</nav>" +
         '<section class="menu-section" aria-label="This site"><ul>' +
+          '<li><a href="#reminders" data-menu-act="page" data-view="reminders"' + current(state.view === "reminders") + ">Calendar reminders</a></li>" +
           '<li><a href="#install" data-menu-act="page" data-view="install"' + current(state.view === "install") + ">Install app on your phone</a></li>" +
           '<li><a href="#about" data-menu-act="page" data-view="about"' + current(state.view === "about") + ">About</a></li>" +
           '<li class="menu-theme"><span>Theme</span>' +
@@ -614,6 +739,7 @@
         state.askMessage = "";
         go("ask", true);
       } else if (act === "page") {
+        if (el.getAttribute("data-view") === "reminders") state.remindFor = state.page;
         go(el.getAttribute("data-view"), true);
       } else {
         state.page = parseInt(el.getAttribute("data-i"), 10) || 0;
